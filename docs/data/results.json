@@ -1,12 +1,299 @@
 {
   "meta": {
-    "generated_at": "2026-11-27T16:22:40Z",
+    "generated_at": "2026-11-30T18:22:14Z",
     "current_week": {
       "season": 2026,
-      "week": 13
+      "week": 14
     }
   },
   "results": [
+    {
+      "game_id": 401864547,
+      "season": 2026,
+      "week": 13,
+      "date": "2026-11-29",
+      "away_team": "Sacramento State",
+      "home_team": "Hawai'i",
+      "home_points": 16,
+      "away_points": 13,
+      "model": {
+        "spread_pick": -17.2,
+        "market_spread_close": -13.5,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 43.9,
+        "market_total_close": 39.5,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -14.4,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -15.5,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864548,
+      "season": 2026,
+      "week": 13,
+      "date": "2026-11-29",
+      "away_team": "Nevada",
+      "home_team": "UNLV",
+      "home_points": 34,
+      "away_points": 14,
+      "model": {
+        "spread_pick": -9.2,
+        "market_spread_close": -3.5,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 43.4,
+        "market_total_close": 44.5,
+        "total_lean": "Under",
+        "total_was_bet": false,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": -9.1,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -9.7,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401861969,
+      "season": 2026,
+      "week": 13,
+      "date": "2026-11-28",
+      "away_team": "UConn",
+      "home_team": "Wyoming",
+      "home_points": 10,
+      "away_points": 17,
+      "model": {
+        "spread_pick": 1.3,
+        "market_spread_close": 3.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 50.6,
+        "market_total_close": 44.5,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Loss"
+      },
+      "beta_model": {
+        "spread_pick": -1.7,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -8.6,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864550,
+      "season": 2026,
+      "week": 13,
+      "date": "2026-11-28",
+      "away_team": "UTEP",
+      "home_team": "Northern Illinois",
+      "home_points": 31,
+      "away_points": 24,
+      "model": {
+        "spread_pick": -4.6,
+        "market_spread_close": -5.5,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 44.5,
+        "market_total_close": 51.0,
+        "total_lean": "Under",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -2.8,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": -2.5,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864549,
+      "season": 2026,
+      "week": 13,
+      "date": "2026-11-27",
+      "away_team": "North Dakota State",
+      "home_team": "San Jos\u00e9 State",
+      "home_points": 31,
+      "away_points": 38,
+      "model": {
+        "spread_pick": 12.6,
+        "market_spread_close": 10.0,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 44.1,
+        "market_total_close": 41.0,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Win",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 18.6,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": 16.4,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864546,
+      "season": 2026,
+      "week": 13,
+      "date": "2026-11-27",
+      "away_team": "Air Force",
+      "home_team": "New Mexico",
+      "home_points": 42,
+      "away_points": 19,
+      "model": {
+        "spread_pick": -6.7,
+        "market_spread_close": -7.2,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 44.4,
+        "market_total_close": 42.5,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Win",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -10.3,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -8.8,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864541,
+      "season": 2026,
+      "week": 12,
+      "date": "2026-11-22",
+      "away_team": "Hawai'i",
+      "home_team": "Nevada",
+      "home_points": 16,
+      "away_points": 8,
+      "model": {
+        "spread_pick": -4.3,
+        "market_spread_close": -7.0,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 43.3,
+        "market_total_close": 40.5,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Away",
+        "ml_was_bet": true,
+        "ml_result": "Loss"
+      },
+      "beta_model": {
+        "spread_pick": -2.1,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -2.1,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
     {
       "game_id": 401864544,
       "season": 2026,
@@ -33,7 +320,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 11.8,
+        "spread_pick": 11.9,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -41,47 +328,6 @@
       },
       "ridge_model": {
         "spread_pick": 15.0,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864541,
-      "season": 2026,
-      "week": 12,
-      "date": "2026-11-22",
-      "away_team": "Hawai'i",
-      "home_team": "Nevada",
-      "home_points": 16,
-      "away_points": 8,
-      "model": {
-        "spread_pick": -4.2,
-        "market_spread_close": -7.0,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "spread_is_seed_week": false,
-        "total_pick": 43.3,
-        "market_total_close": 40.5,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Away",
-        "ml_was_bet": true,
-        "ml_result": "Loss"
-      },
-      "beta_model": {
-        "spread_pick": -1.1,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -2.1,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -115,7 +361,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -24.0,
+        "spread_pick": -23.7,
         "spread_lean": "Away",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -156,7 +402,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 6.8,
+        "spread_pick": 6.0,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -197,7 +443,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -22.7,
+        "spread_pick": -23.6,
         "spread_lean": "Home",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -208,6 +454,88 @@
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864540,
+      "season": 2026,
+      "week": 11,
+      "date": "2026-11-15",
+      "away_team": "Wyoming",
+      "home_team": "UTEP",
+      "home_points": 15,
+      "away_points": 27,
+      "model": {
+        "spread_pick": 9.5,
+        "market_spread_close": 7.0,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 46.7,
+        "market_total_close": 40.8,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Win",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 15.8,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": 17.8,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864537,
+      "season": 2026,
+      "week": 11,
+      "date": "2026-11-15",
+      "away_team": "North Dakota State",
+      "home_team": "Hawai'i",
+      "home_points": 13,
+      "away_points": 21,
+      "model": {
+        "spread_pick": 13.3,
+        "market_spread_close": 8.0,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Push",
+        "spread_is_seed_week": false,
+        "total_pick": 45.7,
+        "market_total_close": 39.8,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Away",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": 16.5,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Push",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": 19.5,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Push",
         "agrees_with_model": true
       },
       "your_bets": []
@@ -238,7 +566,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -14.9,
+        "spread_pick": -14.4,
         "spread_lean": "Home",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -279,7 +607,7 @@
         "ml_result": "Win"
       },
       "beta_model": {
-        "spread_pick": -10.8,
+        "spread_pick": -11.1,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -290,88 +618,6 @@
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864540,
-      "season": 2026,
-      "week": 11,
-      "date": "2026-11-15",
-      "away_team": "Wyoming",
-      "home_team": "UTEP",
-      "home_points": 15,
-      "away_points": 27,
-      "model": {
-        "spread_pick": 9.5,
-        "market_spread_close": 7.0,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 46.7,
-        "market_total_close": 40.8,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Win",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": 16.9,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": 17.8,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864537,
-      "season": 2026,
-      "week": 11,
-      "date": "2026-11-15",
-      "away_team": "North Dakota State",
-      "home_team": "Hawai'i",
-      "home_points": 13,
-      "away_points": 21,
-      "model": {
-        "spread_pick": 13.2,
-        "market_spread_close": 8.0,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Push",
-        "spread_is_seed_week": false,
-        "total_pick": 45.7,
-        "market_total_close": 39.8,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Away",
-        "ml_was_bet": true,
-        "ml_result": "Win"
-      },
-      "beta_model": {
-        "spread_pick": 17.6,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Push",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": 19.5,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Push",
         "agrees_with_model": true
       },
       "your_bets": []
@@ -402,7 +648,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 2.8,
+        "spread_pick": 3.7,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -427,7 +673,7 @@
       "home_points": 14,
       "away_points": 17,
       "model": {
-        "spread_pick": 6.9,
+        "spread_pick": 6.8,
         "market_spread_close": 7.5,
         "spread_lean": "Away",
         "spread_was_bet": false,
@@ -443,11 +689,11 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 4.5,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": false
+        "spread_pick": 7.1,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": true
       },
       "ridge_model": {
         "spread_pick": 11.6,
@@ -484,7 +730,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -2.1,
+        "spread_pick": -2.4,
         "spread_lean": "Away",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -525,7 +771,7 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": -7.7,
+        "spread_pick": -7.9,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -536,47 +782,6 @@
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864533,
-      "season": 2026,
-      "week": 10,
-      "date": "2026-11-07",
-      "away_team": "New Mexico",
-      "home_team": "Nevada",
-      "home_points": 3,
-      "away_points": 31,
-      "model": {
-        "spread_pick": 9.5,
-        "market_spread_close": 10.2,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 40.1,
-        "market_total_close": 39.0,
-        "total_lean": "Over",
-        "total_was_bet": false,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": 17.9,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": 15.7,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
         "agrees_with_model": true
       },
       "your_bets": []
@@ -607,7 +812,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -5.0,
+        "spread_pick": -4.3,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -623,6 +828,47 @@
       "your_bets": []
     },
     {
+      "game_id": 401864533,
+      "season": 2026,
+      "week": 10,
+      "date": "2026-11-07",
+      "away_team": "New Mexico",
+      "home_team": "Nevada",
+      "home_points": 3,
+      "away_points": 31,
+      "model": {
+        "spread_pick": 9.5,
+        "market_spread_close": 10.2,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 40.1,
+        "market_total_close": 39.0,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 15.9,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": 15.7,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
       "game_id": 401864530,
       "season": 2026,
       "week": 9,
@@ -632,7 +878,7 @@
       "home_points": 31,
       "away_points": 24,
       "model": {
-        "spread_pick": -27.3,
+        "spread_pick": -27.4,
         "market_spread_close": -21.8,
         "spread_lean": "Home",
         "spread_was_bet": true,
@@ -648,9 +894,9 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -19.8,
+        "spread_pick": -18.8,
         "spread_lean": "Away",
-        "spread_was_bet": false,
+        "spread_was_bet": true,
         "spread_result": "Win",
         "agrees_with_model": false
       },
@@ -675,88 +921,6 @@
           "units": -1.0
         }
       ]
-    },
-    {
-      "game_id": 401861966,
-      "season": 2026,
-      "week": 9,
-      "date": "2026-10-31",
-      "away_team": "UConn",
-      "home_team": "Air Force",
-      "home_points": 35,
-      "away_points": 26,
-      "model": {
-        "spread_pick": -4.6,
-        "market_spread_close": -0.8,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 53.1,
-        "market_total_close": 52.8,
-        "total_lean": "Over",
-        "total_was_bet": false,
-        "total_result": "Win",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Win"
-      },
-      "beta_model": {
-        "spread_pick": -2.9,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -9.7,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864531,
-      "season": 2026,
-      "week": 9,
-      "date": "2026-10-31",
-      "away_team": "UTEP",
-      "home_team": "North Dakota State",
-      "home_points": 31,
-      "away_points": 7,
-      "model": {
-        "spread_pick": -35.3,
-        "market_spread_close": -23.8,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 42.9,
-        "market_total_close": 43.5,
-        "total_lean": "Under",
-        "total_was_bet": false,
-        "total_result": "Win",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Win"
-      },
-      "beta_model": {
-        "spread_pick": -20.6,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": -32.2,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
     },
     {
       "game_id": 401858508,
@@ -784,7 +948,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -20.3,
+        "spread_pick": -20.2,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -825,7 +989,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 15.6,
+        "spread_pick": 16.5,
         "spread_lean": "Away",
         "spread_was_bet": false,
         "spread_result": "Loss",
@@ -836,6 +1000,88 @@
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401861966,
+      "season": 2026,
+      "week": 9,
+      "date": "2026-10-31",
+      "away_team": "UConn",
+      "home_team": "Air Force",
+      "home_points": 35,
+      "away_points": 26,
+      "model": {
+        "spread_pick": -4.6,
+        "market_spread_close": -0.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 53.1,
+        "market_total_close": 52.8,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Win",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": -3.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -9.7,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864531,
+      "season": 2026,
+      "week": 9,
+      "date": "2026-10-31",
+      "away_team": "UTEP",
+      "home_team": "North Dakota State",
+      "home_points": 31,
+      "away_points": 7,
+      "model": {
+        "spread_pick": -35.4,
+        "market_spread_close": -23.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 42.9,
+        "market_total_close": 43.5,
+        "total_lean": "Under",
+        "total_was_bet": false,
+        "total_result": "Win",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": -20.0,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": -32.2,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
         "agrees_with_model": true
       },
       "your_bets": []
@@ -866,7 +1112,7 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 3.4,
+        "spread_pick": 3.3,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -891,6 +1137,101 @@
           "stake": 1.14,
           "result": "W",
           "units": 1.02
+        }
+      ]
+    },
+    {
+      "game_id": 401864526,
+      "season": 2026,
+      "week": 8,
+      "date": "2026-10-24",
+      "away_team": "Hawai'i",
+      "home_team": "Northern Illinois",
+      "home_points": 21,
+      "away_points": 56,
+      "model": {
+        "spread_pick": 4.3,
+        "market_spread_close": 3.0,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 43.7,
+        "market_total_close": 48.8,
+        "total_lean": "Under",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 1.0,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": 4.9,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864525,
+      "season": 2026,
+      "week": 8,
+      "date": "2026-10-24",
+      "away_team": "Air Force",
+      "home_team": "Wyoming",
+      "home_points": 28,
+      "away_points": 14,
+      "model": {
+        "spread_pick": 7.6,
+        "market_spread_close": 7.0,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 47.7,
+        "market_total_close": 46.5,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Loss",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 3.3,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": 6.2,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": [
+        {
+          "date": "2026-10-24",
+          "week": 8,
+          "matchup": "Air Force @ Wyoming",
+          "bet_type": "Moneyline",
+          "side": "Air Force",
+          "line": null,
+          "odds": -225.0,
+          "stake": 1.0,
+          "result": "L",
+          "units": -1.0
         }
       ]
     },
@@ -936,101 +1277,6 @@
       "your_bets": []
     },
     {
-      "game_id": 401864526,
-      "season": 2026,
-      "week": 8,
-      "date": "2026-10-24",
-      "away_team": "Hawai'i",
-      "home_team": "Northern Illinois",
-      "home_points": 21,
-      "away_points": 56,
-      "model": {
-        "spread_pick": 4.4,
-        "market_spread_close": 3.0,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 43.7,
-        "market_total_close": 48.8,
-        "total_lean": "Under",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": 0.9,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": 4.9,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864525,
-      "season": 2026,
-      "week": 8,
-      "date": "2026-10-24",
-      "away_team": "Air Force",
-      "home_team": "Wyoming",
-      "home_points": 28,
-      "away_points": 14,
-      "model": {
-        "spread_pick": 7.6,
-        "market_spread_close": 7.0,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Loss",
-        "spread_is_seed_week": false,
-        "total_pick": 47.7,
-        "market_total_close": 46.5,
-        "total_lean": "Over",
-        "total_was_bet": false,
-        "total_result": "Loss",
-        "ml_lean": "Away",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": 2.3,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": 6.2,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "your_bets": [
-        {
-          "date": "2026-10-24",
-          "week": 8,
-          "matchup": "Air Force @ Wyoming",
-          "bet_type": "Moneyline",
-          "side": "Air Force",
-          "line": null,
-          "odds": -225.0,
-          "stake": 1.0,
-          "result": "L",
-          "units": -1.0
-        }
-      ]
-    },
-    {
       "game_id": 401864523,
       "season": 2026,
       "week": 7,
@@ -1056,7 +1302,7 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 1.6,
+        "spread_pick": 2.2,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -1081,7 +1327,7 @@
       "home_points": 10,
       "away_points": 21,
       "model": {
-        "spread_pick": 10.6,
+        "spread_pick": 10.8,
         "market_spread_close": 14.5,
         "spread_lean": "Home",
         "spread_was_bet": true,
@@ -1097,7 +1343,7 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 8.1,
+        "spread_pick": 7.6,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -1113,6 +1359,88 @@
       "your_bets": []
     },
     {
+      "game_id": 401864524,
+      "season": 2026,
+      "week": 7,
+      "date": "2026-10-17",
+      "away_team": "UNLV",
+      "home_team": "Air Force",
+      "home_points": 41,
+      "away_points": 31,
+      "model": {
+        "spread_pick": -1.1,
+        "market_spread_close": -0.2,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 47.2,
+        "market_total_close": 49.0,
+        "total_lean": "Under",
+        "total_was_bet": false,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 0.3,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": 4.7,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864522,
+      "season": 2026,
+      "week": 7,
+      "date": "2026-10-17",
+      "away_team": "Northern Illinois",
+      "home_team": "Wyoming",
+      "home_points": 41,
+      "away_points": 23,
+      "model": {
+        "spread_pick": -11.3,
+        "market_spread_close": -7.5,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 40.3,
+        "market_total_close": 42.2,
+        "total_lean": "Under",
+        "total_was_bet": false,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -6.2,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": -7.8,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
       "game_id": 401864520,
       "season": 2026,
       "week": 7,
@@ -1122,7 +1450,7 @@
       "home_points": 31,
       "away_points": 17,
       "model": {
-        "spread_pick": -25.3,
+        "spread_pick": -25.2,
         "market_spread_close": -14.2,
         "spread_lean": "Home",
         "spread_was_bet": true,
@@ -1138,7 +1466,7 @@
         "ml_result": "Win"
       },
       "beta_model": {
-        "spread_pick": -19.4,
+        "spread_pick": -21.6,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -1167,88 +1495,6 @@
       ]
     },
     {
-      "game_id": 401864522,
-      "season": 2026,
-      "week": 7,
-      "date": "2026-10-17",
-      "away_team": "Northern Illinois",
-      "home_team": "Wyoming",
-      "home_points": 41,
-      "away_points": 23,
-      "model": {
-        "spread_pick": -11.3,
-        "market_spread_close": -7.5,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 40.3,
-        "market_total_close": 42.2,
-        "total_lean": "Under",
-        "total_was_bet": false,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": -6.0,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": -7.8,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864524,
-      "season": 2026,
-      "week": 7,
-      "date": "2026-10-17",
-      "away_team": "UNLV",
-      "home_team": "Air Force",
-      "home_points": 41,
-      "away_points": 31,
-      "model": {
-        "spread_pick": -0.9,
-        "market_spread_close": -0.2,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 47.2,
-        "market_total_close": 49.0,
-        "total_lean": "Under",
-        "total_was_bet": false,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": -0.4,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": 4.7,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "your_bets": []
-    },
-    {
       "game_id": 401856808,
       "season": 2026,
       "week": 6,
@@ -1258,7 +1504,7 @@
       "home_points": 30,
       "away_points": 12,
       "model": {
-        "spread_pick": -18.5,
+        "spread_pick": -18.6,
         "market_spread_close": -20.8,
         "spread_lean": "Away",
         "spread_was_bet": true,
@@ -1274,7 +1520,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -14.9,
+        "spread_pick": -16.6,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -1290,58 +1536,45 @@
       "your_bets": []
     },
     {
-      "game_id": 401864518,
+      "game_id": 401864517,
       "season": 2026,
       "week": 6,
       "date": "2026-10-10",
-      "away_team": "North Dakota State",
-      "home_team": "UNLV",
+      "away_team": "Nevada",
+      "home_team": "UTEP",
       "home_points": 13,
-      "away_points": 7,
+      "away_points": 30,
       "model": {
-        "spread_pick": 10.5,
-        "market_spread_close": 2.8,
-        "spread_lean": "Away",
+        "spread_pick": 7.5,
+        "market_spread_close": 10.0,
+        "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
         "spread_is_seed_week": false,
-        "total_pick": 43.9,
-        "market_total_close": 47.5,
+        "total_pick": 45.0,
+        "market_total_close": 48.5,
         "total_lean": "Under",
         "total_was_bet": true,
         "total_result": "Win",
-        "ml_lean": "Away",
+        "ml_lean": "Home",
         "ml_was_bet": true,
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 4.2,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": 8.1,
-        "spread_lean": "Away",
+        "spread_pick": 6.2,
+        "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
         "agrees_with_model": true
       },
-      "your_bets": [
-        {
-          "date": "2026-10-10",
-          "week": 6,
-          "matchup": "North Dakota State @ UNLV",
-          "bet_type": "Spread",
-          "side": "North Dakota State",
-          "line": -3.5,
-          "odds": -102.0,
-          "stake": 1.0,
-          "result": "L",
-          "units": -1.0
-        }
-      ]
+      "ridge_model": {
+        "spread_pick": 4.9,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
     },
     {
       "game_id": 401864516,
@@ -1369,7 +1602,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 3.1,
+        "spread_pick": 4.2,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -1423,7 +1656,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -0.2,
+        "spread_pick": -1.2,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -1439,45 +1672,58 @@
       "your_bets": []
     },
     {
-      "game_id": 401864517,
+      "game_id": 401864518,
       "season": 2026,
       "week": 6,
       "date": "2026-10-10",
-      "away_team": "Nevada",
-      "home_team": "UTEP",
+      "away_team": "North Dakota State",
+      "home_team": "UNLV",
       "home_points": 13,
-      "away_points": 30,
+      "away_points": 7,
       "model": {
-        "spread_pick": 7.7,
-        "market_spread_close": 10.0,
-        "spread_lean": "Home",
+        "spread_pick": 10.5,
+        "market_spread_close": 2.8,
+        "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
         "spread_is_seed_week": false,
-        "total_pick": 45.0,
-        "market_total_close": 48.5,
+        "total_pick": 43.9,
+        "market_total_close": 47.5,
         "total_lean": "Under",
         "total_was_bet": true,
         "total_result": "Win",
-        "ml_lean": "Home",
+        "ml_lean": "Away",
         "ml_was_bet": true,
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 4.6,
-        "spread_lean": "Home",
+        "spread_pick": 5.3,
+        "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
         "agrees_with_model": true
       },
       "ridge_model": {
-        "spread_pick": 4.9,
-        "spread_lean": "Home",
+        "spread_pick": 8.1,
+        "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
         "agrees_with_model": true
       },
-      "your_bets": []
+      "your_bets": [
+        {
+          "date": "2026-10-10",
+          "week": 6,
+          "matchup": "North Dakota State @ UNLV",
+          "bet_type": "Spread",
+          "side": "North Dakota State",
+          "line": -3.5,
+          "odds": -102.0,
+          "stake": 1.0,
+          "result": "L",
+          "units": -1.0
+        }
+      ]
     },
     {
       "game_id": 401864513,
@@ -1489,7 +1735,7 @@
       "home_points": 16,
       "away_points": 20,
       "model": {
-        "spread_pick": -6.5,
+        "spread_pick": -6.6,
         "market_spread_close": -2.8,
         "spread_lean": "Home",
         "spread_was_bet": true,
@@ -1521,6 +1767,155 @@
       "your_bets": []
     },
     {
+      "game_id": 401864515,
+      "season": 2026,
+      "week": 5,
+      "date": "2026-10-03",
+      "away_team": "Wyoming",
+      "home_team": "North Dakota State",
+      "home_points": 28,
+      "away_points": 0,
+      "model": {
+        "spread_pick": -29.1,
+        "market_spread_close": -17.2,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 46.7,
+        "market_total_close": 44.5,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": -22.2,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -22.5,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": [
+        {
+          "date": "2026-10-03",
+          "week": 5,
+          "matchup": "Wyoming @ North Dakota State",
+          "bet_type": "Spread",
+          "side": "North Dakota State",
+          "line": -19.5,
+          "odds": -115.0,
+          "stake": 1.0,
+          "result": "W",
+          "units": 0.87
+        }
+      ]
+    },
+    {
+      "game_id": 401864514,
+      "season": 2026,
+      "week": 5,
+      "date": "2026-10-03",
+      "away_team": "UTEP",
+      "home_team": "New Mexico",
+      "home_points": 61,
+      "away_points": 7,
+      "model": {
+        "spread_pick": -28.6,
+        "market_spread_close": -23.2,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 43.7,
+        "market_total_close": 47.8,
+        "total_lean": "Under",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -21.4,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": -22.3,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": [
+        {
+          "date": "2026-10-03",
+          "week": 5,
+          "matchup": "UTEP @ New Mexico",
+          "bet_type": "Spread",
+          "side": "New Mexico",
+          "line": -22.5,
+          "odds": -110.0,
+          "stake": 1.0,
+          "result": "W",
+          "units": 0.91
+        }
+      ]
+    },
+    {
+      "game_id": 401858247,
+      "season": 2026,
+      "week": 5,
+      "date": "2026-10-03",
+      "away_team": "California",
+      "home_team": "UNLV",
+      "home_points": 39,
+      "away_points": 31,
+      "model": {
+        "spread_pick": -5.4,
+        "market_spread_close": -1.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 45.6,
+        "market_total_close": 52.2,
+        "total_lean": "Under",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": -7.3,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -15.4,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
       "game_id": 401862791,
       "season": 2026,
       "week": 5,
@@ -1546,11 +1941,11 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": -1.4,
-        "spread_lean": "Away",
+        "spread_pick": -2.0,
+        "spread_lean": "Home",
         "spread_was_bet": false,
-        "spread_result": "Loss",
-        "agrees_with_model": true
+        "spread_result": "Win",
+        "agrees_with_model": false
       },
       "ridge_model": {
         "spread_pick": -8.4,
@@ -1587,153 +1982,45 @@
       ]
     },
     {
-      "game_id": 401864514,
+      "game_id": 401860895,
       "season": 2026,
-      "week": 5,
-      "date": "2026-10-03",
-      "away_team": "UTEP",
-      "home_team": "New Mexico",
-      "home_points": 61,
-      "away_points": 7,
+      "week": 4,
+      "date": "2026-09-27",
+      "away_team": "Oregon State",
+      "home_team": "UTEP",
+      "home_points": 7,
+      "away_points": 33,
       "model": {
-        "spread_pick": -28.7,
-        "market_spread_close": -23.2,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
+        "spread_pick": 12.1,
+        "market_spread_close": 11.5,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
         "spread_result": "Win",
         "spread_is_seed_week": false,
-        "total_pick": 43.7,
-        "market_total_close": 47.8,
+        "total_pick": 50.9,
+        "market_total_close": 56.5,
         "total_lean": "Under",
         "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Win"
+        "total_result": "Win",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -20.6,
-        "spread_lean": "Away",
+        "spread_pick": 1.9,
+        "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
         "agrees_with_model": false
       },
       "ridge_model": {
-        "spread_pick": -22.3,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": [
-        {
-          "date": "2026-10-03",
-          "week": 5,
-          "matchup": "UTEP @ New Mexico",
-          "bet_type": "Spread",
-          "side": "New Mexico",
-          "line": -22.5,
-          "odds": -110.0,
-          "stake": 1.0,
-          "result": "W",
-          "units": 0.91
-        }
-      ]
-    },
-    {
-      "game_id": 401858247,
-      "season": 2026,
-      "week": 5,
-      "date": "2026-10-03",
-      "away_team": "California",
-      "home_team": "UNLV",
-      "home_points": 39,
-      "away_points": 31,
-      "model": {
-        "spread_pick": -5.5,
-        "market_spread_close": -1.8,
+        "spread_pick": -3.6,
         "spread_lean": "Home",
         "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 45.6,
-        "market_total_close": 52.2,
-        "total_lean": "Under",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Win"
-      },
-      "beta_model": {
-        "spread_pick": -6.9,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -15.4,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
+        "spread_result": "Loss",
+        "agrees_with_model": false
       },
       "your_bets": []
-    },
-    {
-      "game_id": 401864515,
-      "season": 2026,
-      "week": 5,
-      "date": "2026-10-03",
-      "away_team": "Wyoming",
-      "home_team": "North Dakota State",
-      "home_points": 28,
-      "away_points": 0,
-      "model": {
-        "spread_pick": -29.1,
-        "market_spread_close": -17.2,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 46.7,
-        "market_total_close": 44.5,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Win"
-      },
-      "beta_model": {
-        "spread_pick": -21.2,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -22.5,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": [
-        {
-          "date": "2026-10-03",
-          "week": 5,
-          "matchup": "Wyoming @ North Dakota State",
-          "bet_type": "Spread",
-          "side": "North Dakota State",
-          "line": -19.5,
-          "odds": -115.0,
-          "stake": 1.0,
-          "result": "W",
-          "units": 0.87
-        }
-      ]
     },
     {
       "game_id": 401864509,
@@ -1761,7 +2048,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 0.6,
+        "spread_pick": 1.6,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -1777,43 +2064,97 @@
       "your_bets": []
     },
     {
-      "game_id": 401860895,
+      "game_id": 401864512,
       "season": 2026,
       "week": 4,
-      "date": "2026-09-27",
-      "away_team": "Oregon State",
-      "home_team": "UTEP",
-      "home_points": 7,
-      "away_points": 33,
+      "date": "2026-09-26",
+      "away_team": "UNLV",
+      "home_team": "Akron",
+      "home_points": 10,
+      "away_points": 38,
       "model": {
-        "spread_pick": 12.1,
-        "market_spread_close": 11.5,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
+        "spread_pick": 6.8,
+        "market_spread_close": 13.5,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
         "spread_is_seed_week": false,
-        "total_pick": 50.9,
-        "market_total_close": 56.5,
+        "total_pick": 47.8,
+        "market_total_close": 52.8,
         "total_lean": "Under",
         "total_was_bet": true,
         "total_result": "Win",
-        "ml_lean": "Away",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Loss"
+      },
+      "beta_model": {
+        "spread_pick": 8.4,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": 1.5,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": [
+        {
+          "date": "2026-09-26",
+          "week": 4,
+          "matchup": "UNLV @ Akron",
+          "bet_type": "Spread",
+          "side": "Akron",
+          "line": 13.5,
+          "odds": -110.0,
+          "stake": 1.5,
+          "result": "L",
+          "units": -1.5
+        }
+      ]
+    },
+    {
+      "game_id": 401864510,
+      "season": 2026,
+      "week": 4,
+      "date": "2026-09-26",
+      "away_team": "Hawai'i",
+      "home_team": "Wyoming",
+      "home_points": 27,
+      "away_points": 10,
+      "model": {
+        "spread_pick": 1.6,
+        "market_spread_close": 2.2,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 44.9,
+        "market_total_close": 44.5,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Loss",
+        "ml_lean": "Home",
         "ml_was_bet": false,
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 2.1,
+        "spread_pick": 0.6,
         "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
+        "spread_was_bet": false,
+        "spread_result": "Win",
         "agrees_with_model": false
       },
       "ridge_model": {
-        "spread_pick": -3.6,
-        "spread_lean": "Home",
+        "spread_pick": 6.0,
+        "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
-        "agrees_with_model": false
+        "agrees_with_model": true
       },
       "your_bets": []
     },
@@ -1827,7 +2168,7 @@
       "home_points": 35,
       "away_points": 14,
       "model": {
-        "spread_pick": -8.1,
+        "spread_pick": -7.9,
         "market_spread_close": -8.8,
         "spread_lean": "Home",
         "spread_was_bet": false,
@@ -1843,7 +2184,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -2.8,
+        "spread_pick": -3.5,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -1884,7 +2225,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 10.7,
+        "spread_pick": 12.7,
         "spread_lean": "Away",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -1913,97 +2254,43 @@
       ]
     },
     {
-      "game_id": 401864512,
+      "game_id": 401860888,
       "season": 2026,
-      "week": 4,
-      "date": "2026-09-26",
-      "away_team": "UNLV",
-      "home_team": "Akron",
+      "week": 3,
+      "date": "2026-09-20",
+      "away_team": "Fresno State",
+      "home_team": "San Jos\u00e9 State",
       "home_points": 10,
-      "away_points": 38,
+      "away_points": 26,
       "model": {
-        "spread_pick": 6.7,
-        "market_spread_close": 13.5,
+        "spread_pick": 2.9,
+        "market_spread_close": 4.0,
         "spread_lean": "Home",
-        "spread_was_bet": true,
+        "spread_was_bet": false,
         "spread_result": "Loss",
         "spread_is_seed_week": false,
-        "total_pick": 47.8,
-        "market_total_close": 52.8,
+        "total_pick": 46.5,
+        "market_total_close": 47.5,
         "total_lean": "Under",
-        "total_was_bet": true,
+        "total_was_bet": false,
         "total_result": "Win",
         "ml_lean": "Home",
         "ml_was_bet": true,
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 7.6,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": 1.5,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "your_bets": [
-        {
-          "date": "2026-09-26",
-          "week": 4,
-          "matchup": "UNLV @ Akron",
-          "bet_type": "Spread",
-          "side": "Akron",
-          "line": 13.5,
-          "odds": -110.0,
-          "stake": 1.5,
-          "result": "L",
-          "units": -1.5
-        }
-      ]
-    },
-    {
-      "game_id": 401864510,
-      "season": 2026,
-      "week": 4,
-      "date": "2026-09-26",
-      "away_team": "Hawai'i",
-      "home_team": "Wyoming",
-      "home_points": 27,
-      "away_points": 10,
-      "model": {
-        "spread_pick": 1.5,
-        "market_spread_close": 2.2,
+        "spread_pick": 11.6,
         "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Loss",
-        "spread_is_seed_week": false,
-        "total_pick": 44.9,
-        "market_total_close": 44.5,
-        "total_lean": "Over",
-        "total_was_bet": false,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": 0.8,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
+        "spread_was_bet": true,
         "spread_result": "Win",
         "agrees_with_model": false
       },
       "ridge_model": {
-        "spread_pick": 6.0,
+        "spread_pick": 3.1,
         "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": false
       },
       "your_bets": []
     },
@@ -2033,7 +2320,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -20.2,
+        "spread_pick": -21.5,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -2074,7 +2361,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": 17.9,
+        "spread_pick": 16.9,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -2090,43 +2377,43 @@
       "your_bets": []
     },
     {
-      "game_id": 401860888,
+      "game_id": 401856690,
       "season": 2026,
       "week": 3,
-      "date": "2026-09-20",
-      "away_team": "Fresno State",
-      "home_team": "San Jos\u00e9 State",
-      "home_points": 10,
-      "away_points": 26,
+      "date": "2026-09-19",
+      "away_team": "New Mexico",
+      "home_team": "Oklahoma",
+      "home_points": 14,
+      "away_points": 6,
       "model": {
-        "spread_pick": 2.9,
-        "market_spread_close": 4.0,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Loss",
+        "spread_pick": -15.4,
+        "market_spread_close": -21.2,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
         "spread_is_seed_week": false,
-        "total_pick": 46.5,
-        "market_total_close": 47.5,
+        "total_pick": 37.0,
+        "market_total_close": 45.5,
         "total_lean": "Under",
-        "total_was_bet": false,
+        "total_was_bet": true,
         "total_result": "Win",
-        "ml_lean": "Home",
+        "ml_lean": "Away",
         "ml_was_bet": true,
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 11.0,
+        "spread_pick": -14.8,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
-        "agrees_with_model": false
+        "agrees_with_model": true
       },
       "ridge_model": {
-        "spread_pick": 3.1,
+        "spread_pick": -14.1,
         "spread_lean": "Away",
-        "spread_was_bet": false,
+        "spread_was_bet": true,
         "spread_result": "Win",
-        "agrees_with_model": false
+        "agrees_with_model": true
       },
       "your_bets": []
     },
@@ -2156,7 +2443,7 @@
         "ml_result": "Win"
       },
       "beta_model": {
-        "spread_pick": -9.6,
+        "spread_pick": -9.9,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -2234,11 +2521,11 @@
         "ml_result": "Win"
       },
       "beta_model": {
-        "spread_pick": 2.4,
-        "spread_lean": "Home",
+        "spread_pick": 3.9,
+        "spread_lean": "Away",
         "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
+        "spread_result": "Loss",
+        "agrees_with_model": false
       },
       "ridge_model": {
         "spread_pick": -3.6,
@@ -2275,11 +2562,11 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -31.9,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
+        "spread_pick": -33.6,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": false
       },
       "ridge_model": {
         "spread_pick": -35.0,
@@ -2287,170 +2574,6 @@
         "spread_was_bet": false,
         "spread_result": "Win",
         "agrees_with_model": false
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401856690,
-      "season": 2026,
-      "week": 3,
-      "date": "2026-09-19",
-      "away_team": "New Mexico",
-      "home_team": "Oklahoma",
-      "home_points": 14,
-      "away_points": 6,
-      "model": {
-        "spread_pick": -15.4,
-        "market_spread_close": -21.2,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 37.0,
-        "market_total_close": 45.5,
-        "total_lean": "Under",
-        "total_was_bet": true,
-        "total_result": "Win",
-        "ml_lean": "Away",
-        "ml_was_bet": true,
-        "ml_result": "Loss"
-      },
-      "beta_model": {
-        "spread_pick": -14.5,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -14.1,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864578,
-      "season": 2026,
-      "week": 2,
-      "date": "2026-09-13",
-      "away_team": "New Mexico State",
-      "home_team": "Hawai'i",
-      "home_points": 29,
-      "away_points": 19,
-      "model": {
-        "spread_pick": -8.6,
-        "market_spread_close": -7.5,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "spread_is_seed_week": false,
-        "total_pick": 55.2,
-        "market_total_close": 50.2,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Away",
-        "ml_was_bet": true,
-        "ml_result": "Loss"
-      },
-      "beta_model": {
-        "spread_pick": -12.5,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -14.1,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864505,
-      "season": 2026,
-      "week": 2,
-      "date": "2026-09-13",
-      "away_team": "Texas Southern",
-      "home_team": "UTEP",
-      "home_points": 51,
-      "away_points": 10,
-      "model": {
-        "spread_pick": -18.5,
-        "market_spread_close": -27.2,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "spread_is_seed_week": false,
-        "total_pick": 55.2,
-        "market_total_close": 53.5,
-        "total_lean": "Over",
-        "total_was_bet": false,
-        "total_result": "Win",
-        "ml_lean": "Away",
-        "ml_was_bet": true,
-        "ml_result": "Loss"
-      },
-      "beta_model": {
-        "spread_pick": -19.9,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -14.6,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864500,
-      "season": 2026,
-      "week": 2,
-      "date": "2026-09-13",
-      "away_team": "Montana State",
-      "home_team": "Nevada",
-      "home_points": 7,
-      "away_points": 20,
-      "model": {
-        "spread_pick": -32.8,
-        "market_spread_close": 5.0,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "spread_is_seed_week": false,
-        "total_pick": 55.3,
-        "market_total_close": 51.5,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Loss"
-      },
-      "beta_model": {
-        "spread_pick": -11.6,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -17.2,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": true
       },
       "your_bets": []
     },
@@ -2480,7 +2603,7 @@
         "ml_result": "Win"
       },
       "beta_model": {
-        "spread_pick": 14.9,
+        "spread_pick": 14.3,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -2537,58 +2660,127 @@
       "your_bets": []
     },
     {
-      "game_id": 401862705,
+      "game_id": 401864578,
       "season": 2026,
       "week": 2,
-      "date": "2026-09-12",
-      "away_team": "UNLV",
-      "home_team": "North Texas",
-      "home_points": 44,
-      "away_points": 6,
+      "date": "2026-09-13",
+      "away_team": "New Mexico State",
+      "home_team": "Hawai'i",
+      "home_points": 29,
+      "away_points": 19,
       "model": {
-        "spread_pick": -4.8,
-        "market_spread_close": 2.8,
+        "spread_pick": -8.8,
+        "market_spread_close": -7.5,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 55.2,
+        "market_total_close": 50.2,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -13.2,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -14.1,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864505,
+      "season": 2026,
+      "week": 2,
+      "date": "2026-09-13",
+      "away_team": "Texas Southern",
+      "home_team": "UTEP",
+      "home_points": 51,
+      "away_points": 10,
+      "model": {
+        "spread_pick": -18.5,
+        "market_spread_close": -27.2,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
         "spread_is_seed_week": false,
-        "total_pick": 63.2,
-        "market_total_close": 58.2,
+        "total_pick": 55.2,
+        "market_total_close": 53.5,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Win",
+        "ml_lean": "Away",
+        "ml_was_bet": true,
+        "ml_result": "Loss"
+      },
+      "beta_model": {
+        "spread_pick": -20.6,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -14.6,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864500,
+      "season": 2026,
+      "week": 2,
+      "date": "2026-09-13",
+      "away_team": "Montana State",
+      "home_team": "Nevada",
+      "home_points": 7,
+      "away_points": 20,
+      "model": {
+        "spread_pick": -32.8,
+        "market_spread_close": 5.0,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "spread_is_seed_week": false,
+        "total_pick": 55.3,
+        "market_total_close": 51.5,
         "total_lean": "Over",
         "total_was_bet": true,
         "total_result": "Loss",
         "ml_lean": "Home",
         "ml_was_bet": true,
-        "ml_result": "Win"
+        "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": 1.7,
+        "spread_pick": -13.5,
         "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
         "agrees_with_model": true
       },
       "ridge_model": {
-        "spread_pick": -3.6,
+        "spread_pick": -17.2,
         "spread_lean": "Home",
         "spread_was_bet": true,
-        "spread_result": "Win",
+        "spread_result": "Loss",
         "agrees_with_model": true
       },
-      "your_bets": [
-        {
-          "date": "2026-09-12",
-          "week": 2,
-          "matchup": "UNLV @ North Texas",
-          "bet_type": "Spread",
-          "side": "North Texas",
-          "line": 3.5,
-          "odds": -114.0,
-          "stake": 1.0,
-          "result": "W",
-          "units": 0.88
-        }
-      ]
+      "your_bets": []
     },
     {
       "game_id": 401865252,
@@ -2616,7 +2808,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -27.4,
+        "spread_pick": -27.1,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -2657,7 +2849,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -21.7,
+        "spread_pick": -22.2,
         "spread_lean": "Away",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -2698,7 +2890,7 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": -15.4,
+        "spread_pick": -16.4,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -2714,6 +2906,142 @@
       "your_bets": []
     },
     {
+      "game_id": 401862705,
+      "season": 2026,
+      "week": 2,
+      "date": "2026-09-12",
+      "away_team": "UNLV",
+      "home_team": "North Texas",
+      "home_points": 44,
+      "away_points": 6,
+      "model": {
+        "spread_pick": -4.8,
+        "market_spread_close": 2.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": false,
+        "total_pick": 63.2,
+        "market_total_close": 58.2,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": 1.1,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -3.6,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": [
+        {
+          "date": "2026-09-12",
+          "week": 2,
+          "matchup": "UNLV @ North Texas",
+          "bet_type": "Spread",
+          "side": "North Texas",
+          "line": 3.5,
+          "odds": -114.0,
+          "stake": 1.0,
+          "result": "W",
+          "units": 0.88
+        }
+      ]
+    },
+    {
+      "game_id": 401864432,
+      "season": 2026,
+      "week": 1,
+      "date": "2026-09-06",
+      "away_team": "Western Kentucky",
+      "home_team": "Nevada",
+      "home_points": 49,
+      "away_points": 14,
+      "model": {
+        "spread_pick": -3.8,
+        "market_spread_close": 0.2,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": true,
+        "total_pick": 51.8,
+        "market_total_close": 51.5,
+        "total_lean": "Over",
+        "total_was_bet": false,
+        "total_result": "Win",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": 7.1,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": 3.3,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864497,
+      "season": 2026,
+      "week": 1,
+      "date": "2026-09-06",
+      "away_team": "UNLV",
+      "home_team": "Hawai'i",
+      "home_points": 6,
+      "away_points": 21,
+      "model": {
+        "spread_pick": 3.6,
+        "market_spread_close": 2.8,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "spread_is_seed_week": true,
+        "total_pick": 54.6,
+        "market_total_close": 55.5,
+        "total_lean": "Under",
+        "total_was_bet": false,
+        "total_result": "Win",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -1.7,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": 2.9,
+        "spread_lean": "Away",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
       "game_id": 401864498,
       "season": 2026,
       "week": 1,
@@ -2723,7 +3051,7 @@
       "home_points": 38,
       "away_points": 7,
       "model": {
-        "spread_pick": -14.8,
+        "spread_pick": -14.9,
         "market_spread_close": -11.2,
         "spread_lean": "Home",
         "spread_was_bet": true,
@@ -2739,7 +3067,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -11.4,
+        "spread_pick": -11.1,
         "spread_lean": "Home",
         "spread_was_bet": false,
         "spread_result": "Win",
@@ -2768,125 +3096,43 @@
       ]
     },
     {
-      "game_id": 401864497,
-      "season": 2026,
-      "week": 1,
-      "date": "2026-09-06",
-      "away_team": "UNLV",
-      "home_team": "Hawai'i",
-      "home_points": 6,
-      "away_points": 21,
-      "model": {
-        "spread_pick": 3.6,
-        "market_spread_close": 2.8,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "spread_is_seed_week": true,
-        "total_pick": 54.6,
-        "market_total_close": 55.5,
-        "total_lean": "Under",
-        "total_was_bet": false,
-        "total_result": "Win",
-        "ml_lean": "Away",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": -1.3,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": 2.9,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864432,
-      "season": 2026,
-      "week": 1,
-      "date": "2026-09-06",
-      "away_team": "Western Kentucky",
-      "home_team": "Nevada",
-      "home_points": 49,
-      "away_points": 14,
-      "model": {
-        "spread_pick": -3.7,
-        "market_spread_close": 0.2,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": true,
-        "total_pick": 51.8,
-        "market_total_close": 51.5,
-        "total_lean": "Over",
-        "total_was_bet": false,
-        "total_result": "Win",
-        "ml_lean": "Away",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": 6.9,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": 3.3,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401860878,
+      "game_id": 401858426,
       "season": 2026,
       "week": 1,
       "date": "2026-09-05",
-      "away_team": "Wyoming",
-      "home_team": "Colorado State",
-      "home_points": 35,
-      "away_points": 13,
+      "away_team": "Northern Illinois",
+      "home_team": "Iowa",
+      "home_points": 40,
+      "away_points": 0,
       "model": {
-        "spread_pick": -5.2,
-        "market_spread_close": -2.8,
+        "spread_pick": -39.8,
+        "market_spread_close": -31.8,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Win",
         "spread_is_seed_week": true,
-        "total_pick": 49.3,
-        "market_total_close": 46.0,
+        "total_pick": 47.8,
+        "market_total_close": 44.5,
         "total_lean": "Over",
         "total_was_bet": true,
-        "total_result": "Win",
+        "total_result": "Loss",
         "ml_lean": "Home",
         "ml_was_bet": false,
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -2.9,
-        "spread_lean": "Home",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
+        "spread_pick": -25.7,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
       },
       "ridge_model": {
-        "spread_pick": -7.8,
-        "spread_lean": "Home",
+        "spread_pick": -28.3,
+        "spread_lean": "Away",
         "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
+        "spread_result": "Loss",
+        "agrees_with_model": false
       },
       "your_bets": []
     },
@@ -2916,7 +3162,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -28.2,
+        "spread_pick": -28.6,
         "spread_lean": "Away",
         "spread_was_bet": false,
         "spread_result": "Loss",
@@ -2957,7 +3203,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -31.3,
+        "spread_pick": -30.9,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -2986,47 +3232,6 @@
       ]
     },
     {
-      "game_id": 401858426,
-      "season": 2026,
-      "week": 1,
-      "date": "2026-09-05",
-      "away_team": "Northern Illinois",
-      "home_team": "Iowa",
-      "home_points": 40,
-      "away_points": 0,
-      "model": {
-        "spread_pick": -39.8,
-        "market_spread_close": -31.8,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": true,
-        "total_pick": 47.8,
-        "market_total_close": 44.5,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Home",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": -25.8,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": -28.3,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "your_bets": []
-    },
-    {
       "game_id": 401864499,
       "season": 2026,
       "week": 1,
@@ -3052,7 +3257,7 @@
         "ml_result": null
       },
       "beta_model": {
-        "spread_pick": -35.4,
+        "spread_pick": -35.2,
         "spread_lean": "Away",
         "spread_was_bet": true,
         "spread_result": "Win",
@@ -3063,6 +3268,47 @@
         "spread_lean": "Home",
         "spread_was_bet": false,
         "spread_result": "Loss",
+        "agrees_with_model": true
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401860878,
+      "season": 2026,
+      "week": 1,
+      "date": "2026-09-05",
+      "away_team": "Wyoming",
+      "home_team": "Colorado State",
+      "home_points": 35,
+      "away_points": 13,
+      "model": {
+        "spread_pick": -5.2,
+        "market_spread_close": -2.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": true,
+        "total_pick": 49.3,
+        "market_total_close": 46.0,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Win",
+        "ml_lean": "Home",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -2.4,
+        "spread_lean": "Home",
+        "spread_was_bet": false,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -7.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
         "agrees_with_model": true
       },
       "your_bets": []
@@ -3093,7 +3339,7 @@
         "ml_result": "Loss"
       },
       "beta_model": {
-        "spread_pick": -10.6,
+        "spread_pick": -9.6,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -3147,7 +3393,7 @@
         "ml_result": "Win"
       },
       "beta_model": {
-        "spread_pick": -7.1,
+        "spread_pick": -7.0,
         "spread_lean": "Home",
         "spread_was_bet": true,
         "spread_result": "Loss",
@@ -3174,6 +3420,88 @@
           "units": -5.0
         }
       ]
+    },
+    {
+      "game_id": 401858201,
+      "season": 2026,
+      "week": 1,
+      "date": "2026-08-29",
+      "away_team": "Hawai'i",
+      "home_team": "Stanford",
+      "home_points": 37,
+      "away_points": 27,
+      "model": {
+        "spread_pick": -11.8,
+        "market_spread_close": -4.8,
+        "spread_lean": "Home",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": true,
+        "total_pick": 51.5,
+        "market_total_close": 48.5,
+        "total_lean": "Over",
+        "total_was_bet": true,
+        "total_result": "Win",
+        "ml_lean": "Home",
+        "ml_was_bet": true,
+        "ml_result": "Win"
+      },
+      "beta_model": {
+        "spread_pick": 1.0,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "ridge_model": {
+        "spread_pick": -1.5,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Loss",
+        "agrees_with_model": false
+      },
+      "your_bets": []
+    },
+    {
+      "game_id": 401864494,
+      "season": 2026,
+      "week": 1,
+      "date": "2026-08-29",
+      "away_team": "San Jos\u00e9 State",
+      "home_team": "USC",
+      "home_points": 42,
+      "away_points": 26,
+      "model": {
+        "spread_pick": -27.5,
+        "market_spread_close": -37.2,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "spread_is_seed_week": true,
+        "total_pick": 53.3,
+        "market_total_close": 61.0,
+        "total_lean": "Under",
+        "total_was_bet": true,
+        "total_result": "Loss",
+        "ml_lean": "Away",
+        "ml_was_bet": false,
+        "ml_result": null
+      },
+      "beta_model": {
+        "spread_pick": -34.5,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "ridge_model": {
+        "spread_pick": -34.6,
+        "spread_lean": "Away",
+        "spread_was_bet": true,
+        "spread_result": "Win",
+        "agrees_with_model": true
+      },
+      "your_bets": []
     },
     {
       "game_id": 401864577,
@@ -3240,88 +3568,6 @@
           "units": 1.75
         }
       ]
-    },
-    {
-      "game_id": 401858201,
-      "season": 2026,
-      "week": 1,
-      "date": "2026-08-29",
-      "away_team": "Hawai'i",
-      "home_team": "Stanford",
-      "home_points": 37,
-      "away_points": 27,
-      "model": {
-        "spread_pick": -11.7,
-        "market_spread_close": -4.8,
-        "spread_lean": "Home",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": true,
-        "total_pick": 51.5,
-        "market_total_close": 48.5,
-        "total_lean": "Over",
-        "total_was_bet": true,
-        "total_result": "Win",
-        "ml_lean": "Home",
-        "ml_was_bet": true,
-        "ml_result": "Win"
-      },
-      "beta_model": {
-        "spread_pick": 0.6,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "ridge_model": {
-        "spread_pick": -1.5,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Loss",
-        "agrees_with_model": false
-      },
-      "your_bets": []
-    },
-    {
-      "game_id": 401864494,
-      "season": 2026,
-      "week": 1,
-      "date": "2026-08-29",
-      "away_team": "San Jos\u00e9 State",
-      "home_team": "USC",
-      "home_points": 42,
-      "away_points": 26,
-      "model": {
-        "spread_pick": -27.5,
-        "market_spread_close": -37.2,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "spread_is_seed_week": true,
-        "total_pick": 53.3,
-        "market_total_close": 61.0,
-        "total_lean": "Under",
-        "total_was_bet": true,
-        "total_result": "Loss",
-        "ml_lean": "Away",
-        "ml_was_bet": false,
-        "ml_result": null
-      },
-      "beta_model": {
-        "spread_pick": -35.9,
-        "spread_lean": "Away",
-        "spread_was_bet": false,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "ridge_model": {
-        "spread_pick": -34.6,
-        "spread_lean": "Away",
-        "spread_was_bet": true,
-        "spread_result": "Win",
-        "agrees_with_model": true
-      },
-      "your_bets": []
     }
   ]
 }

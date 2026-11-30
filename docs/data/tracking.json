@@ -1,34 +1,34 @@
 {
   "meta": {
-    "generated_at": "2026-11-27T16:22:40Z",
+    "generated_at": "2026-11-30T18:22:14Z",
     "current_week": {
       "season": 2026,
-      "week": 13
+      "week": 14
     }
   },
   "tracking": {
     "model": {
       "season": 2026,
-      "n_games": 74,
+      "n_games": 80,
       "spread": {
-        "n_bets": 73,
-        "wins": 41,
-        "losses": 32,
+        "n_bets": 79,
+        "wins": 44,
+        "losses": 35,
         "pushes": 1,
-        "win_rate": 0.5616,
-        "units": 5.27,
-        "n_real_edge_bets": 50,
-        "real_edge_win_rate": 0.551
+        "win_rate": 0.557,
+        "units": 5.0,
+        "n_real_edge_bets": 54,
+        "real_edge_win_rate": 0.5283
       },
       "total": {
-        "n_bets": 73,
-        "wins": 34,
-        "losses": 39,
+        "n_bets": 79,
+        "wins": 36,
+        "losses": 43,
         "pushes": 1,
-        "win_rate": 0.4658,
-        "units": -8.09,
-        "n_real_edge_bets": 45,
-        "real_edge_win_rate": 0.5
+        "win_rate": 0.4557,
+        "units": -10.27,
+        "n_real_edge_bets": 49,
+        "real_edge_win_rate": 0.4792
       },
       "moneyline": {
         "n_bets": 34,
@@ -36,11 +36,11 @@
         "losses": 18,
         "pushes": 0,
         "win_rate": 0.4706,
-        "units": 7.46,
+        "units": 7.94,
         "n_real_edge_bets": null,
         "real_edge_win_rate": null
       },
-      "upset_calls": 19,
+      "upset_calls": 20,
       "upset_wins": 10,
       "note": "Hypothetical flat 1-unit-per-bet tracking of the live model's own picks (spread/total at -110, moneyline at the real posted odds) -- not your personal bets. Week 1's spread record includes the seed week -- it uses the Moore seed exactly as pasted, which already reflects that week's own results, so it's informational only, not a genuine out-of-sample prediction (see moore_seed_2026.py)."
     },
@@ -1451,38 +1451,38 @@
     },
     "beta_model": {
       "season": 2026,
-      "n_games": 74,
+      "n_games": 80,
       "spread": {
-        "n_bets": 73,
-        "wins": 37,
-        "losses": 36,
+        "n_bets": 79,
+        "wins": 39,
+        "losses": 40,
         "pushes": 1,
-        "win_rate": 0.5068,
-        "units": -2.36,
-        "n_real_edge_bets": 54,
-        "real_edge_wins": 23,
-        "real_edge_losses": 30,
-        "real_edge_win_rate": 0.434
+        "win_rate": 0.4937,
+        "units": -4.55,
+        "n_real_edge_bets": 58,
+        "real_edge_wins": 26,
+        "real_edge_losses": 31,
+        "real_edge_win_rate": 0.4561
       },
-      "agree_rate": 0.5676,
+      "agree_rate": 0.5625,
       "note": null
     },
     "ridge_model": {
       "season": 2026,
-      "n_games": 74,
+      "n_games": 80,
       "spread": {
-        "n_bets": 73,
-        "wins": 39,
-        "losses": 34,
+        "n_bets": 79,
+        "wins": 41,
+        "losses": 38,
         "pushes": 1,
-        "win_rate": 0.5342,
-        "units": 1.45,
-        "n_real_edge_bets": 57,
-        "real_edge_wins": 28,
-        "real_edge_losses": 28,
-        "real_edge_win_rate": 0.5
+        "win_rate": 0.519,
+        "units": -0.73,
+        "n_real_edge_bets": 61,
+        "real_edge_wins": 29,
+        "real_edge_losses": 31,
+        "real_edge_win_rate": 0.4833
       },
-      "agree_rate": 0.6757,
+      "agree_rate": 0.6875,
       "note": null
     }
   }
