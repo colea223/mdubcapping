@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T18:22:14Z",
+    "generated_at": "2026-11-30T20:49:43Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -60,32 +60,6 @@
       "away_points": null
     },
     {
-      "game_id": 401869533,
-      "week": 14,
-      "date": "2026-12-05",
-      "start_time": "2026-12-05T01:00:00Z",
-      "away_team": "Texas Tech",
-      "home_team": "Utah",
-      "home_conf": "Big 12",
-      "away_conf": "Big 12",
-      "home_record": [
-        12,
-        0
-      ],
-      "away_record": [
-        11,
-        1
-      ],
-      "market_spread_home": -2.5,
-      "market_total": 61.5,
-      "home_moneyline": -141,
-      "away_moneyline": 120,
-      "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
-    },
-    {
       "game_id": 401869542,
       "week": 14,
       "date": "2026-12-05",
@@ -106,6 +80,32 @@
       "market_total": 57.8,
       "home_moneyline": -738,
       "away_moneyline": 512,
+      "manual_line_used": false,
+      "completed": false,
+      "home_points": null,
+      "away_points": null
+    },
+    {
+      "game_id": 401869533,
+      "week": 14,
+      "date": "2026-12-05",
+      "start_time": "2026-12-05T01:00:00Z",
+      "away_team": "Texas Tech",
+      "home_team": "Utah",
+      "home_conf": "Big 12",
+      "away_conf": "Big 12",
+      "home_record": [
+        12,
+        0
+      ],
+      "away_record": [
+        11,
+        1
+      ],
+      "market_spread_home": -2.5,
+      "market_total": 61.5,
+      "home_moneyline": -141,
+      "away_moneyline": 120,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -216,32 +216,6 @@
       "away_points": null
     },
     {
-      "game_id": 401869532,
-      "week": 14,
-      "date": "2026-12-06",
-      "start_time": "2026-12-06T01:00:00Z",
-      "away_team": "North Texas",
-      "home_team": "UTSA",
-      "home_conf": "American Athletic",
-      "away_conf": "American Athletic",
-      "home_record": [
-        10,
-        2
-      ],
-      "away_record": [
-        8,
-        4
-      ],
-      "market_spread_home": -7.5,
-      "market_total": 54.2,
-      "home_moneyline": -302,
-      "away_moneyline": 248,
-      "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
-    },
-    {
       "game_id": 401869534,
       "week": 14,
       "date": "2026-12-06",
@@ -262,6 +236,32 @@
       "market_total": 38.2,
       "home_moneyline": 458,
       "away_moneyline": -625,
+      "manual_line_used": false,
+      "completed": false,
+      "home_points": null,
+      "away_points": null
+    },
+    {
+      "game_id": 401869532,
+      "week": 14,
+      "date": "2026-12-06",
+      "start_time": "2026-12-06T01:00:00Z",
+      "away_team": "North Texas",
+      "home_team": "UTSA",
+      "home_conf": "American Athletic",
+      "away_conf": "American Athletic",
+      "home_record": [
+        10,
+        2
+      ],
+      "away_record": [
+        8,
+        4
+      ],
+      "market_spread_home": -7.5,
+      "market_total": 54.2,
+      "home_moneyline": -302,
+      "away_moneyline": 248,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
