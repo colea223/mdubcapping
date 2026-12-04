@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T20:49:43Z",
+    "generated_at": "2026-12-04T00:34:58Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -24,10 +24,10 @@
         9,
         3
       ],
-      "market_spread_home": -13.2,
-      "market_total": 51.5,
-      "home_moneyline": -550,
-      "away_moneyline": 410,
+      "market_spread_home": -12.0,
+      "market_total": 50.8,
+      "home_moneyline": -535,
+      "away_moneyline": 400,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -51,35 +51,9 @@
         3
       ],
       "market_spread_home": -3.0,
-      "market_total": 51.5,
-      "home_moneyline": -159,
-      "away_moneyline": 134,
-      "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
-    },
-    {
-      "game_id": 401869542,
-      "week": 14,
-      "date": "2026-12-05",
-      "start_time": "2026-12-05T01:00:00Z",
-      "away_team": "San Diego State",
-      "home_team": "Boise State",
-      "home_conf": "Pac-12",
-      "away_conf": "Pac-12",
-      "home_record": [
-        10,
-        2
-      ],
-      "away_record": [
-        6,
-        6
-      ],
-      "market_spread_home": -16.8,
-      "market_total": 57.8,
-      "home_moneyline": -738,
-      "away_moneyline": 512,
+      "market_total": 51.8,
+      "home_moneyline": -166,
+      "away_moneyline": 140,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -104,8 +78,34 @@
       ],
       "market_spread_home": -2.5,
       "market_total": 61.5,
-      "home_moneyline": -141,
-      "away_moneyline": 120,
+      "home_moneyline": -138,
+      "away_moneyline": 117,
+      "manual_line_used": false,
+      "completed": false,
+      "home_points": null,
+      "away_points": null
+    },
+    {
+      "game_id": 401869542,
+      "week": 14,
+      "date": "2026-12-05",
+      "start_time": "2026-12-05T01:00:00Z",
+      "away_team": "San Diego State",
+      "home_team": "Boise State",
+      "home_conf": "Pac-12",
+      "away_conf": "Pac-12",
+      "home_record": [
+        10,
+        2
+      ],
+      "away_record": [
+        6,
+        6
+      ],
+      "market_spread_home": -17.5,
+      "market_total": 57.5,
+      "home_moneyline": -762,
+      "away_moneyline": 525,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -128,10 +128,36 @@
         10,
         2
       ],
-      "market_spread_home": -7.0,
+      "market_spread_home": -9.5,
       "market_total": 39.8,
-      "home_moneyline": -270,
-      "away_moneyline": 220,
+      "home_moneyline": -355,
+      "away_moneyline": 280,
+      "manual_line_used": false,
+      "completed": false,
+      "home_points": null,
+      "away_points": null
+    },
+    {
+      "game_id": 401858318,
+      "week": 14,
+      "date": "2026-12-05",
+      "start_time": "2026-12-05T17:00:00Z",
+      "away_team": "Wake Forest",
+      "home_team": "Miami",
+      "home_conf": "ACC",
+      "away_conf": "ACC",
+      "home_record": [
+        11,
+        1
+      ],
+      "away_record": [
+        11,
+        1
+      ],
+      "market_spread_home": -3.0,
+      "market_total": 57.2,
+      "home_moneyline": -162,
+      "away_moneyline": 137,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -155,35 +181,9 @@
         2
       ],
       "market_spread_home": 7.5,
-      "market_total": 49.2,
-      "home_moneyline": 248,
-      "away_moneyline": -304,
-      "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
-    },
-    {
-      "game_id": 401858318,
-      "week": 14,
-      "date": "2026-12-05",
-      "start_time": "2026-12-05T17:00:00Z",
-      "away_team": "Wake Forest",
-      "home_team": "Miami",
-      "home_conf": "ACC",
-      "away_conf": "ACC",
-      "home_record": [
-        11,
-        1
-      ],
-      "away_record": [
-        11,
-        1
-      ],
-      "market_spread_home": -3.5,
-      "market_total": 58.5,
-      "home_moneyline": -164,
-      "away_moneyline": 139,
+      "market_total": 49.5,
+      "home_moneyline": 245,
+      "away_moneyline": -300,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -206,10 +206,10 @@
         10,
         2
       ],
-      "market_spread_home": -9.8,
-      "market_total": 44.5,
-      "home_moneyline": -365,
-      "away_moneyline": 288,
+      "market_spread_home": -8.2,
+      "market_total": 43.8,
+      "home_moneyline": -350,
+      "away_moneyline": 278,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -220,8 +220,8 @@
       "week": 14,
       "date": "2026-12-06",
       "start_time": "2026-12-06T01:00:00Z",
-      "away_team": "Indiana",
-      "home_team": "UCLA",
+      "away_team": "UCLA",
+      "home_team": "Indiana",
       "home_conf": "Big Ten",
       "away_conf": "Big Ten",
       "home_record": [
@@ -232,10 +232,10 @@
         10,
         2
       ],
-      "market_spread_home": 14.0,
+      "market_spread_home": -14.0,
       "market_total": 38.2,
-      "home_moneyline": 458,
-      "away_moneyline": -625,
+      "home_moneyline": -638,
+      "away_moneyline": 465,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,
@@ -258,10 +258,10 @@
         8,
         4
       ],
-      "market_spread_home": -7.5,
-      "market_total": 54.2,
-      "home_moneyline": -302,
-      "away_moneyline": 248,
+      "market_spread_home": -4.8,
+      "market_total": 56.8,
+      "home_moneyline": -252,
+      "away_moneyline": 210,
       "manual_line_used": false,
       "completed": false,
       "home_points": null,

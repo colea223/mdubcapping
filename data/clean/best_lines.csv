@@ -1,11 +1,11 @@
 away,best_book,best_is_value,best_spread_home,consensus_spread_home,edge_at_best,edge_vs_consensus,game_id,home,kickoff,lean,model_spread_home,n_books,points_gained_by_shopping,worst_book,worst_spread_home
-Jacksonville State,DraftKings,True,-13.5,-13.2,-3.7,-3.5,401869535,Liberty,2026-12-04T23:00:00,Away,-9.8,2,0.5,Bovada,-13.0
-Louisiana Tech,Bovada,True,-3.0,-3.0,4.6,4.6,401869546,Georgia Southern,2026-12-05T00:00:00,Home,-7.6,2,0.0,DraftKings,-3.0
-Texas Tech,DraftKings,False,-2.5,-2.5,-1.0,-1.0,401869533,Utah,2026-12-05T01:00:00,Home,-1.5,2,0.0,Bovada,-2.5
-San Diego State,Bovada,True,-17.0,-16.8,-3.8,-3.5,401869542,Boise State,2026-12-05T01:00:00,Away,-13.2,2,0.5,DraftKings,-16.5
-North Dakota State,Bovada,False,-7.0,-7.0,-1.6,-1.6,401874049,New Mexico,2026-12-05T02:00:00,Away,-5.4,2,0.0,DraftKings,-7.0
-Toledo,Bovada,True,7.5,7.5,2.2,2.2,401869536,Buffalo,2026-12-05T17:00:00,Home,5.3,2,0.0,DraftKings,7.5
-Wake Forest,DraftKings,False,-3.5,-3.5,-1.2,-1.2,401858318,Miami,2026-12-05T17:00:00,Away,-2.3,2,0.0,Bovada,-3.5
-Texas,Bovada,True,-10.0,-9.8,-4.6,-4.3,401869545,Georgia,2026-12-05T21:00:00,Away,-5.4,2,0.5,DraftKings,-9.5
-North Texas,DraftKings,False,-7.5,-7.5,0.2,0.2,401869532,UTSA,2026-12-06T01:00:00,Home,-7.7,2,0.0,Bovada,-7.5
-Indiana,Bovada,False,14.0,14.0,0.1,0.1,401869534,UCLA,2026-12-06T01:00:00,Away,13.9,2,0.0,DraftKings,14.0
+Jacksonville State,DraftKings,True,-12.5,-12.0,-2.6,-2.1,401869535,Liberty,2026-12-04T23:00:00,Away,-9.9,2,1.0,Bovada,-11.5
+Louisiana Tech,Bovada,True,-3.0,-3.0,3.4,3.4,401869546,Georgia Southern,2026-12-05T00:00:00,Home,-6.4,2,0.0,DraftKings,-3.0
+Texas Tech,DraftKings,False,-2.5,-2.5,-0.8,-0.8,401869533,Utah,2026-12-05T01:00:00,Home,-1.7,2,0.0,Bovada,-2.5
+San Diego State,DraftKings,True,-17.5,-17.5,-3.0,-3.0,401869542,Boise State,2026-12-05T01:00:00,Away,-14.5,2,0.0,Bovada,-17.5
+North Dakota State,Bovada,True,-9.5,-9.5,-4.8,-4.8,401874049,New Mexico,2026-12-05T02:00:00,Away,-4.7,2,0.0,DraftKings,-9.5
+Wake Forest,DraftKings,False,-3.0,-3.0,-0.7,-0.7,401858318,Miami,2026-12-05T17:00:00,Home,-2.3,2,0.0,Bovada,-3.0
+Toledo,Bovada,True,7.5,7.5,2.5,2.5,401869536,Buffalo,2026-12-05T17:00:00,Home,5.0,2,0.0,DraftKings,7.5
+Texas,DraftKings,True,-8.5,-8.2,-2.3,-2.1,401869545,Georgia,2026-12-05T21:00:00,Away,-6.2,2,0.5,Bovada,-8.0
+UCLA,Bovada,False,-14.0,-14.0,0.2,0.2,401869534,Indiana,2026-12-06T01:00:00,Home,-14.2,2,0.0,DraftKings,-14.0
+North Texas,DraftKings,True,-4.5,-4.8,3.2,3.0,401869532,UTSA,2026-12-06T01:00:00,Home,-7.7,2,0.5,Bovada,-5.0

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T20:49:43Z",
+    "generated_at": "2026-12-04T00:34:58Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -16,6 +16,14 @@
             "t": "2026-11-30T17:31:42Z",
             "spread": -3.5,
             "total": 58.5,
+            "home_ml": -163,
+            "away_ml": 138,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -3.0,
+            "total": 57.0,
             "home_ml": -163,
             "away_ml": 138,
             "source": "cfbd"
@@ -49,6 +57,14 @@
             "home_ml": -166,
             "away_ml": 140,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -3.0,
+            "total": 57.5,
+            "home_ml": -162,
+            "away_ml": 136,
+            "source": "cfbd"
           }
         ]
       }
@@ -62,6 +78,14 @@
             "t": "2026-11-30T17:31:42Z",
             "spread": -7.5,
             "total": 54.0,
+            "home_ml": -300,
+            "away_ml": 250,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -5.0,
+            "total": 57.0,
             "home_ml": -300,
             "away_ml": 250,
             "source": "cfbd"
@@ -79,6 +103,14 @@
             "home_ml": -305,
             "away_ml": 245,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -4.5,
+            "total": 56.5,
+            "home_ml": -205,
+            "away_ml": 170,
+            "source": "cfbd"
           }
         ]
       }
@@ -90,6 +122,14 @@
         "points": [
           {
             "t": "2026-11-30T17:31:42Z",
+            "spread": -2.5,
+            "total": 61.5,
+            "home_ml": -140,
+            "away_ml": 120,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
             "spread": -2.5,
             "total": 61.5,
             "home_ml": -140,
@@ -109,13 +149,21 @@
             "home_ml": -142,
             "away_ml": 120,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -2.5,
+            "total": 61.5,
+            "home_ml": -135,
+            "away_ml": 114,
+            "source": "cfbd"
           }
         ]
       }
     },
     "401869534": {
       "Bovada": {
-        "open_spread": 14.0,
+        "open_spread": -14.0,
         "open_total": 39.5,
         "points": [
           {
@@ -125,11 +173,19 @@
             "home_ml": 460,
             "away_ml": -625,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -14.0,
+            "total": 38.0,
+            "home_ml": -625,
+            "away_ml": 460,
+            "source": "cfbd"
           }
         ]
       },
       "DraftKings": {
-        "open_spread": 13.5,
+        "open_spread": -13.5,
         "open_total": 39.5,
         "points": [
           {
@@ -138,6 +194,14 @@
             "total": 38.5,
             "home_ml": 455,
             "away_ml": -625,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -14.0,
+            "total": 38.5,
+            "home_ml": -650,
+            "away_ml": 470,
             "source": "cfbd"
           }
         ]
@@ -155,6 +219,14 @@
             "home_ml": -550,
             "away_ml": 410,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -11.5,
+            "total": 51.0,
+            "home_ml": -550,
+            "away_ml": 410,
+            "source": "cfbd"
           }
         ]
       },
@@ -168,6 +240,14 @@
             "total": 51.5,
             "home_ml": -550,
             "away_ml": 410,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -12.5,
+            "total": 50.5,
+            "home_ml": -520,
+            "away_ml": 390,
             "source": "cfbd"
           }
         ]
@@ -185,6 +265,14 @@
             "home_ml": 255,
             "away_ml": -310,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": 7.5,
+            "total": 49.5,
+            "home_ml": 255,
+            "away_ml": -310,
+            "source": "cfbd"
           }
         ]
       },
@@ -199,6 +287,14 @@
             "home_ml": 240,
             "away_ml": -298,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": 7.5,
+            "total": 49.5,
+            "home_ml": 235,
+            "away_ml": -290,
+            "source": "cfbd"
           }
         ]
       }
@@ -212,6 +308,14 @@
             "t": "2026-11-30T17:31:42Z",
             "spread": -17.0,
             "total": 58.0,
+            "home_ml": -725,
+            "away_ml": 500,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -17.5,
+            "total": 57.5,
             "home_ml": -725,
             "away_ml": 500,
             "source": "cfbd"
@@ -245,6 +349,14 @@
             "home_ml": -750,
             "away_ml": 525,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -17.5,
+            "total": 57.5,
+            "home_ml": -800,
+            "away_ml": 550,
+            "source": "cfbd"
           }
         ]
       }
@@ -258,6 +370,14 @@
             "t": "2026-11-30T17:31:42Z",
             "spread": -10.0,
             "total": 44.5,
+            "home_ml": -355,
+            "away_ml": 280,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -8.0,
+            "total": 44.0,
             "home_ml": -355,
             "away_ml": 280,
             "source": "cfbd"
@@ -275,6 +395,14 @@
             "home_ml": -375,
             "away_ml": 295,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -8.5,
+            "total": 43.5,
+            "home_ml": -345,
+            "away_ml": 275,
+            "source": "cfbd"
           }
         ]
       }
@@ -291,6 +419,14 @@
             "home_ml": -170,
             "away_ml": 145,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -3.0,
+            "total": 52.0,
+            "home_ml": -170,
+            "away_ml": 145,
+            "source": "cfbd"
           }
         ]
       },
@@ -304,6 +440,14 @@
             "total": 51.5,
             "home_ml": -148,
             "away_ml": 124,
+            "source": "cfbd"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -3.0,
+            "total": 51.5,
+            "home_ml": -162,
+            "away_ml": 136,
             "source": "cfbd"
           }
         ]
@@ -385,6 +529,14 @@
             "home_ml": -285,
             "away_ml": 235,
             "source": "odds_api"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -9.5,
+            "total": 40.0,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "cfbd"
           }
         ]
       },
@@ -407,6 +559,14 @@
             "home_ml": -270,
             "away_ml": 220,
             "source": "odds_api"
+          },
+          {
+            "t": "2026-12-03T23:21:20Z",
+            "spread": -9.5,
+            "total": 39.5,
+            "home_ml": -355,
+            "away_ml": 280,
+            "source": "cfbd"
           }
         ]
       },

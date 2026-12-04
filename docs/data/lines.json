@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T20:49:43Z",
+    "generated_at": "2026-12-04T00:34:58Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -20,21 +20,21 @@
       "close_spread_home": null,
       "close_total": null,
       "books": {
-        "DraftKings": {
-          "spread": -13.5,
-          "spread_open": -12.5,
-          "total": 51.5,
-          "total_open": 52.5,
-          "home_ml": -550,
-          "away_ml": 410
-        },
         "Bovada": {
-          "spread": -13.0,
+          "spread": -11.5,
           "spread_open": -13.5,
-          "total": 51.5,
+          "total": 51.0,
           "total_open": 52.0,
           "home_ml": -550,
           "away_ml": 410
+        },
+        "DraftKings": {
+          "spread": -12.5,
+          "spread_open": -12.5,
+          "total": 50.5,
+          "total_open": 52.5,
+          "home_ml": -520,
+          "away_ml": 390
         }
       },
       "book_order": [
@@ -58,7 +58,7 @@
         "Bovada": {
           "spread": -3.0,
           "spread_open": -3.5,
-          "total": 51.5,
+          "total": 52.0,
           "total_open": 51.5,
           "home_ml": -170,
           "away_ml": 145
@@ -68,43 +68,8 @@
           "spread_open": -3.5,
           "total": 51.5,
           "total_open": 51.5,
-          "home_ml": -148,
-          "away_ml": 124
-        }
-      },
-      "book_order": [
-        "Bovada",
-        "DraftKings"
-      ]
-    },
-    {
-      "game_id": 401869542,
-      "date": "2026-12-05T01:00:00Z",
-      "away_team": "San Diego State",
-      "home_team": "Boise State",
-      "home_conf": "Pac-12",
-      "away_conf": "Pac-12",
-      "open_spread_home": -16.0,
-      "open_total": 57.8,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
-      "books": {
-        "DraftKings": {
-          "spread": -16.5,
-          "spread_open": -15.5,
-          "total": 57.5,
-          "total_open": 57.5,
-          "home_ml": -750,
-          "away_ml": 525
-        },
-        "Bovada": {
-          "spread": -17.0,
-          "spread_open": -16.5,
-          "total": 58.0,
-          "total_open": 58.0,
-          "home_ml": -725,
-          "away_ml": 500
+          "home_ml": -162,
+          "away_ml": 136
         }
       },
       "book_order": [
@@ -130,8 +95,8 @@
           "spread_open": -2.5,
           "total": 61.5,
           "total_open": 57.5,
-          "home_ml": -142,
-          "away_ml": 120
+          "home_ml": -135,
+          "away_ml": 114
         },
         "Bovada": {
           "spread": -2.5,
@@ -140,6 +105,41 @@
           "total_open": 61.0,
           "home_ml": -140,
           "away_ml": 120
+        }
+      },
+      "book_order": [
+        "Bovada",
+        "DraftKings"
+      ]
+    },
+    {
+      "game_id": 401869542,
+      "date": "2026-12-05T01:00:00Z",
+      "away_team": "San Diego State",
+      "home_team": "Boise State",
+      "home_conf": "Pac-12",
+      "away_conf": "Pac-12",
+      "open_spread_home": -16.0,
+      "open_total": 57.8,
+      "kicked_off": false,
+      "close_spread_home": null,
+      "close_total": null,
+      "books": {
+        "DraftKings": {
+          "spread": -17.5,
+          "spread_open": -15.5,
+          "total": 57.5,
+          "total_open": 57.5,
+          "home_ml": -800,
+          "away_ml": 550
+        },
+        "Bovada": {
+          "spread": -17.5,
+          "spread_open": -16.5,
+          "total": 57.5,
+          "total_open": 58.0,
+          "home_ml": -725,
+          "away_ml": 500
         }
       },
       "book_order": [
@@ -161,7 +161,7 @@
       "close_total": null,
       "books": {
         "Bovada": {
-          "spread": -7.0,
+          "spread": -9.5,
           "spread_open": -6.5,
           "total": 40.0,
           "total_open": 39.5,
@@ -169,12 +169,12 @@
           "away_ml": null
         },
         "DraftKings": {
-          "spread": -7.0,
+          "spread": -9.5,
           "spread_open": -7.0,
           "total": 39.5,
           "total_open": 40.5,
-          "home_ml": -270,
-          "away_ml": 220
+          "home_ml": -355,
+          "away_ml": 280
         },
         "FanDuel": {
           "spread": -6.5,
@@ -189,6 +189,41 @@
         "Bovada",
         "DraftKings",
         "FanDuel"
+      ]
+    },
+    {
+      "game_id": 401858318,
+      "date": "2026-12-05T17:00:00Z",
+      "away_team": "Wake Forest",
+      "home_team": "Miami",
+      "home_conf": "ACC",
+      "away_conf": "ACC",
+      "open_spread_home": -3.0,
+      "open_total": 57.5,
+      "kicked_off": false,
+      "close_spread_home": null,
+      "close_total": null,
+      "books": {
+        "DraftKings": {
+          "spread": -3.0,
+          "spread_open": -3.0,
+          "total": 57.5,
+          "total_open": 56.5,
+          "home_ml": -162,
+          "away_ml": 136
+        },
+        "Bovada": {
+          "spread": -3.0,
+          "spread_open": -3.0,
+          "total": 57.0,
+          "total_open": 58.5,
+          "home_ml": -163,
+          "away_ml": 138
+        }
+      },
+      "book_order": [
+        "Bovada",
+        "DraftKings"
       ]
     },
     {
@@ -207,7 +242,7 @@
         "Bovada": {
           "spread": 7.5,
           "spread_open": 7.5,
-          "total": 49.0,
+          "total": 49.5,
           "total_open": 49.0,
           "home_ml": 255,
           "away_ml": -310
@@ -217,43 +252,8 @@
           "spread_open": 7.5,
           "total": 49.5,
           "total_open": 49.5,
-          "home_ml": 240,
-          "away_ml": -298
-        }
-      },
-      "book_order": [
-        "Bovada",
-        "DraftKings"
-      ]
-    },
-    {
-      "game_id": 401858318,
-      "date": "2026-12-05T17:00:00Z",
-      "away_team": "Wake Forest",
-      "home_team": "Miami",
-      "home_conf": "ACC",
-      "away_conf": "ACC",
-      "open_spread_home": -3.0,
-      "open_total": 57.5,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
-      "books": {
-        "DraftKings": {
-          "spread": -3.5,
-          "spread_open": -3.0,
-          "total": 58.5,
-          "total_open": 56.5,
-          "home_ml": -166,
-          "away_ml": 140
-        },
-        "Bovada": {
-          "spread": -3.5,
-          "spread_open": -3.0,
-          "total": 58.5,
-          "total_open": 58.5,
-          "home_ml": -163,
-          "away_ml": 138
+          "home_ml": 235,
+          "away_ml": -290
         }
       },
       "book_order": [
@@ -275,17 +275,17 @@
       "close_total": null,
       "books": {
         "DraftKings": {
-          "spread": -9.5,
+          "spread": -8.5,
           "spread_open": -9.5,
-          "total": 44.5,
+          "total": 43.5,
           "total_open": 44.5,
-          "home_ml": -375,
-          "away_ml": 295
+          "home_ml": -345,
+          "away_ml": 275
         },
         "Bovada": {
-          "spread": -10.0,
+          "spread": -8.0,
           "spread_open": -9.0,
-          "total": 44.5,
+          "total": 44.0,
           "total_open": 44.5,
           "home_ml": -355,
           "away_ml": 280
@@ -299,31 +299,31 @@
     {
       "game_id": 401869534,
       "date": "2026-12-06T01:00:00Z",
-      "away_team": "Indiana",
-      "home_team": "UCLA",
+      "away_team": "UCLA",
+      "home_team": "Indiana",
       "home_conf": "Big Ten",
       "away_conf": "Big Ten",
-      "open_spread_home": 13.8,
+      "open_spread_home": -13.8,
       "open_total": 39.5,
       "kicked_off": false,
       "close_spread_home": null,
       "close_total": null,
       "books": {
         "Bovada": {
-          "spread": 14.0,
-          "spread_open": 14.0,
+          "spread": -14.0,
+          "spread_open": -14.0,
           "total": 38.0,
           "total_open": 39.5,
-          "home_ml": 460,
-          "away_ml": -625
+          "home_ml": -625,
+          "away_ml": 460
         },
         "DraftKings": {
-          "spread": 14.0,
-          "spread_open": 13.5,
+          "spread": -14.0,
+          "spread_open": -13.5,
           "total": 38.5,
           "total_open": 39.5,
-          "home_ml": 455,
-          "away_ml": -625
+          "home_ml": -650,
+          "away_ml": 470
         }
       },
       "book_order": [
@@ -345,17 +345,17 @@
       "close_total": null,
       "books": {
         "DraftKings": {
-          "spread": -7.5,
+          "spread": -4.5,
           "spread_open": -7.5,
-          "total": 54.5,
+          "total": 56.5,
           "total_open": 53.5,
-          "home_ml": -305,
-          "away_ml": 245
+          "home_ml": -205,
+          "away_ml": 170
         },
         "Bovada": {
-          "spread": -7.5,
+          "spread": -5.0,
           "spread_open": -7.5,
-          "total": 54.0,
+          "total": 57.0,
           "total_open": 52.5,
           "home_ml": -300,
           "away_ml": 250
