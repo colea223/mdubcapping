@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T00:34:58Z",
+    "generated_at": "2026-12-05T20:18:14Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -18,10 +18,10 @@
       "away_conf": "Conference USA",
       "home_record": [
         11,
-        1
+        2
       ],
       "away_record": [
-        9,
+        10,
         3
       ],
       "market_spread_home": -12.0,
@@ -29,9 +29,9 @@
       "home_moneyline": -535,
       "away_moneyline": 400,
       "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
+      "completed": true,
+      "home_points": 17,
+      "away_points": 20
     },
     {
       "game_id": 401869546,
@@ -43,21 +43,21 @@
       "home_conf": "Sun Belt",
       "away_conf": "Sun Belt",
       "home_record": [
-        8,
+        9,
         4
       ],
       "away_record": [
         9,
-        3
+        4
       ],
       "market_spread_home": -3.0,
       "market_total": 51.8,
       "home_moneyline": -166,
       "away_moneyline": 140,
       "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
+      "completed": true,
+      "home_points": 41,
+      "away_points": 17
     },
     {
       "game_id": 401869533,
@@ -69,21 +69,21 @@
       "home_conf": "Big 12",
       "away_conf": "Big 12",
       "home_record": [
-        12,
+        13,
         0
       ],
       "away_record": [
         11,
-        1
+        2
       ],
       "market_spread_home": -2.5,
       "market_total": 61.5,
       "home_moneyline": -138,
       "away_moneyline": 117,
       "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
+      "completed": true,
+      "home_points": 34,
+      "away_points": 33
     },
     {
       "game_id": 401869542,
@@ -95,21 +95,21 @@
       "home_conf": "Pac-12",
       "away_conf": "Pac-12",
       "home_record": [
-        10,
+        11,
         2
       ],
       "away_record": [
         6,
-        6
+        7
       ],
       "market_spread_home": -17.5,
       "market_total": 57.5,
       "home_moneyline": -762,
       "away_moneyline": 525,
       "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
+      "completed": true,
+      "home_points": 28,
+      "away_points": 17
     },
     {
       "game_id": 401874049,
@@ -121,21 +121,21 @@
       "home_conf": "Mountain West",
       "away_conf": "Mountain West",
       "home_record": [
-        10,
+        11,
         2
       ],
       "away_record": [
         10,
-        2
+        3
       ],
       "market_spread_home": -9.5,
       "market_total": 39.8,
       "home_moneyline": -355,
       "away_moneyline": 280,
       "manual_line_used": false,
-      "completed": false,
-      "home_points": null,
-      "away_points": null
+      "completed": true,
+      "home_points": 30,
+      "away_points": 27
     },
     {
       "game_id": 401858318,

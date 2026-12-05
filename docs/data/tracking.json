@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T00:34:58Z",
+    "generated_at": "2026-12-05T20:18:14Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -9,39 +9,39 @@
   "tracking": {
     "model": {
       "season": 2026,
-      "n_games": 80,
+      "n_games": 81,
       "spread": {
-        "n_bets": 79,
-        "wins": 44,
+        "n_bets": 80,
+        "wins": 45,
         "losses": 35,
         "pushes": 1,
-        "win_rate": 0.557,
-        "units": 5.0,
-        "n_real_edge_bets": 54,
-        "real_edge_win_rate": 0.5283
+        "win_rate": 0.5625,
+        "units": 5.91,
+        "n_real_edge_bets": 55,
+        "real_edge_win_rate": 0.537
       },
       "total": {
-        "n_bets": 79,
-        "wins": 36,
+        "n_bets": 80,
+        "wins": 37,
         "losses": 43,
         "pushes": 1,
-        "win_rate": 0.4557,
-        "units": -10.27,
-        "n_real_edge_bets": 49,
-        "real_edge_win_rate": 0.4792
+        "win_rate": 0.4625,
+        "units": -9.36,
+        "n_real_edge_bets": 50,
+        "real_edge_win_rate": 0.4898
       },
       "moneyline": {
-        "n_bets": 34,
+        "n_bets": 35,
         "wins": 16,
-        "losses": 18,
+        "losses": 19,
         "pushes": 0,
-        "win_rate": 0.4706,
-        "units": 7.94,
+        "win_rate": 0.4571,
+        "units": 6.94,
         "n_real_edge_bets": null,
         "real_edge_win_rate": null
       },
-      "upset_calls": 20,
-      "upset_wins": 10,
+      "upset_calls": 21,
+      "upset_wins": 11,
       "note": "Hypothetical flat 1-unit-per-bet tracking of the live model's own picks (spread/total at -110, moneyline at the real posted odds) -- not your personal bets. Week 1's spread record includes the seed week -- it uses the Moore seed exactly as pasted, which already reflects that week's own results, so it's informational only, not a genuine out-of-sample prediction (see moore_seed_2026.py)."
     },
     "yours": {

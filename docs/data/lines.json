@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T00:34:58Z",
+    "generated_at": "2026-12-05T20:18:14Z",
     "current_week": {
       "season": 2026,
       "week": 14
@@ -16,9 +16,9 @@
       "away_conf": "Conference USA",
       "open_spread_home": -13.0,
       "open_total": 52.2,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": -12.0,
+      "close_total": 50.8,
       "books": {
         "Bovada": {
           "spread": -11.5,
@@ -51,9 +51,9 @@
       "away_conf": "Sun Belt",
       "open_spread_home": -3.5,
       "open_total": 51.5,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": -3.0,
+      "close_total": 51.8,
       "books": {
         "Bovada": {
           "spread": -3.0,
@@ -86,9 +86,9 @@
       "away_conf": "Big 12",
       "open_spread_home": -2.5,
       "open_total": 59.2,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": -2.5,
+      "close_total": 61.5,
       "books": {
         "DraftKings": {
           "spread": -2.5,
@@ -121,9 +121,9 @@
       "away_conf": "Pac-12",
       "open_spread_home": -16.0,
       "open_total": 57.8,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": -17.5,
+      "close_total": 57.5,
       "books": {
         "DraftKings": {
           "spread": -17.5,
@@ -156,9 +156,9 @@
       "away_conf": "Mountain West",
       "open_spread_home": -6.8,
       "open_total": 40.0,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": -9.5,
+      "close_total": 39.8,
       "books": {
         "Bovada": {
           "spread": -9.5,
@@ -200,9 +200,9 @@
       "away_conf": "ACC",
       "open_spread_home": -3.0,
       "open_total": 57.5,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": -3.0,
+      "close_total": 57.2,
       "books": {
         "DraftKings": {
           "spread": -3.0,
@@ -235,9 +235,9 @@
       "away_conf": "Mid-American",
       "open_spread_home": 7.5,
       "open_total": 49.2,
-      "kicked_off": false,
-      "close_spread_home": null,
-      "close_total": null,
+      "kicked_off": true,
+      "close_spread_home": 7.5,
+      "close_total": 49.5,
       "books": {
         "Bovada": {
           "spread": 7.5,
