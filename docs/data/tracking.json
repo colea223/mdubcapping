@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T20:18:14Z",
+    "generated_at": "2026-12-08T14:08:12Z",
     "current_week": {
       "season": 2026,
-      "week": 14
+      "week": 15
     }
   },
   "tracking": {
@@ -1451,38 +1451,38 @@
     },
     "beta_model": {
       "season": 2026,
-      "n_games": 80,
+      "n_games": 81,
       "spread": {
-        "n_bets": 79,
-        "wins": 35,
-        "losses": 44,
+        "n_bets": 80,
+        "wins": 40,
+        "losses": 40,
         "pushes": 1,
-        "win_rate": 0.443,
-        "units": -12.18,
-        "n_real_edge_bets": 55,
+        "win_rate": 0.5,
+        "units": -3.64,
+        "n_real_edge_bets": 56,
         "real_edge_wins": 25,
-        "real_edge_losses": 29,
-        "real_edge_win_rate": 0.463
+        "real_edge_losses": 30,
+        "real_edge_win_rate": 0.4545
       },
-      "agree_rate": 0.6375,
+      "agree_rate": 0.5926,
       "note": null
     },
     "ridge_model": {
       "season": 2026,
-      "n_games": 80,
+      "n_games": 81,
       "spread": {
-        "n_bets": 79,
-        "wins": 41,
+        "n_bets": 80,
+        "wins": 42,
         "losses": 38,
         "pushes": 1,
-        "win_rate": 0.519,
-        "units": -0.73,
-        "n_real_edge_bets": 61,
-        "real_edge_wins": 29,
+        "win_rate": 0.525,
+        "units": 0.18,
+        "n_real_edge_bets": 62,
+        "real_edge_wins": 30,
         "real_edge_losses": 31,
-        "real_edge_win_rate": 0.4833
+        "real_edge_win_rate": 0.4918
       },
-      "agree_rate": 0.6875,
+      "agree_rate": 0.6914,
       "note": null
     }
   }

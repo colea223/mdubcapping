@@ -115,6 +115,7 @@ logged,2026,13,401858314,Notre Dame,Syracuse,24.61,25.0,24.5,Away,0.39,False,-0.
 logged,2026,13,401858315,Pittsburgh,California,9.31,9.5,10.0,Away,0.19,False,0.5,True,Loss
 logged,2026,13,401858316,SMU,Stanford,4.48,7.5,7.0,Home,3.02,True,0.5,True,Win
 logged,2026,13,401858317,Virginia,Virginia Tech,3.67,-3.0,-1.5,Away,-6.67,True,1.5,True,Win
+logged,2026,14,401858318,Wake Forest,Miami,-2.27,-3.5,-3.0,Away,-1.23,False,0.5,True,Win
 logged,2026,9,401858501,Minnesota,Indiana,-22.58,-19.5,-20.5,Home,3.08,True,1.0,True,Loss
 logged,2026,9,401858502,Wisconsin,Iowa,-11.47,-3.0,-2.5,Home,8.47,True,-0.5,True,Win
 logged,2026,9,401858503,Illinois,Maryland,7.86,2.5,2.75,Away,-5.36,True,0.25,True,Win
@@ -262,6 +263,14 @@ logged,2026,13,401866472,Buffalo,Akron,10.45,7.75,7.5,Away,-2.7,True,-0.25,True,
 logged,2026,13,401866473,Toledo,Ohio,3.39,3.0,3.5,Away,-0.39,False,0.5,True,Push
 logged,2026,13,401866474,Central Michigan,Ball State,9.28,3.75,3.5,Away,-5.53,True,-0.25,True,Win
 logged,2026,13,401866475,Massachusetts,Bowling Green,-9.38,-3.0,-3.75,Home,6.38,True,0.75,True,Loss
+logged,2026,14,401869532,North Texas,UTSA,-7.67,-7.5,-4.5,Home,0.17,False,-3.0,True,Loss
+logged,2026,14,401869533,Texas Tech,Utah,-1.55,-2.5,-1.25,Home,-0.95,False,-1.25,True,Loss
+logged,2026,14,401869534,Indiana,UCLA,13.87,14.0,-14.0,Away,0.13,False,-28.0,True,Loss
+logged,2026,14,401869535,Jacksonville State,Liberty,-9.77,-13.25,-12.75,Away,-3.48,True,0.5,True,Win
+logged,2026,14,401869536,Toledo,Buffalo,5.3,7.5,8.25,Home,2.2,True,-0.75,True,Win
+logged,2026,14,401869542,San Diego State,Boise State,-13.2,-16.75,-17.5,Away,-3.55,True,-0.75,True,Win
+logged,2026,14,401869545,Texas,Georgia,-5.44,-9.75,-7.5,Away,-4.31,True,2.25,True,Loss
+logged,2026,14,401869546,Louisiana Tech,Georgia Southern,-7.58,-3.0,-3.5,Home,4.58,True,0.5,True,Win
 logged,2026,9,401869846,App State,Georgia Southern,-8.27,-3.5,-6.0,Home,4.77,True,2.5,True,Win
 logged,2026,10,401869927,Georgia State,App State,-3.66,-5.25,-6.5,Away,-1.59,False,-1.25,True,Win
 logged,2026,11,401869928,App State,Marshall,-2.05,1.5,-1.25,Home,3.55,True,2.75,True,Loss
@@ -319,716 +328,727 @@ logged,2026,11,401871100,Troy,South Alabama,-3.45,-2.75,-3.0,Home,0.7,False,0.25
 logged,2026,12,401871101,South Alabama,Southern Miss,2.72,4.5,5.5,Home,1.78,False,-1.0,True,Loss
 logged,2026,13,401871102,Marshall,UL Monroe,4.46,4.75,7.0,Away,0.29,False,2.25,True,Win
 logged,2026,13,401871103,Southern Miss,Old Dominion,-11.05,-6.0,-3.75,Home,5.05,True,-2.25,True,Loss
+logged,2026,14,401874049,North Dakota State,New Mexico,-5.43,-7.0,-9.5,Away,-1.57,False,-2.5,True,Win
+open,2026,2,401864502,North Dakota State,Air Force,18.67,5.0,1.75,Away,-13.67,True,-3.25,True,Win
 open,2026,2,401858214,Rutgers,Boston College,0.81,-3.5,-3.0,Away,-4.31,True,0.5,True,Loss
-open,2026,2,401856678,Missouri,Kansas,5.91,6.75,4.0,Away,0.84,False,-2.75,True,Win
-open,2026,2,401858442,Penn State,Temple,21.12,22.5,24.25,Home,1.38,False,-1.75,True,Win
-open,2026,2,401864571,App State,East Carolina,-18.45,-9.75,-6.5,Home,8.7,True,-3.25,True,Loss
-open,2026,2,401856683,Arizona State,Texas A&M,-15.67,-14.25,-15.25,Home,1.42,False,1.0,True,Win
-open,2026,2,401858221,Old Dominion,Virginia Tech,5.74,-16.25,-17.75,Away,-21.99,True,-1.5,True,Loss
-open,2026,2,401858224,Wake Forest,Purdue,11.15,4.0,2.5,Away,-7.15,True,-1.5,True,Loss
-open,2026,2,401856679,Oklahoma,Michigan,6.35,-1.5,5.0,Away,-7.85,True,6.5,True,Loss
-open,2026,2,401856782,Oregon,Oklahoma State,32.96,20.5,24.25,Away,-12.46,True,3.75,True,Loss
+open,2026,2,401856678,Missouri,Kansas,6.05,6.75,4.0,Away,0.7,False,-2.75,True,Win
 open,2026,2,401856781,Washington State,Kansas State,-7.91,-17.5,-17.75,Away,-9.59,True,-0.25,True,Loss
+open,2026,2,401864571,App State,East Carolina,-18.45,-9.75,-6.5,Home,8.7,True,-3.25,True,Loss
+open,2026,2,401858224,Wake Forest,Purdue,11.15,4.0,2.5,Away,-7.15,True,-1.5,True,Loss
 open,2026,2,401862702,South Florida,Army,0.23,-2.5,-3.0,Away,-2.73,True,-0.5,True,Win
+open,2026,2,401858221,Old Dominion,Virginia Tech,5.74,-16.25,-17.75,Away,-21.99,True,-1.5,True,Loss
+open,2026,2,401856683,Arizona State,Texas A&M,-15.67,-14.25,-15.25,Home,1.42,False,1.0,True,Win
+open,2026,2,401856782,Oregon,Oklahoma State,32.96,20.5,24.25,Away,-12.46,True,3.75,True,Loss
+open,2026,2,401856679,Oklahoma,Michigan,6.35,-1.5,5.0,Away,-7.85,True,6.5,True,Loss
+open,2026,2,401858442,Penn State,Temple,21.11,22.5,24.25,Home,1.39,False,-1.75,True,Win
 open,2026,2,401856673,Western Kentucky,Georgia,-29.72,-37.5,-40.25,Away,-7.78,True,-2.75,True,Loss
-open,2026,2,401856677,Mississippi State,Minnesota,-4.36,-0.75,0.25,Home,3.61,True,-1.0,True,Loss
-open,2026,2,401856790,UCF,Pittsburgh,-16.19,-8.0,-7.25,Home,8.19,True,-0.75,True,Loss
-open,2026,2,401860884,UTSA,Texas State,3.69,-0.25,-1.5,Away,-3.94,True,-1.25,True,Win
-open,2026,2,401858217,Duke,Illinois,2.12,-7.25,-6.25,Away,-9.37,True,1.0,True,Win
-open,2026,2,401856810,Arizona,BYU,-8.31,-7.0,-6.75,Home,1.31,False,-0.25,True,Win
-open,2026,2,401856674,Alabama,Kentucky,10.89,10.5,8.75,Away,-0.39,False,-1.75,True,Win
-open,2026,2,401858446,Utah State,Washington,-21.39,-25.5,-28.5,Away,-4.11,True,-3.0,True,Win
-open,2026,2,401858440,Eastern Michigan,Michigan State,-21.49,-16.25,-17.5,Home,5.24,True,1.25,True,Win
 open,2026,2,401858444,Maryland,UConn,2.71,12.5,11.5,Home,9.79,True,1.0,True,Loss
 open,2026,2,401862708,UL Monroe,UAB,-12.64,-9.0,-9.25,Home,3.64,True,0.25,True,Loss
-open,2026,2,401859184,Rice,Notre Dame,-44.9,-44.5,-44.75,Home,0.4,False,0.25,True,Win
 open,2026,2,401858216,California,Syracuse,-0.09,-0.75,-4.0,Home,-0.66,False,3.25,True,Loss
+open,2026,2,401859184,Rice,Notre Dame,-44.9,-44.5,-44.75,Home,0.4,False,0.25,True,Win
+open,2026,2,401856810,Arizona,BYU,-8.31,-7.0,-6.75,Home,1.31,False,-0.25,True,Win
+open,2026,2,401858440,Eastern Michigan,Michigan State,-21.49,-16.25,-17.5,Home,5.24,True,1.25,True,Win
+open,2026,2,401858446,Utah State,Washington,-21.39,-25.5,-28.5,Away,-4.11,True,-3.0,True,Win
+open,2026,2,401858217,Duke,Illinois,2.12,-7.25,-6.25,Away,-9.37,True,1.0,True,Win
+open,2026,2,401856674,Alabama,Kentucky,10.89,10.5,8.75,Away,-0.39,False,-1.75,True,Win
+open,2026,2,401856790,UCF,Pittsburgh,-16.19,-8.0,-7.25,Home,8.19,True,-0.75,True,Loss
+open,2026,2,401856677,Mississippi State,Minnesota,-4.36,-0.75,0.25,Home,3.61,True,-1.0,True,Loss
+open,2026,2,401860884,UTSA,Texas State,3.69,-0.25,-1.5,Away,-3.94,True,-1.25,True,Win
 open,2026,2,401862705,UNLV,North Texas,-4.81,5.5,2.75,Home,10.31,True,2.75,True,Win
 open,2026,2,401856684,Delaware,Vanderbilt,-27.72,-21.25,-20.75,Home,6.47,True,-0.5,True,Loss
-open,2026,2,401866418,Jacksonville State,Ohio,-3.48,-2.25,-1.75,Home,1.23,False,-0.5,True,Loss
 open,2026,2,401866414,Buffalo,Florida International,-7.6,-10.25,-8.75,Away,-2.65,True,1.5,True,Loss
+open,2026,2,401866418,Jacksonville State,Ohio,-3.5,-2.25,-1.75,Home,1.25,False,-0.5,True,Loss
 open,2026,2,401860881,Memphis,Boise State,-5.94,-7.0,-9.25,Away,-1.06,False,-2.25,True,Loss
-open,2026,2,401864575,South Alabama,Tulane,-15.05,-10.0,-9.5,Home,5.05,True,-0.5,True,Loss
 open,2026,2,401858441,Bowling Green,Nebraska,-26.58,-27.25,-30.5,Home,-0.67,False,3.25,True,Win
-open,2026,2,401856681,Tennessee,Georgia Tech,6.3,11.0,12.5,Home,4.7,True,-1.5,True,Loss
+open,2026,2,401856681,Tennessee,Georgia Tech,4.77,11.0,12.5,Home,6.23,True,-1.5,True,Loss
+open,2026,2,401864575,South Alabama,Tulane,-15.05,-10.0,-9.5,Home,5.05,True,-0.5,True,Loss
 open,2026,2,401871045,Middle Tennessee,Marshall,-7.94,-15.75,-12.25,Away,-7.81,True,3.5,True,Win
-open,2026,2,401862707,Tulsa,Sam Houston,10.08,12.0,12.0,Home,1.92,False,0.0,True,Win
 open,2026,2,401869955,Georgia State,Kennesaw State,-11.26,-9.25,-7.5,Home,2.01,True,-1.75,True,Loss
+open,2026,2,401862707,Tulsa,Sam Houston,10.08,12.0,12.0,Home,1.92,False,0.0,True,Win
 open,2026,2,401858443,San Diego State,UCLA,-1.92,-10.0,-13.5,Away,-8.08,True,-3.5,True,Loss
-open,2026,2,401856682,Ohio State,Texas,5.05,-2.0,-2.25,Away,-7.05,True,-0.25,True,Win
-open,2026,2,401856783,Texas Tech,Oregon State,29.23,27.0,25.5,Away,-2.23,True,-1.5,True,Loss
+open,2026,2,401867796,Louisiana Tech,LSU,-23.63,-32.5,-34.75,Away,-8.87,True,-2.25,True,Win
+open,2026,2,401856788,Iowa State,Iowa,-16.03,-12.75,-14.0,Home,3.28,True,1.25,True,Loss
 open,2026,2,401858219,Georgia Southern,Clemson,-13.69,-23.75,-20.0,Away,-10.06,True,3.75,True,Win
 open,2026,2,401862703,Navy,Florida Atlantic,18.36,6.0,4.5,Away,-12.36,True,-1.5,True,Loss
-open,2026,2,401856788,Iowa State,Iowa,-16.03,-12.75,-14.0,Home,3.28,True,1.25,True,Loss
-open,2026,2,401867796,Louisiana Tech,LSU,-23.63,-32.5,-34.75,Away,-8.87,True,-2.25,True,Win
-open,2026,2,401856676,Charlotte,Ole Miss,-44.03,-47.0,-44.5,Away,-2.97,True,2.5,True,Win
+open,2026,2,401856682,Ohio State,Texas,5.05,-2.0,-2.25,Away,-7.05,True,-0.25,True,Win
+open,2026,2,401856783,Texas Tech,Oregon State,29.23,27.0,25.5,Away,-2.23,True,-1.5,True,Loss
 open,2026,2,401856671,Southern Miss,Auburn,-17.66,-29.75,-32.75,Away,-12.09,True,-3.0,True,Loss
-open,2026,2,401864502,North Dakota State,Air Force,18.67,5.0,1.75,Away,-13.67,True,-3.25,True,Win
+open,2026,2,401856676,Charlotte,Ole Miss,-44.03,-47.0,-44.5,Away,-2.97,True,2.5,True,Win
 open,2026,2,401856670,Arkansas,Utah,-18.2,-11.25,-13.0,Home,6.95,True,1.75,True,Win
 open,2026,2,401860883,Sacramento State,Fresno State,-17.82,-18.25,-18.0,Home,-0.43,False,-0.25,True,Win
 open,2026,2,401858445,Louisiana,USC,-26.13,-29.75,-30.75,Away,-3.62,True,-1.0,True,Win
 open,2026,2,401864578,New Mexico State,Hawai'i,-8.77,-10.75,-7.5,Away,-1.98,False,3.25,True,Win
+open,2026,3,401864507,North Dakota State,Sacramento State,34.31,25.75,25.5,Away,-8.56,True,-0.25,True,Loss
 open,2026,3,401858225,Syracuse,Pittsburgh,-20.88,-10.75,-10.75,Home,10.13,True,0.0,True,Win
-open,2026,3,401858226,Miami,Wake Forest,17.15,20.25,20.25,Home,3.1,True,0.0,True,Win
+open,2026,3,401858226,Miami,Wake Forest,17.16,20.25,20.25,Home,3.09,True,0.0,True,Win
 open,2026,3,401856811,Houston,Texas Tech,-19.56,-11.0,-8.0,Home,8.56,True,-3.0,True,Loss
 open,2026,3,401869940,Coastal Carolina,Delaware,-7.18,-4.75,-5.0,Home,2.43,True,0.25,True,Win
-open,2026,3,401858456,Buffalo,Penn State,-32.32,-39.0,-39.75,Away,-6.68,True,-0.75,True,Loss
-open,2026,3,401860889,North Texas,Texas State,3.13,-3.0,-3.0,Away,-6.13,True,0.0,True,Loss
-open,2026,3,401858454,Kent State,Ohio State,-47.26,-52.75,-52.25,Away,-5.49,True,0.5,True,Loss
-open,2026,3,401858451,Akron,Minnesota,-18.93,-26.5,-22.5,Away,-7.57,True,4.0,True,Loss
-open,2026,3,401856792,Tulane,Kansas State,-13.11,-20.0,-20.5,Away,-6.89,True,-0.5,True,Win
-open,2026,3,401856686,Georgia,Arkansas,16.01,21.0,24.5,Home,4.99,True,-3.5,True,Loss
 open,2026,3,401856798,Bowling Green,Iowa State,-23.86,-22.75,-22.75,Home,1.11,False,0.0,True,Win
-open,2026,3,401856812,Arizona State,Kansas,4.03,6.0,5.25,Home,1.97,False,0.75,True,Loss
-open,2026,3,401858229,North Carolina,Clemson,-8.9,-6.25,-3.0,Home,2.65,True,-3.25,True,Win
-open,2026,3,401858460,Eastern Michigan,Wisconsin,-21.38,-24.5,-23.5,Away,-3.12,True,1.0,True,Loss
+open,2026,3,401856812,Arizona State,Kansas,4.02,6.0,5.25,Home,1.98,False,0.75,True,Loss
+open,2026,3,401858229,North Carolina,Clemson,-8.89,-6.25,-3.0,Home,2.64,True,-3.25,True,Win
+open,2026,3,401856686,Georgia,Arkansas,16.01,21.0,24.5,Home,4.99,True,-3.5,True,Loss
+open,2026,3,401856792,Tulane,Kansas State,-13.11,-20.0,-20.5,Away,-6.89,True,-0.5,True,Win
+open,2026,3,401858451,Akron,Minnesota,-18.92,-26.5,-22.5,Away,-7.58,True,4.0,True,Loss
+open,2026,3,401860889,North Texas,Texas State,3.13,-3.0,-3.0,Away,-6.13,True,0.0,True,Loss
+open,2026,3,401858456,Buffalo,Penn State,-32.22,-39.0,-39.75,Away,-6.78,True,-0.75,True,Loss
+open,2026,3,401858454,Kent State,Ohio State,-47.26,-52.75,-52.25,Away,-5.49,True,0.5,True,Loss
+open,2026,3,401858460,Eastern Michigan,Wisconsin,-21.39,-24.5,-23.5,Away,-3.11,True,1.0,True,Loss
 open,2026,3,401856695,NC State,Vanderbilt,-14.29,-4.0,-3.0,Home,10.29,True,-1.0,True,Push
 open,2026,3,401864508,Wyoming,Central Michigan,-8.44,-2.0,1.75,Home,6.44,True,-3.75,True,Win
 open,2026,3,401862774,Temple,Toledo,-8.04,-4.5,-4.75,Home,3.54,True,0.25,True,Loss
+open,2026,3,401858230,SMU,Louisville,-2.51,-1.25,-3.0,Home,1.26,False,1.75,True,Win
+open,2026,3,401858457,USC,Rutgers,10.77,24.5,21.0,Home,13.73,True,3.5,True,Win
+open,2026,3,401856797,Miami (OH),Cincinnati,-14.96,-15.0,-14.5,Home,-0.04,False,-0.5,True,Loss
 open,2026,3,401856801,Utah State,Utah,-23.18,-27.75,-26.25,Away,-4.57,True,1.5,True,Loss
 open,2026,3,401858450,UTEP,Michigan,-33.46,-36.75,-34.5,Away,-3.29,True,2.25,True,Win
 open,2026,3,401856694,Kentucky,Texas A&M,-21.63,-15.75,-16.5,Home,5.88,True,0.75,True,Loss
-open,2026,3,401856797,Miami (OH),Cincinnati,-14.96,-15.0,-14.5,Home,-0.04,False,-0.5,True,Loss
 open,2026,3,401856685,Florida State,Alabama,-17.72,-18.0,-18.5,Home,-0.28,False,0.5,True,Loss
-open,2026,3,401858230,SMU,Louisville,-2.51,-1.25,-3.0,Home,1.26,False,1.75,True,Win
-open,2026,3,401858457,USC,Rutgers,10.77,24.5,21.0,Home,13.73,True,3.5,True,Win
+open,2026,3,401858449,Western Kentucky,Indiana,-40.64,-44.25,-44.75,Away,-3.61,True,-0.5,True,Win
+open,2026,3,401867804,Louisiana Tech,Baylor,-11.03,-18.25,-20.25,Away,-7.22,True,-2.0,True,Win
 open,2026,3,401858231,Stanford,Duke,-18.25,-9.75,-9.75,Home,8.5,True,0.0,True,Win
-open,2026,3,401858449,Western Kentucky,Indiana,-40.65,-44.25,-44.75,Away,-3.6,True,-0.5,True,Win
-open,2026,3,401867804,Louisiana Tech,Baylor,-11.12,-18.25,-20.25,Away,-7.13,True,-2.0,True,Win
 open,2026,3,401866422,Ball State,Liberty,-13.58,-14.25,-14.5,Home,-0.67,False,0.25,True,Win
 open,2026,3,401856691,Mississippi State,South Carolina,-5.84,-5.5,-3.0,Home,0.34,False,-2.5,True,Loss
-open,2026,3,401862771,Florida International,Florida Atlantic,0.21,-7.25,-5.25,Away,-7.46,True,2.0,True,Win
 open,2026,3,401864574,Charlotte,App State,-8.55,-20.0,-16.25,Away,-11.45,True,3.75,True,Win
 open,2026,3,401862710,East Carolina,Old Dominion,-9.31,-2.75,-2.5,Home,6.56,True,-0.25,True,Loss
+open,2026,3,401862771,Florida International,Florida Atlantic,0.21,-7.25,-5.25,Away,-7.46,True,2.0,True,Win
 open,2026,3,401871047,Marshall,Missouri State,-4.43,4.25,4.0,Home,8.68,True,0.25,True,Loss
-open,2026,3,401862773,Western Michigan,Rice,16.97,11.75,8.5,Away,-5.22,True,-3.25,True,Loss
-open,2026,3,401866423,Ohio,South Alabama,2.62,-3.75,-7.0,Away,-6.37,True,-3.25,True,Loss
-open,2026,3,401856800,Georgia State,UCF,-16.64,-20.75,-17.5,Away,-4.11,True,3.25,True,Win
+open,2026,3,401856689,Troy,Missouri,-23.99,-27.25,-26.75,Away,-3.26,True,0.5,True,Win
+open,2026,3,401856800,Georgia State,UCF,-16.63,-20.75,-17.5,Away,-4.12,True,3.25,True,Win
 open,2026,3,401864443,Nevada,Middle Tennessee,1.21,6.0,3.75,Home,4.79,True,2.25,True,Win
-open,2026,3,401861963,UConn,Southern Miss,-2.44,3.0,3.5,Home,5.44,True,-0.5,True,Loss
+open,2026,3,401866423,Ohio,South Alabama,2.62,-3.75,-7.0,Away,-6.37,True,-3.25,True,Loss
+open,2026,3,401862773,Western Michigan,Rice,16.97,11.75,8.5,Away,-5.22,True,-3.25,True,Loss
+open,2026,3,401869948,Georgia Southern,Jacksonville State,-4.75,-3.0,-3.5,Home,1.75,False,0.5,True,Win
+open,2026,3,401861963,UConn,Southern Miss,-2.43,3.0,3.5,Home,5.43,True,-0.5,True,Loss
 open,2026,3,401856687,Florida,Auburn,0.58,0.5,2.5,Away,-0.08,False,2.0,True,Win
-open,2026,3,401869948,Georgia Southern,Jacksonville State,-4.77,-3.0,-3.5,Home,1.77,False,0.5,True,Win
-open,2026,3,401856689,Troy,Missouri,-23.72,-27.25,-26.75,Away,-3.53,True,0.5,True,Win
-open,2026,3,401856802,West Virginia,Virginia,-19.82,-9.0,-10.75,Home,10.82,True,1.75,True,Loss
-open,2026,3,401858232,Virginia Tech,Maryland,0.85,2.5,2.5,Home,1.65,False,0.0,True,Loss
-open,2026,3,401856690,New Mexico,Oklahoma,-15.41,-23.5,-21.25,Away,-8.09,True,2.25,True,Win
-open,2026,3,401856795,BYU,Colorado State,22.79,19.5,17.5,Away,-3.29,True,-2.0,True,Loss
-open,2026,3,401856688,LSU,Ole Miss,-7.62,0.75,2.75,Home,8.37,True,-2.0,True,Win
-open,2026,3,401858453,Michigan State,Notre Dame,-22.62,-29.75,-28.75,Away,-7.13,True,1.0,True,Win
 open,2026,3,401856796,Colorado,Northwestern,-5.75,-4.5,-3.5,Home,1.25,False,-1.0,True,Win
-open,2026,3,401856692,Kennesaw State,Tennessee,-27.28,-35.0,-35.5,Away,-7.72,True,-0.5,True,Win
+open,2026,3,401858232,Virginia Tech,Maryland,0.86,2.5,2.5,Home,1.64,False,0.0,True,Loss
+open,2026,3,401856795,BYU,Colorado State,22.79,19.5,17.5,Away,-3.29,True,-2.0,True,Loss
+open,2026,3,401856802,West Virginia,Virginia,-19.82,-9.0,-10.75,Home,10.82,True,1.75,True,Loss
+open,2026,3,401858453,Michigan State,Notre Dame,-22.62,-29.75,-28.75,Away,-7.13,True,1.0,True,Win
+open,2026,3,401856688,LSU,Ole Miss,-7.62,0.75,2.75,Home,8.37,True,-2.0,True,Win
+open,2026,3,401856690,New Mexico,Oklahoma,-15.41,-23.5,-21.25,Away,-8.09,True,2.25,True,Win
+open,2026,3,401856692,Kennesaw State,Tennessee,-25.91,-35.0,-35.5,Away,-9.09,True,-0.5,True,Win
+open,2026,3,401856693,UTSA,Texas,-21.55,-29.75,-29.75,Away,-8.2,True,0.0,True,Win
 open,2026,3,401862776,UAB,Louisiana,-5.29,-8.75,-7.0,Away,-3.46,True,1.75,True,Win
 open,2026,3,401856799,Arkansas State,TCU,-15.44,-20.25,-19.0,Away,-4.81,True,1.25,True,Loss
-open,2026,3,401856693,UTSA,Texas,-21.54,-29.75,-29.75,Away,-8.21,True,0.0,True,Win
 open,2026,3,401860887,James Madison,San Diego State,0.04,-2.0,-3.0,Away,-2.04,True,-1.0,True,Win
 open,2026,3,401856793,Northern Illinois,Arizona,-32.68,-35.0,-34.5,Away,-2.32,True,0.5,True,Win
-open,2026,3,401864507,North Dakota State,Sacramento State,34.31,25.75,25.5,Away,-8.56,True,-0.25,True,Loss
 open,2026,3,401860888,Fresno State,San José State,2.92,7.25,4.0,Home,4.33,True,3.25,True,Loss
-open,2026,3,401858458,Purdue,UCLA,-12.21,-14.75,-13.5,Away,-2.54,True,1.25,True,Win
+open,2026,3,401858458,Purdue,UCLA,-12.22,-14.75,-13.5,Away,-2.53,True,1.25,True,Win
 open,2026,4,401869941,Liberty,Coastal Carolina,2.02,0.5,2.5,Away,-1.52,False,2.0,True,Win
 open,2026,4,401862779,Army,Temple,4.11,3.0,4.0,Away,-1.11,False,1.0,True,Win
 open,2026,4,401862778,Navy,UAB,14.24,9.25,6.5,Away,-4.99,True,-2.75,True,Loss
 open,2026,4,401858461,Northwestern,Indiana,-25.22,-22.5,-20.25,Home,2.72,True,-2.25,True,Loss
-open,2026,4,401858234,Clemson,California,1.72,0.0,2.5,Away,-1.72,False,2.5,True,Win
-open,2026,4,401858242,Virginia Tech,Boston College,7.72,14.0,14.5,Home,6.28,True,-0.5,True,Win
-open,2026,4,401856813,Colorado,Baylor,-8.3,-9.25,-8.5,Home,-0.95,False,-0.75,True,Win
-open,2026,4,401864512,UNLV,Akron,6.76,13.75,13.5,Home,6.99,True,0.25,True,Loss
-open,2026,4,401856805,Sam Houston,Texas Tech,-42.46,-36.5,-34.5,Home,5.96,True,-2.0,True,Loss
-open,2026,4,401858243,Wake Forest,Louisville,-8.26,-13.0,-11.25,Away,-4.74,True,1.75,True,Win
+open,2026,4,401858234,Clemson,California,1.71,0.0,2.5,Away,-1.71,False,2.5,True,Win
 open,2026,4,401866425,Ball State,Kent State,-9.0,-3.75,-2.5,Home,5.25,True,-1.25,True,Win
-open,2026,4,401856704,Texas,Tennessee,5.03,5.0,5.5,Away,-0.03,False,0.5,True,Loss
-open,2026,4,401858465,Illinois,Ohio State,-23.61,-27.25,-25.5,Away,-3.64,True,1.75,True,Win
+open,2026,4,401856813,Colorado,Baylor,-8.31,-9.25,-8.5,Home,-0.94,False,-0.75,True,Win
 open,2026,4,401860893,San Diego State,Toledo,-4.2,-0.5,-2.75,Home,3.7,True,2.25,True,Win
-open,2026,4,401860896,Colorado State,UTSA,-17.59,-12.0,-14.25,Home,5.59,True,2.25,True,Win
+open,2026,4,401864512,UNLV,Akron,6.76,13.75,13.5,Home,6.99,True,0.25,True,Loss
+open,2026,4,401860896,Colorado State,UTSA,-17.58,-12.0,-14.25,Home,5.58,True,2.25,True,Win
+open,2026,4,401856704,Texas,Tennessee,4.75,5.0,5.5,Away,0.25,False,0.5,True,Loss
+open,2026,4,401858242,Virginia Tech,Boston College,7.72,14.0,14.5,Home,6.28,True,-0.5,True,Win
+open,2026,4,401856805,Sam Houston,Texas Tech,-42.46,-36.5,-34.5,Home,5.96,True,-2.0,True,Loss
+open,2026,4,401858465,Illinois,Ohio State,-23.61,-27.25,-25.5,Away,-3.64,True,1.75,True,Win
+open,2026,4,401858243,Wake Forest,Louisville,-8.27,-13.0,-11.25,Away,-4.73,True,1.75,True,Win
 open,2026,4,401864576,South Alabama,Kentucky,-17.51,-20.25,-20.5,Away,-2.74,True,-0.25,True,Loss
 open,2026,4,401858462,UCLA,Maryland,-1.19,1.75,2.5,Home,2.94,True,-0.75,True,Loss
-open,2026,4,401864511,Northern Illinois,Georgia State,-7.95,-9.25,-8.75,Away,-1.3,False,0.5,True,Loss
 open,2026,4,401858467,Notre Dame,Purdue,26.44,27.0,27.5,Away,0.56,False,0.5,True,Win
+open,2026,4,401864511,Northern Illinois,Georgia State,-7.96,-9.25,-8.75,Away,-1.29,False,0.5,True,Loss
 open,2026,4,401864510,Hawai'i,Wyoming,1.58,4.25,2.25,Home,2.67,True,2.0,True,Win
 open,2026,4,401861970,UConn,Miami (OH),-2.62,-3.75,-2.5,Away,-1.13,False,1.25,True,Win
-open,2026,4,401864579,New Mexico,New Mexico State,14.0,12.25,11.5,Away,-1.75,False,-0.75,True,Win
-open,2026,4,401856815,TCU,UCF,4.07,3.0,3.5,Away,-1.07,False,0.5,True,Loss
+open,2026,4,401860897,Boise State,Western Michigan,-0.44,7.25,8.5,Home,7.69,True,-1.25,True,Loss
+open,2026,4,401856815,TCU,UCF,4.06,3.0,3.5,Away,-1.06,False,0.5,True,Loss
+open,2026,4,401856816,Utah,Iowa State,11.33,10.0,7.5,Away,-1.33,False,-2.5,True,Win
 open,2026,4,401856699,Ole Miss,Florida,7.32,-2.5,-4.0,Away,-9.82,True,-1.5,True,Loss
+open,2026,4,401864579,New Mexico,New Mexico State,14.0,12.25,11.5,Away,-1.75,False,-0.75,True,Win
 open,2026,4,401856700,Oklahoma,Georgia,-8.7,-12.0,-11.25,Away,-3.3,True,0.75,True,Loss
 open,2026,4,401858463,Iowa,Michigan,3.28,-4.25,-4.75,Away,-7.53,True,-0.5,True,Win
-open,2026,4,401860897,Boise State,Western Michigan,-0.44,7.25,8.5,Home,7.69,True,-1.25,True,Loss
-open,2026,4,401856816,Utah,Iowa State,11.33,10.0,7.5,Away,-1.33,False,-2.5,True,Win
 open,2026,4,401856806,Houston,Georgia Southern,10.78,18.75,17.25,Home,7.97,True,1.5,True,Win
 open,2026,4,401856698,Vanderbilt,Auburn,5.13,-9.0,-10.0,Away,-14.13,True,-1.0,True,Win
-open,2026,4,401858466,Wisconsin,Penn State,-17.36,-10.75,-9.75,Home,6.61,True,-1.0,True,Loss
-open,2026,4,401862785,South Florida,Bowling Green,16.9,16.5,17.75,Away,-0.4,False,1.25,True,Loss
 open,2026,4,401858464,Nebraska,Michigan State,2.64,5.5,6.0,Home,2.86,True,-0.5,True,Loss
+open,2026,4,401858466,Wisconsin,Penn State,-17.37,-10.75,-9.75,Home,6.62,True,-1.0,True,Loss
+open,2026,4,401862785,South Florida,Bowling Green,16.89,16.5,17.75,Away,-0.39,False,1.25,True,Loss
 open,2026,4,401869961,James Madison,Old Dominion,-3.43,4.75,7.0,Home,8.18,True,-2.25,True,Loss
 open,2026,4,401858239,Delaware,Virginia,-19.66,-20.25,-19.75,Home,-0.59,False,-0.5,True,Win
+open,2026,4,401858238,Central Michigan,Miami,-36.0,-40.75,-41.25,Away,-4.75,True,-0.5,True,Loss
 open,2026,4,401862780,Louisiana,Charlotte,6.29,12.25,9.25,Home,5.96,True,3.0,True,Loss
-open,2026,4,401858238,Central Michigan,Miami,-36.01,-40.75,-41.25,Away,-4.74,True,-0.5,True,Loss
-open,2026,4,401869931,Kennesaw State,Arkansas State,-4.95,-4.75,-6.5,Home,0.2,False,1.75,True,Loss
-open,2026,4,401856696,South Carolina,Alabama,-13.13,-12.25,-12.5,Home,0.88,False,0.25,True,Win
 open,2026,4,401862784,Southern Miss,Tulane,-15.17,-17.75,-17.75,Away,-2.58,True,0.0,True,Win
+open,2026,4,401871048,Middle Tennessee,Jacksonville State,-11.93,-9.0,-7.0,Home,2.93,True,-2.0,True,Win
 open,2026,4,401856881,Oklahoma State,West Virginia,-9.95,0.5,-1.5,Home,10.45,True,2.0,True,Loss
-open,2026,4,401856814,Kansas State,Cincinnati,0.27,6.25,6.0,Home,5.98,True,0.25,True,Win
-open,2026,4,401871048,Middle Tennessee,Jacksonville State,-11.95,-9.0,-7.0,Home,2.95,True,-2.0,True,Win
-open,2026,4,401864572,App State,NC State,-19.9,-13.75,-12.75,Home,6.15,True,-1.0,True,Loss
-open,2026,4,401856702,Texas A&M,LSU,-0.63,-6.25,-8.5,Away,-5.62,True,-2.25,True,Loss
-open,2026,4,401860894,Troy,Utah State,-11.24,-2.5,-3.0,Home,8.74,True,0.5,True,Win
+open,2026,4,401869931,Kennesaw State,Arkansas State,-5.09,-4.75,-6.5,Home,0.34,False,1.75,True,Loss
+open,2026,4,401856814,Kansas State,Cincinnati,0.26,6.25,6.0,Home,5.99,True,0.25,True,Win
+open,2026,4,401856696,South Carolina,Alabama,-13.13,-12.25,-12.5,Home,0.88,False,0.25,True,Win
 open,2026,4,401856804,Arizona,Washington State,4.62,11.75,11.75,Home,7.13,True,0.0,True,Win
+open,2026,4,401860894,Troy,Utah State,-11.21,-2.5,-3.0,Home,8.71,True,0.5,True,Win
+open,2026,4,401856702,Texas A&M,LSU,-0.63,-6.25,-8.5,Away,-5.62,True,-2.25,True,Loss
 open,2026,4,401858469,Oregon,USC,1.73,4.0,3.5,Home,2.27,True,0.5,True,Loss
-open,2026,4,401856703,Missouri,Mississippi State,-1.51,-3.75,-3.5,Away,-2.24,True,0.25,True,Loss
+open,2026,4,401864572,App State,NC State,-19.9,-13.75,-12.75,Home,6.15,True,-1.0,True,Loss
+open,2026,4,401856703,Missouri,Mississippi State,-1.27,-3.75,-3.5,Away,-2.48,True,0.25,True,Loss
 open,2026,4,401862782,Florida Atlantic,UL Monroe,8.68,13.5,11.5,Home,4.82,True,2.0,True,Loss
 open,2026,4,401856697,Tulsa,Arkansas,-11.59,-7.75,-7.0,Home,3.84,True,-0.75,True,Win
+open,2026,4,401858241,Missouri State,SMU,-25.12,-34.75,-30.5,Away,-9.63,True,4.25,True,Win
 open,2026,4,401860895,Oregon State,UTEP,12.14,11.75,11.5,Away,-0.39,False,-0.25,True,Win
 open,2026,4,401866429,Massachusetts,Sacramento State,-5.01,6.0,6.0,Home,11.01,True,0.0,True,Loss
-open,2026,4,401858241,Missouri State,SMU,-25.12,-34.75,-30.5,Away,-9.63,True,4.25,True,Win
 open,2026,4,401860891,Rice,Fresno State,-12.9,-13.75,-12.25,Home,-0.85,False,-1.5,True,Win
-open,2026,4,401858240,Georgia Tech,Stanford,1.69,4.0,3.0,Home,2.31,True,1.0,True,Win
 open,2026,4,401864509,Air Force,Nevada,4.01,4.25,5.25,Away,0.24,False,1.0,True,Loss
+open,2026,4,401858240,Georgia Tech,Stanford,1.56,4.0,3.0,Home,2.44,True,1.0,True,Win
 open,2026,4,401858470,Minnesota,Washington,-12.97,-9.25,-12.25,Home,3.72,True,3.0,True,Loss
+open,2026,5,401864515,Wyoming,North Dakota State,-29.23,-20.5,-17.25,Home,8.73,True,-3.25,True,Win
 open,2026,5,401871049,Western Kentucky,New Mexico State,5.28,-1.25,-1.5,Away,-6.53,True,-0.25,True,Loss
 open,2026,5,401862786,North Texas,Tulsa,7.92,-0.25,2.0,Away,-8.17,True,2.25,True,Win
-open,2026,5,401871050,Liberty,Delaware,1.01,7.0,7.0,Home,5.99,True,0.0,True,Loss
 open,2026,5,401858245,Pittsburgh,Virginia Tech,3.12,-4.75,-1.5,Away,-7.87,True,3.25,True,Win
-open,2026,5,401858476,Penn State,Northwestern,3.28,5.0,2.75,Home,1.72,False,2.25,True,Win
+open,2026,5,401871050,Liberty,Delaware,1.01,7.0,7.0,Home,5.99,True,0.0,True,Loss
+open,2026,5,401858476,Penn State,Northwestern,3.29,5.0,2.75,Home,1.71,False,2.25,True,Win
 open,2026,5,401862787,Memphis,Charlotte,18.89,21.0,19.5,Home,2.11,True,1.5,True,Loss
-open,2026,5,401858250,Notre Dame,North Carolina,22.08,22.5,21.0,Away,0.42,False,-1.5,True,Loss
-open,2026,5,401856822,West Virginia,Iowa State,-12.99,-2.0,-3.0,Home,10.99,True,1.0,True,Win
-open,2026,5,401862791,Navy,Air Force,4.48,-2.0,-2.75,Away,-6.48,True,-0.75,True,Loss
-open,2026,5,401856707,Alabama,Mississippi State,8.84,4.5,5.5,Away,-4.34,True,1.0,True,Win
-open,2026,5,401858474,Michigan,Minnesota,0.11,7.5,6.25,Home,7.39,True,1.25,True,Win
-open,2026,5,401858251,Stanford,Wake Forest,-13.88,-12.75,-14.5,Home,1.13,False,1.75,True,Win
-open,2026,5,401856807,Middle Tennessee,Kansas,-18.26,-20.75,-21.0,Away,-2.49,True,-0.25,True,Loss
-open,2026,5,401856819,UCF,Houston,-8.77,-12.0,-10.5,Away,-3.23,True,1.5,True,Win
+open,2026,5,401856807,Middle Tennessee,Kansas,-18.27,-20.75,-21.0,Away,-2.48,True,-0.25,True,Loss
 open,2026,5,401858246,Boston College,SMU,-19.67,-20.75,-21.5,Away,-1.08,False,-0.75,True,Win
-open,2026,5,401858252,Syracuse,UConn,-3.15,6.0,6.5,Home,9.15,True,-0.5,True,Win
+open,2026,5,401858251,Stanford,Wake Forest,-13.9,-12.75,-14.5,Home,1.15,False,1.75,True,Win
+open,2026,5,401858252,Syracuse,UConn,-3.16,6.0,6.5,Home,9.16,True,-0.5,True,Win
+open,2026,5,401858474,Michigan,Minnesota,0.11,7.5,6.25,Home,7.39,True,1.25,True,Win
+open,2026,5,401858250,Notre Dame,North Carolina,22.08,22.5,21.0,Away,0.42,False,-1.5,True,Loss
+open,2026,5,401856819,UCF,Houston,-8.77,-12.0,-10.5,Away,-3.23,True,1.5,True,Win
+open,2026,5,401856822,West Virginia,Iowa State,-12.99,-2.0,-3.0,Home,10.99,True,1.0,True,Win
+open,2026,5,401856707,Alabama,Mississippi State,8.82,4.5,5.5,Away,-4.32,True,1.0,True,Win
+open,2026,5,401862791,Navy,Air Force,4.48,-2.0,-2.75,Away,-6.48,True,-0.75,True,Loss
 open,2026,5,401858479,Michigan State,Wisconsin,-4.52,-10.25,-8.75,Away,-5.73,True,1.5,True,Loss
 open,2026,5,401856705,Vanderbilt,Georgia,-13.93,-24.25,-25.5,Away,-10.32,True,-1.25,True,Win
-open,2026,5,401866432,Western Michigan,Buffalo,12.34,15.75,13.25,Home,3.41,True,2.5,True,Win
+open,2026,5,401866432,Western Michigan,Buffalo,12.29,15.75,13.25,Home,3.46,True,2.5,True,Win
 open,2026,5,401866431,Toledo,Ball State,19.37,18.5,20.75,Away,-0.87,False,2.25,True,Loss
-open,2026,5,401866477,Bowling Green,Miami (OH),-10.64,-15.25,-11.25,Away,-4.61,True,4.0,True,Win
-open,2026,5,401866430,Akron,Central Michigan,-11.76,-5.75,-6.75,Home,6.01,True,1.0,True,Win
-open,2026,5,401866433,Eastern Michigan,Massachusetts,-1.66,-4.0,-5.75,Away,-2.34,True,-1.75,True,Win
-open,2026,5,401869956,Old Dominion,Georgia State,11.44,1.25,-2.0,Away,-10.19,True,-3.25,True,Loss
-open,2026,5,401864515,Wyoming,North Dakota State,-29.14,-20.5,-17.25,Home,8.64,True,-3.25,True,Win
 open,2026,5,401858253,Virginia,Florida State,5.43,2.0,1.25,Away,-3.43,True,-0.75,True,Loss
-open,2026,5,401858473,Ohio State,Iowa,9.07,14.0,14.25,Home,4.93,True,-0.25,True,Loss
-open,2026,5,401858248,Louisville,NC State,1.57,6.75,4.25,Home,5.18,True,2.5,True,Win
-open,2026,5,401858247,California,UNLV,-5.43,-1.75,-1.75,Home,3.68,True,0.0,True,Win
+open,2026,5,401866433,Eastern Michigan,Massachusetts,-1.66,-4.0,-5.75,Away,-2.34,True,-1.75,True,Win
 open,2026,5,401866434,Ohio,Kent State,6.45,5.5,3.5,Away,-0.95,False,-2.0,True,Loss
-open,2026,5,401856708,Florida,Missouri,1.6,3.25,5.5,Home,1.65,False,-2.25,True,Win
-open,2026,5,401856710,Auburn,Tennessee,-9.51,-7.5,-6.25,Home,2.01,True,-1.25,True,Win
+open,2026,5,401866477,Bowling Green,Miami (OH),-10.64,-15.25,-11.25,Away,-4.61,True,4.0,True,Win
+open,2026,5,401866430,Akron,Central Michigan,-11.75,-5.75,-6.75,Home,6.0,True,1.0,True,Win
+open,2026,5,401856708,Florida,Missouri,1.39,3.25,5.5,Home,1.86,False,-2.25,True,Win
+open,2026,5,401858248,Louisville,NC State,1.56,6.75,4.25,Home,5.19,True,2.5,True,Win
+open,2026,5,401856710,Auburn,Tennessee,-8.25,-7.5,-6.25,Home,0.75,False,-1.25,True,Win
+open,2026,5,401858473,Ohio State,Iowa,9.06,14.0,14.25,Home,4.94,True,-0.25,True,Loss
+open,2026,5,401869956,Old Dominion,Georgia State,11.44,1.25,-2.0,Away,-10.19,True,-3.25,True,Loss
+open,2026,5,401858247,California,UNLV,-5.43,-1.75,-1.75,Home,3.68,True,0.0,True,Win
 open,2026,5,401869962,Marshall,James Madison,-21.76,-15.5,-16.25,Home,6.26,True,0.75,True,Win
-open,2026,5,401864514,UTEP,New Mexico,-28.56,-21.75,-23.25,Home,6.81,True,1.5,True,Win
-open,2026,5,401858475,Maryland,Nebraska,-16.45,-13.25,-15.0,Home,3.2,True,1.75,True,Win
-open,2026,5,401856709,Kentucky,South Carolina,-4.35,-5.0,-2.5,Home,-0.65,False,-2.5,True,Loss
+open,2026,5,401858475,Maryland,Nebraska,-16.46,-13.25,-15.0,Home,3.21,True,1.75,True,Win
+open,2026,5,401864514,UTEP,New Mexico,-28.57,-21.75,-23.25,Home,6.82,True,1.5,True,Win
 open,2026,5,401858472,Purdue,Illinois,-15.3,-10.0,-9.75,Home,5.3,True,-0.25,True,Loss
+open,2026,5,401856709,Kentucky,South Carolina,-4.35,-5.0,-2.5,Home,-0.65,False,-2.5,True,Loss
 open,2026,5,401860899,Oregon State,Colorado State,4.1,4.0,7.0,Away,-0.1,False,3.0,True,Win
-open,2026,5,401856818,BYU,TCU,5.64,5.75,5.75,Away,0.11,False,0.0,True,Win
-open,2026,5,401856711,Arkansas,Texas A&M,-15.21,-14.25,-13.75,Home,0.96,False,-0.5,True,Win
 open,2026,5,401869942,Georgia Southern,Coastal Carolina,1.89,0.25,2.25,Away,-1.64,False,2.0,True,Win
+open,2026,5,401856818,BYU,TCU,5.64,5.75,5.75,Away,0.11,False,0.0,True,Win
 open,2026,5,401871089,UL Monroe,South Alabama,-14.6,-14.25,-13.25,Home,0.35,False,-1.0,True,Win
 open,2026,5,401862788,UTSA,Rice,14.22,11.75,12.0,Away,-2.47,True,0.25,True,Loss
+open,2026,5,401856711,Arkansas,Texas A&M,-15.21,-14.25,-13.75,Home,0.96,False,-0.5,True,Win
 open,2026,5,401862792,Temple,South Florida,-12.37,-6.0,-5.5,Home,6.37,True,-0.5,True,Loss
-open,2026,5,401869842,Army,Louisiana Tech,4.9,3.25,-0.25,Away,-1.65,False,-3.5,True,Loss
+open,2026,5,401869842,Army,Louisiana Tech,4.81,3.25,-0.25,Away,-1.56,False,-3.5,True,Loss
 open,2026,5,401856821,Texas Tech,Colorado,18.06,14.0,13.5,Away,-4.06,True,-0.5,True,Win
-open,2026,5,401860898,Utah State,Boise State,-14.17,-20.25,-19.5,Away,-6.08,True,0.75,True,Win
-open,2026,5,401858478,Washington,USC,-1.97,-10.0,-8.25,Away,-8.03,True,1.75,True,Win
 open,2026,5,401858249,Miami,Clemson,15.32,12.0,14.75,Away,-3.32,True,2.75,True,Win
+open,2026,5,401858478,Washington,USC,-1.97,-10.0,-8.25,Away,-8.03,True,1.75,True,Win
+open,2026,5,401860898,Utah State,Boise State,-14.16,-20.25,-19.5,Away,-6.09,True,0.75,True,Win
+open,2026,5,401869932,Arkansas State,Louisiana,-4.6,-5.25,-5.25,Home,-0.65,False,0.0,True,Loss
 open,2026,5,401858477,Indiana,Rutgers,26.14,23.25,24.25,Away,-2.89,True,1.0,True,Win
-open,2026,5,401869932,Arkansas State,Louisiana,-4.59,-5.25,-5.25,Home,-0.66,False,0.0,True,Loss
 open,2026,5,401860921,Fresno State,Washington State,-7.53,-0.25,-2.25,Home,7.28,True,2.0,True,Loss
-open,2026,5,401856817,Baylor,Arizona State,-3.69,-3.5,-3.5,Home,0.19,False,0.0,True,Loss
-open,2026,5,401860900,Texas State,San Diego State,0.61,4.25,9.75,Home,3.64,True,-5.5,True,Win
+open,2026,5,401856817,Baylor,Arizona State,-3.68,-3.5,-3.5,Home,0.18,False,0.0,True,Loss
+open,2026,5,401860900,Texas State,San Diego State,0.6,4.25,9.75,Home,3.65,True,-5.5,True,Win
 open,2026,5,401856820,Cincinnati,Arizona,-6.71,-7.75,-6.75,Away,-1.04,False,1.0,True,Loss
 open,2026,5,401864513,San José State,Hawai'i,-6.58,-4.25,-2.75,Home,2.33,True,-1.5,True,Loss
-open,2026,6,401871090,Southern Miss,Troy,-5.75,-9.5,-9.5,Away,-3.75,True,0.0,True,Loss
-open,2026,6,401871051,Jacksonville State,Kennesaw State,1.82,2.75,3.0,Away,0.93,False,0.25,True,Loss
+open,2026,6,401864518,North Dakota State,UNLV,10.62,3.0,2.75,Away,-7.62,True,-0.25,True,Loss
+open,2026,6,401871090,Southern Miss,Troy,-5.77,-9.5,-9.5,Away,-3.73,True,0.0,True,Loss
+open,2026,6,401871051,Jacksonville State,Kennesaw State,1.91,2.75,3.0,Away,0.84,False,0.25,True,Loss
 open,2026,6,401871066,New Mexico State,Florida International,-7.2,-4.25,-7.0,Home,2.95,True,2.75,True,Win
 open,2026,6,401871052,Missouri State,Western Kentucky,-5.24,-2.5,1.75,Home,2.74,True,-4.25,True,Win
 open,2026,6,401870766,Sam Houston,Liberty,-17.98,-13.75,-13.5,Home,4.23,True,-0.25,True,Win
-open,2026,6,401869933,South Alabama,Arkansas State,-5.0,-1.25,-3.0,Home,3.75,True,1.75,True,Loss
 open,2026,6,401862794,South Florida,UTSA,-2.92,-6.75,-5.5,Away,-3.83,True,1.25,True,Loss
-open,2026,6,401858254,Florida State,Louisville,-3.91,-4.75,-4.25,Home,-0.84,False,-0.5,True,Win
+open,2026,6,401869933,South Alabama,Arkansas State,-4.99,-1.25,-3.0,Home,3.74,True,1.75,True,Loss
+open,2026,6,401858254,Florida State,Louisville,-3.9,-4.75,-4.25,Home,-0.85,False,-0.5,True,Win
 open,2026,6,401860922,Washington State,Utah State,-2.72,-4.75,-4.0,Away,-2.03,True,0.75,True,Win
-open,2026,6,401858487,Iowa,Washington,-1.06,-2.0,-3.0,Home,-0.94,False,1.0,True,Loss
 open,2026,6,401864519,Wyoming,San José State,-4.6,-6.25,-4.25,Away,-1.65,False,2.0,True,Win
-open,2026,6,401856826,Iowa State,BYU,-12.08,-12.75,-11.25,Home,-0.67,False,-1.5,True,Win
+open,2026,6,401858487,Iowa,Washington,-1.06,-2.0,-3.0,Home,-0.94,False,1.0,True,Loss
+open,2026,6,401856826,Iowa State,BYU,-12.09,-12.75,-11.25,Home,-0.66,False,-1.5,True,Win
 open,2026,6,401858260,Wake Forest,NC State,1.44,3.75,3.75,Home,2.31,True,0.0,True,Loss
+open,2026,6,401856823,Arizona,West Virginia,10.56,3.0,3.5,Away,-7.56,True,0.5,True,Win
+open,2026,6,401858481,Indiana,Nebraska,12.98,9.0,9.0,Away,-3.98,True,0.0,True,Loss
+open,2026,6,401856716,Texas A&M,Missouri,0.5,-3.25,-4.5,Away,-3.75,True,-1.25,True,Loss
+open,2026,6,401856824,UCF,Oklahoma State,2.99,-10.0,-10.25,Away,-12.99,True,-0.25,True,Loss
+open,2026,6,401862795,Tulane,Army,-4.98,-3.0,-5.5,Home,1.98,False,2.5,True,Push
 open,2026,6,401866436,Sacramento State,Bowling Green,-15.47,-7.25,-9.5,Home,8.22,True,2.25,True,Win
 open,2026,6,401858256,North Carolina,Pittsburgh,-13.61,-3.75,-3.5,Home,9.86,True,-0.25,True,Loss
-open,2026,6,401862795,Tulane,Army,-4.97,-3.0,-5.5,Home,1.97,False,2.5,True,Push
-open,2026,6,401858481,Indiana,Nebraska,12.98,9.0,9.0,Away,-3.98,True,0.0,True,Loss
-open,2026,6,401856824,UCF,Oklahoma State,2.98,-10.0,-10.25,Away,-12.98,True,-0.25,True,Loss
-open,2026,6,401856716,Texas A&M,Missouri,0.7,-3.25,-4.5,Away,-3.95,True,-1.25,True,Loss
-open,2026,6,401856823,Arizona,West Virginia,10.56,3.0,3.5,Away,-7.56,True,0.5,True,Win
 open,2026,6,401858482,Ball State,Northwestern,-33.96,-36.25,-34.75,Away,-2.29,True,1.5,True,Win
-open,2026,6,401856714,South Carolina,Florida,-6.6,-14.25,-10.5,Away,-7.65,True,3.75,True,Win
-open,2026,6,401869843,Old Dominion,App State,6.9,-9.75,-9.0,Away,-16.65,True,0.75,True,Win
+open,2026,6,401856714,South Carolina,Florida,-6.62,-14.25,-10.5,Away,-7.63,True,3.75,True,Win
 open,2026,6,401862797,Rice,East Carolina,-17.54,-10.0,-10.0,Home,7.54,True,0.0,True,Win
+open,2026,6,401869843,Old Dominion,App State,6.9,-9.75,-9.0,Away,-16.65,True,0.75,True,Win
 open,2026,6,401866440,Miami (OH),Massachusetts,8.92,2.5,6.0,Away,-6.42,True,3.5,True,Loss
 open,2026,6,401856825,Houston,Kansas State,-4.43,-2.5,-2.5,Home,1.93,False,0.0,True,Loss
-open,2026,6,401862799,Tulsa,Navy,-14.6,-2.5,-3.0,Home,12.1,True,0.5,True,Win
-open,2026,6,401856717,Texas,Oklahoma,9.19,7.0,7.75,Away,-2.19,True,0.75,True,Loss
 open,2026,6,401856718,Ole Miss,Vanderbilt,3.81,10.0,9.25,Home,6.19,True,0.75,True,Loss
-open,2026,6,401866439,Kent State,Western Michigan,-16.43,-13.75,-13.75,Home,2.68,True,0.0,True,Win
-open,2026,6,401866438,Central Michigan,Ohio,-4.38,-3.25,-2.5,Home,1.13,False,-0.75,True,Win
-open,2026,6,401858257,Stanford,Notre Dame,-29.33,-38.25,-40.0,Away,-8.92,True,-1.75,True,Loss
-open,2026,6,401862796,Charlotte,North Texas,-23.82,-27.75,-27.75,Away,-3.93,True,0.0,True,Loss
-open,2026,6,401858255,Duke,Georgia Tech,8.17,7.0,4.5,Away,-1.17,False,-2.5,True,Loss
+open,2026,6,401856717,Texas,Oklahoma,9.22,7.0,7.75,Away,-2.22,True,0.75,True,Loss
 open,2026,6,401858484,UCLA,Oregon,-14.21,-12.0,-10.25,Home,2.21,True,-1.75,True,Loss
-open,2026,6,401866437,Buffalo,Toledo,-15.96,-20.0,-18.75,Away,-4.04,True,1.25,True,Win
-open,2026,6,401858480,Illinois,Michigan State,-0.54,3.0,2.5,Home,3.54,True,0.5,True,Win
+open,2026,6,401866435,Eastern Michigan,Akron,1.93,6.5,5.0,Home,4.57,True,1.5,True,Win
+open,2026,6,401858257,Stanford,Notre Dame,-29.34,-38.25,-40.0,Away,-8.91,True,-1.75,True,Loss
+open,2026,6,401866439,Kent State,Western Michigan,-16.43,-13.75,-13.75,Home,2.68,True,0.0,True,Win
+open,2026,6,401858255,Duke,Georgia Tech,8.29,7.0,4.5,Away,-1.29,False,-2.5,True,Loss
+open,2026,6,401866438,Central Michigan,Ohio,-4.38,-3.25,-2.5,Home,1.13,False,-0.75,True,Win
+open,2026,6,401866437,Buffalo,Toledo,-15.92,-20.0,-18.75,Away,-4.08,True,1.25,True,Win
+open,2026,6,401862799,Tulsa,Navy,-14.61,-2.5,-3.0,Home,12.11,True,0.5,True,Win
+open,2026,6,401862796,Charlotte,North Texas,-23.82,-27.75,-27.75,Away,-3.93,True,0.0,True,Loss
 open,2026,6,401858259,Virginia Tech,California,4.7,9.5,10.75,Home,4.8,True,-1.25,True,Win
-open,2026,6,401866435,Eastern Michigan,Akron,1.94,6.5,5.0,Home,4.56,True,1.5,True,Win
+open,2026,6,401858480,Illinois,Michigan State,-0.53,3.0,2.5,Home,3.53,True,0.5,True,Win
 open,2026,6,401861964,UConn,Temple,-5.55,-3.75,-3.75,Home,1.8,False,0.0,True,Loss
-open,2026,6,401858483,Maryland,Ohio State,-34.57,-34.75,-31.25,Home,-0.18,False,-3.5,True,Loss
-open,2026,6,401856713,Tennessee,Arkansas,10.23,13.5,13.75,Home,3.27,True,-0.25,True,Win
+open,2026,6,401858483,Maryland,Ohio State,-34.56,-34.75,-31.25,Home,-0.19,False,-3.5,True,Loss
+open,2026,6,401856713,Tennessee,Arkansas,9.86,13.5,13.75,Home,3.64,True,-0.25,True,Win
 open,2026,6,401860902,San Diego State,Oregon State,-5.01,-14.25,-14.5,Away,-9.24,True,-0.25,True,Loss
-open,2026,6,401856715,LSU,Kentucky,7.41,10.25,9.25,Home,2.84,True,1.0,True,Win
-open,2026,6,401862798,UAB,Memphis,-14.73,-14.25,-15.25,Home,0.48,False,1.0,True,Win
-open,2026,6,401864518,North Dakota State,UNLV,10.53,3.0,2.75,Away,-7.53,True,-0.25,True,Loss
 open,2026,6,401869943,Coastal Carolina,Marshall,-2.85,-3.0,-4.5,Home,-0.15,False,1.5,True,Loss
+open,2026,6,401856715,LSU,Kentucky,7.41,10.25,9.25,Home,2.84,True,1.0,True,Win
 open,2026,6,401864517,Nevada,UTEP,7.51,9.25,10.0,Home,1.74,False,-0.75,True,Loss
+open,2026,6,401862798,UAB,Memphis,-14.73,-14.25,-15.25,Home,0.48,False,1.0,True,Win
 open,2026,6,401869949,James Madison,Georgia Southern,12.4,8.5,7.0,Away,-3.9,True,-1.5,True,Loss
-open,2026,6,401869965,Louisiana,Louisiana Tech,-2.61,-2.75,-3.0,Home,-0.14,False,0.25,True,Loss
-open,2026,6,401858258,Syracuse,Virginia,-18.39,-9.5,-14.0,Home,8.89,True,4.5,True,Loss
 open,2026,6,401864516,Air Force,Northern Illinois,13.98,9.5,7.0,Away,-4.48,True,-2.5,True,Win
-open,2026,6,401856712,Georgia,Alabama,-0.63,2.0,-2.5,Home,2.63,True,4.5,True,Loss
+open,2026,6,401856712,Georgia,Alabama,-0.64,2.0,-2.5,Home,2.64,True,4.5,True,Loss
+open,2026,6,401858258,Syracuse,Virginia,-18.39,-9.5,-14.0,Home,8.89,True,4.5,True,Loss
 open,2026,6,401858485,USC,Penn State,-5.02,-0.25,0.25,Home,4.77,True,-0.5,True,Loss
-open,2026,6,401858486,Minnesota,Purdue,8.37,2.25,2.75,Away,-6.12,True,0.5,True,Loss
-open,2026,6,401856827,Kansas,Utah,-22.11,-15.5,-15.75,Home,6.61,True,0.25,True,Win
+open,2026,6,401869965,Louisiana,Louisiana Tech,-2.69,-2.75,-3.0,Home,-0.06,False,0.25,True,Loss
+open,2026,6,401858486,Minnesota,Purdue,8.38,2.25,2.75,Away,-6.13,True,0.5,True,Loss
+open,2026,6,401856827,Kansas,Utah,-22.1,-15.5,-15.75,Home,6.6,True,0.25,True,Win
 open,2026,6,401860901,Boise State,Fresno State,8.9,6.5,9.0,Away,-2.4,True,2.5,True,Win
 open,2026,6,401856808,Hawai'i,Arizona State,-18.59,-21.25,-20.75,Away,-2.66,True,0.5,True,Win
+open,2026,7,401864520,Nevada,North Dakota State,-25.32,-15.0,-14.25,Home,10.32,True,-0.75,True,Loss
 open,2026,7,401871067,Delaware,Middle Tennessee,2.69,2.0,1.25,Away,-0.69,False,-0.75,True,Loss
-open,2026,7,401871053,Florida International,Jacksonville State,-3.44,-3.0,-3.0,Home,0.44,False,0.0,True,Push
-open,2026,7,401871054,Kennesaw State,Missouri State,-0.55,3.0,2.5,Home,3.55,True,0.5,True,Win
+open,2026,7,401871053,Florida International,Jacksonville State,-3.4,-3.0,-3.0,Home,0.4,False,0.0,True,Push
+open,2026,7,401871054,Kennesaw State,Missouri State,-0.66,3.0,2.5,Home,3.66,True,0.5,True,Win
 open,2026,7,401871068,Western Kentucky,Sam Houston,10.11,1.25,1.25,Away,-8.86,True,0.0,True,Win
-open,2026,7,401862800,East Carolina,UAB,8.43,5.5,5.25,Away,-2.93,True,-0.25,True,Loss
-open,2026,7,401869950,Georgia Southern,Old Dominion,-8.12,3.0,3.0,Home,11.12,True,0.0,True,Loss
+open,2026,7,401862800,East Carolina,UAB,8.42,5.5,5.25,Away,-2.92,True,-0.25,True,Loss
+open,2026,7,401869950,Georgia Southern,Old Dominion,-8.11,3.0,3.0,Home,11.11,True,0.0,True,Loss
 open,2026,7,401860923,Colorado State,Texas State,-16.09,-12.75,-15.25,Home,3.34,True,2.5,True,Win
 open,2026,7,401862801,Memphis,Tulane,3.04,7.0,6.5,Home,3.96,True,0.5,True,Win
-open,2026,7,401869844,App State,Coastal Carolina,-2.2,1.25,1.25,Home,3.45,True,0.0,True,Loss
 open,2026,7,401858493,Washington,Purdue,5.97,-2.75,-3.0,Away,-8.72,True,-0.25,True,Win
-open,2026,7,401869957,Georgia State,James Madison,-17.55,-12.25,-7.75,Home,5.3,True,-4.5,True,Win
-open,2026,7,401858268,Virginia,SMU,-5.37,-8.25,-10.0,Away,-2.88,True,-1.75,True,Loss
-open,2026,7,401856724,Florida,Texas,-16.61,-9.75,-13.0,Home,6.86,True,3.25,True,Loss
-open,2026,7,401856830,Kansas,Kansas State,-6.37,-7.0,-3.25,Home,-0.63,False,-3.75,True,Win
-open,2026,7,401856720,Mississippi State,LSU,-10.41,-11.5,-17.75,Away,-1.09,False,-6.25,True,Loss
-open,2026,7,401866441,Ball State,Bowling Green,-11.29,-7.75,-6.25,Home,3.54,True,-1.5,True,Loss
-open,2026,7,401858491,Northwestern,Michigan State,8.43,8.5,7.25,Away,0.07,False,-1.25,True,Loss
+open,2026,7,401869844,App State,Coastal Carolina,-2.2,1.25,1.25,Home,3.45,True,0.0,True,Loss
+open,2026,7,401856724,Florida,Texas,-16.62,-9.75,-13.0,Home,6.87,True,3.25,True,Loss
+open,2026,7,401858488,Ohio State,Indiana,-1.55,2.75,2.75,Home,4.3,True,0.0,True,Loss
 open,2026,7,401858267,Pittsburgh,Boston College,10.78,6.5,6.5,Away,-4.28,True,0.0,True,Loss
-open,2026,7,401862802,Florida Atlantic,Army,-10.73,-3.0,-2.25,Home,7.73,True,-0.75,True,Win
-open,2026,7,401856829,Cincinnati,West Virginia,4.82,-1.5,-1.5,Away,-6.32,True,0.0,True,Loss
-open,2026,7,401858488,Ohio State,Indiana,-1.54,2.75,2.75,Home,4.29,True,0.0,True,Loss
+open,2026,7,401869957,Georgia State,James Madison,-17.55,-12.25,-7.75,Home,5.3,True,-4.5,True,Win
+open,2026,7,401856720,Mississippi State,LSU,-10.38,-11.5,-17.75,Away,-1.12,False,-6.25,True,Loss
+open,2026,7,401862802,Florida Atlantic,Army,-10.74,-3.0,-2.25,Home,7.74,True,-0.75,True,Win
+open,2026,7,401856830,Kansas,Kansas State,-6.36,-7.0,-3.25,Home,-0.64,False,-3.75,True,Win
+open,2026,7,401856829,Cincinnati,West Virginia,4.81,-1.5,-1.5,Away,-6.31,True,0.0,True,Loss
+open,2026,7,401858491,Northwestern,Michigan State,8.43,8.5,7.25,Away,0.07,False,-1.25,True,Loss
+open,2026,7,401866441,Ball State,Bowling Green,-11.29,-7.75,-6.25,Home,3.54,True,-1.5,True,Loss
+open,2026,7,401858268,Virginia,SMU,-5.37,-8.25,-10.0,Away,-2.88,True,-1.75,True,Loss
 open,2026,7,401858489,Rutgers,Maryland,-0.99,-4.5,-5.75,Away,-3.51,True,-1.25,True,Win
-open,2026,7,401862803,Charlotte,Temple,-17.66,-23.25,-18.5,Away,-5.59,True,4.75,True,Win
-open,2026,7,401866442,Massachusetts,Buffalo,-11.99,-3.25,-6.75,Home,8.74,True,3.5,True,Win
+open,2026,7,401862803,Charlotte,Temple,-17.67,-23.25,-18.5,Away,-5.58,True,4.75,True,Win
+open,2026,7,401866442,Massachusetts,Buffalo,-12.01,-3.25,-6.75,Home,8.76,True,3.5,True,Win
 open,2026,7,401866443,Western Michigan,Central Michigan,7.35,7.0,7.5,Away,-0.35,False,0.5,True,Push
-open,2026,7,401864522,Northern Illinois,Wyoming,-11.32,-7.25,-7.5,Home,4.07,True,0.25,True,Win
-open,2026,7,401856719,Auburn,Georgia,-19.27,-17.5,-19.5,Home,1.77,False,2.0,True,Loss
-open,2026,7,401858266,North Carolina,Duke,-12.03,-4.0,-3.0,Home,8.03,True,-1.0,True,Loss
+open,2026,7,401858264,Georgia Tech,Virginia Tech,-2.64,-9.75,-8.5,Away,-7.11,True,1.25,True,Loss
+open,2026,7,401866444,Toledo,Eastern Michigan,9.29,5.75,7.25,Away,-3.54,True,1.5,True,Win
+open,2026,7,401858266,North Carolina,Duke,-12.02,-4.0,-3.0,Home,8.02,True,-1.0,True,Loss
 open,2026,7,401866478,Akron,Miami (OH),-12.01,-9.75,-9.5,Home,2.26,True,-0.25,True,Win
-open,2026,7,401858490,Penn State,Michigan,-0.56,-6.25,-6.0,Away,-5.69,True,0.25,True,Win
-open,2026,7,401856721,Missouri,Ole Miss,-7.86,-6.0,-4.5,Home,1.86,False,-1.5,True,Win
-open,2026,7,401858264,Georgia Tech,Virginia Tech,-2.53,-9.75,-8.5,Away,-7.22,True,1.25,True,Loss
-open,2026,7,401866444,Toledo,Eastern Michigan,9.28,5.75,7.25,Away,-3.53,True,1.5,True,Win
 open,2026,7,401856828,Arizona State,Texas Tech,-19.94,-13.25,-16.0,Home,6.69,True,2.75,True,Win
-open,2026,7,401856723,Alabama,Tennessee,1.64,4.25,7.75,Home,2.61,True,-3.5,True,Win
-open,2026,7,401864524,UNLV,Air Force,-1.07,2.0,-0.25,Home,3.07,True,2.25,True,Win
+open,2026,7,401858490,Penn State,Michigan,-0.56,-6.25,-6.0,Away,-5.69,True,0.25,True,Win
+open,2026,7,401856723,Alabama,Tennessee,1.97,4.25,7.75,Home,2.28,True,-3.5,True,Win
+open,2026,7,401856719,Auburn,Georgia,-19.4,-17.5,-19.5,Home,1.9,False,2.0,True,Loss
+open,2026,7,401856721,Missouri,Ole Miss,-7.68,-6.0,-4.5,Home,1.68,False,-1.5,True,Win
+open,2026,7,401864522,Northern Illinois,Wyoming,-11.32,-7.25,-7.5,Home,4.07,True,0.25,True,Win
+open,2026,7,401864524,UNLV,Air Force,-1.06,2.0,-0.25,Home,3.06,True,2.25,True,Win
 open,2026,7,401862805,Tulsa,Rice,1.85,3.5,4.0,Home,1.65,False,-0.5,True,Loss
-open,2026,7,401869966,Troy,Louisiana,-3.81,-4.0,-3.0,Home,-0.19,False,-1.0,True,Win
+open,2026,7,401869966,Troy,Louisiana,-3.8,-4.0,-3.0,Home,-0.2,False,-1.0,True,Win
 open,2026,7,401860903,Washington State,Oregon State,-6.32,-17.25,-18.5,Away,-10.93,True,-1.25,True,Loss
-open,2026,7,401869934,Arkansas State,Southern Miss,1.79,7.0,6.0,Home,5.21,True,1.0,True,Loss
 open,2026,7,401858263,Florida State,Miami,-22.43,-18.75,-20.25,Home,3.68,True,1.5,True,Loss
-open,2026,7,401856726,Arkansas,Vanderbilt,-12.34,-6.5,-5.75,Home,5.84,True,-0.75,True,Loss
-open,2026,7,401862806,Kent State,South Florida,-19.41,-19.25,-20.5,Home,0.16,False,1.25,True,Win
+open,2026,7,401856726,Arkansas,Vanderbilt,-12.38,-6.5,-5.75,Home,5.88,True,-0.75,True,Loss
+open,2026,7,401869934,Arkansas State,Southern Miss,1.77,7.0,6.0,Home,5.23,True,1.0,True,Loss
 open,2026,7,401856832,TCU,Baylor,-4.97,-6.5,-4.5,Away,-1.53,False,2.0,True,Win
-open,2026,7,401864520,Nevada,North Dakota State,-25.23,-15.0,-14.25,Home,10.23,True,-0.75,True,Loss
-open,2026,7,401856722,Kentucky,Oklahoma,-11.43,-6.75,-6.75,Home,4.68,True,0.0,True,Loss
-open,2026,7,401856809,Notre Dame,BYU,3.5,10.5,10.5,Home,7.0,True,0.0,True,Win
-open,2026,7,401858494,Wisconsin,UCLA,-3.87,-3.25,-2.0,Home,0.62,False,-1.25,True,Win
-open,2026,7,401856831,Oklahoma State,Houston,-16.73,-3.75,-4.25,Home,12.98,True,0.5,True,Loss
+open,2026,7,401862806,Kent State,South Florida,-19.41,-19.25,-20.5,Home,0.16,False,1.25,True,Win
+open,2026,7,401856809,Notre Dame,BYU,3.49,10.5,10.5,Home,7.01,True,0.0,True,Win
 open,2026,7,401858265,Louisville,Syracuse,15.3,11.75,14.5,Away,-3.55,True,2.75,True,Loss
-open,2026,7,401871091,Louisiana Tech,UL Monroe,14.85,14.5,14.5,Away,-0.35,False,0.0,True,Win
+open,2026,7,401856722,Kentucky,Oklahoma,-11.43,-6.75,-6.75,Home,4.68,True,0.0,True,Loss
+open,2026,7,401856831,Oklahoma State,Houston,-16.73,-3.75,-4.25,Home,12.98,True,0.5,True,Loss
+open,2026,7,401858494,Wisconsin,UCLA,-3.87,-3.25,-2.0,Home,0.62,False,-1.25,True,Win
+open,2026,7,401871091,Louisiana Tech,UL Monroe,14.82,14.5,14.5,Away,-0.32,False,0.0,True,Win
 open,2026,7,401862804,Navy,UTSA,-3.57,-6.75,-6.25,Away,-3.18,True,0.5,True,Win
 open,2026,7,401864523,San José State,UTEP,5.74,9.5,6.75,Home,3.76,True,2.75,True,Loss
 open,2026,7,401866445,Ohio,Sacramento State,18.65,14.0,16.5,Away,-4.65,True,2.5,True,Win
 open,2026,7,401856833,Utah,Colorado,18.83,16.5,15.25,Away,-2.33,True,-1.25,True,Loss
-open,2026,7,401860904,Fresno State,San Diego State,3.01,8.25,6.75,Home,5.24,True,1.5,True,Win
 open,2026,7,401858269,Wake Forest,California,10.33,8.75,10.0,Away,-1.58,False,1.25,True,Win
-open,2026,7,401864521,New Mexico,Hawai'i,10.78,14.75,14.5,Home,3.97,True,0.25,True,Win
+open,2026,7,401860904,Fresno State,San Diego State,2.1,8.25,6.75,Home,6.15,True,1.5,True,Win
+open,2026,7,401864521,New Mexico,Hawai'i,10.79,14.75,14.5,Home,3.96,True,0.25,True,Win
 open,2026,7,401858492,Nebraska,Oregon,-5.93,-14.0,-6.75,Away,-8.07,True,7.25,True,Win
-open,2026,8,401871055,Middle Tennessee,Florida International,-11.74,-10.25,-10.25,Home,1.49,False,0.0,True,Loss
-open,2026,8,401871069,Missouri State,Delaware,-6.65,-3.0,-3.0,Home,3.65,True,0.0,True,Win
+open,2026,8,401864527,North Dakota State,New Mexico,3.36,-3.75,-4.75,Away,-7.11,True,-1.0,True,Loss
+open,2026,8,401871069,Missouri State,Delaware,-6.66,-3.0,-3.0,Home,3.66,True,0.0,True,Win
+open,2026,8,401871055,Middle Tennessee,Florida International,-11.73,-10.25,-10.25,Home,1.48,False,0.0,True,Loss
 open,2026,8,401871092,South Alabama,Marshall,0.91,3.0,1.5,Home,2.09,True,1.5,True,Win
 open,2026,8,401871070,New Mexico State,Sam Houston,3.89,2.75,3.0,Away,-1.14,False,0.25,True,Win
-open,2026,8,401871056,Liberty,Kennesaw State,4.74,9.5,8.5,Home,4.76,True,1.0,True,Loss
+open,2026,8,401871056,Liberty,Kennesaw State,4.84,9.5,8.5,Home,4.66,True,1.0,True,Loss
 open,2026,8,401869845,James Madison,App State,16.16,10.75,12.75,Away,-5.41,True,2.0,True,Loss
 open,2026,8,401862807,East Carolina,Memphis,-6.75,-9.75,-10.5,Away,-3.0,True,-0.75,True,Win
-open,2026,8,401858271,Duke,Virginia,1.04,-3.75,-2.5,Away,-4.79,True,1.25,True,Win
+open,2026,8,401858271,Duke,Virginia,1.03,-3.75,-2.5,Away,-4.78,True,1.25,True,Win
 open,2026,8,401861965,Massachusetts,UConn,-16.22,-15.75,-12.75,Home,0.47,False,-3.0,True,Win
-open,2026,8,401862808,Army,Tulsa,5.0,-1.25,1.5,Away,-6.25,True,2.75,True,Win
-open,2026,8,401864525,Air Force,Wyoming,7.65,6.0,7.0,Away,-1.65,False,1.0,True,Loss
-open,2026,8,401858272,NC State,Stanford,1.59,7.25,7.5,Home,5.66,True,-0.25,True,Win
-open,2026,8,401858498,Rutgers,Northwestern,-14.51,-16.5,-15.5,Away,-1.99,False,1.0,True,Loss
-open,2026,8,401858270,California,SMU,-17.67,-18.0,-18.5,Home,-0.33,False,0.5,True,Win
-open,2026,8,401856840,Texas Tech,Cincinnati,14.31,10.75,10.75,Away,-3.56,True,0.0,True,Loss
+open,2026,8,401862808,Army,Tulsa,5.01,-1.25,1.5,Away,-6.26,True,2.75,True,Win
+open,2026,8,401864525,Air Force,Wyoming,7.64,6.0,7.0,Away,-1.64,False,1.0,True,Loss
+open,2026,8,401858272,NC State,Stanford,1.6,7.25,7.5,Home,5.65,True,-0.25,True,Win
 open,2026,8,401856841,West Virginia,TCU,-13.47,-7.25,-10.0,Home,6.22,True,2.75,True,Loss
-open,2026,8,401856728,LSU,Auburn,4.54,6.75,7.0,Home,2.21,True,-0.25,True,Loss
-open,2026,8,401858496,Indiana,Michigan,14.16,6.5,7.5,Away,-7.66,True,1.0,True,Win
-open,2026,8,401858274,Pittsburgh,Miami,-20.12,-22.25,-20.5,Away,-2.13,True,1.75,True,Loss
 open,2026,8,401862809,Rice,Florida Atlantic,-8.97,-10.25,-9.5,Away,-1.28,False,0.75,True,Win
+open,2026,8,401856840,Texas Tech,Cincinnati,14.31,10.75,10.75,Away,-3.56,True,0.0,True,Loss
+open,2026,8,401858270,California,SMU,-17.67,-18.0,-18.5,Home,-0.33,False,0.5,True,Win
+open,2026,8,401858274,Pittsburgh,Miami,-20.12,-22.25,-20.5,Away,-2.13,True,1.75,True,Loss
+open,2026,8,401858498,Rutgers,Northwestern,-14.51,-16.5,-15.5,Away,-1.99,False,1.0,True,Loss
+open,2026,8,401856728,LSU,Auburn,4.66,6.75,7.0,Home,2.09,True,-0.25,True,Loss
+open,2026,8,401858496,Indiana,Michigan,14.16,6.5,7.5,Away,-7.66,True,1.0,True,Win
 open,2026,8,401866450,Western Michigan,Toledo,0.48,-2.5,-2.5,Away,-2.98,True,0.0,True,Loss
 open,2026,8,401856834,Baylor,Kansas,2.03,1.5,-1.5,Away,-0.53,False,-3.0,True,Loss
-open,2026,8,401866446,Akron,Kent State,-6.03,-3.25,-3.0,Home,2.78,True,-0.25,True,Win
+open,2026,8,401866446,Akron,Kent State,-6.02,-3.25,-3.0,Home,2.77,True,-0.25,True,Win
 open,2026,8,401866476,Miami (OH),Central Michigan,-0.2,0.0,3.5,Home,0.2,False,-3.5,True,Loss
-open,2026,8,401858495,Oregon,Illinois,9.32,11.25,10.25,Home,1.93,False,1.0,True,Win
-open,2026,8,401858497,Iowa,Minnesota,9.71,5.75,7.75,Away,-3.96,True,2.0,True,Loss
-open,2026,8,401856731,Tennessee,South Carolina,4.69,1.75,-2.5,Away,-2.94,True,-4.25,True,Loss
-open,2026,8,401858499,Michigan State,UCLA,-11.11,-13.75,-16.5,Away,-2.64,True,-2.75,True,Loss
-open,2026,8,401866448,Bowling Green,Buffalo,-5.55,-4.5,-3.0,Home,1.05,False,-1.5,True,Win
-open,2026,8,401856835,BYU,UCF,13.26,8.0,7.5,Away,-5.26,True,-0.5,True,Loss
-open,2026,8,401856730,Oklahoma,Mississippi State,3.91,2.0,1.5,Away,-1.91,False,-0.5,True,Win
-open,2026,8,401862810,North Texas,Navy,-4.56,1.75,3.0,Home,6.31,True,-1.25,True,Loss
-open,2026,8,401864526,Hawai'i,Northern Illinois,4.31,6.0,3.0,Home,1.69,False,3.0,True,Loss
+open,2026,8,401858495,Oregon,Illinois,9.31,11.25,10.25,Home,1.94,False,1.0,True,Win
+open,2026,8,401856727,Texas A&M,Alabama,-9.66,-8.5,-13.25,Home,1.16,False,4.75,True,Win
+open,2026,8,401866448,Bowling Green,Buffalo,-5.57,-4.5,-3.0,Home,1.07,False,-1.5,True,Win
+open,2026,8,401856730,Oklahoma,Mississippi State,3.89,2.0,1.5,Away,-1.89,False,-0.5,True,Win
+open,2026,8,401858497,Iowa,Minnesota,9.7,5.75,7.75,Away,-3.95,True,2.0,True,Loss
+open,2026,8,401858273,Boston College,Georgia Tech,-8.1,-4.75,-6.5,Home,3.35,True,1.75,True,Loss
+open,2026,8,401856731,Tennessee,South Carolina,3.62,1.75,-2.5,Away,-1.87,False,-4.25,True,Loss
+open,2026,8,401862810,North Texas,Navy,-4.55,1.75,3.0,Home,6.3,True,-1.25,True,Loss
 open,2026,8,401866447,Sacramento State,Ball State,-11.88,-10.5,-14.5,Home,1.38,False,4.0,True,Win
-open,2026,8,401856727,Texas A&M,Alabama,-9.71,-8.5,-13.25,Home,1.21,False,4.75,True,Win
-open,2026,8,401858273,Boston College,Georgia Tech,-8.19,-4.75,-6.5,Home,3.44,True,1.75,True,Loss
-open,2026,8,401856839,Kansas State,Arizona State,1.45,3.25,1.5,Home,1.8,False,1.75,True,Win
-open,2026,8,401871094,UL Monroe,Troy,-16.0,-17.25,-13.5,Away,-1.25,False,3.75,True,Win
+open,2026,8,401856835,BYU,UCF,13.27,8.0,7.5,Away,-5.27,True,-0.5,True,Loss
+open,2026,8,401858499,Michigan State,UCLA,-11.11,-13.75,-16.5,Away,-2.64,True,-2.75,True,Loss
+open,2026,8,401864526,Hawai'i,Northern Illinois,4.32,6.0,3.0,Home,1.68,False,3.0,True,Loss
+open,2026,8,401856839,Kansas State,Arizona State,1.44,3.25,1.5,Home,1.81,False,1.75,True,Win
 open,2026,8,401866449,Eastern Michigan,Ohio,-15.23,-10.25,-11.5,Home,4.98,True,1.25,True,Loss
-open,2026,8,401871093,Old Dominion,Louisiana Tech,-2.37,-9.5,-13.5,Away,-7.13,True,-4.0,True,Loss
-open,2026,8,401864528,San José State,Nevada,-5.8,-5.25,-5.75,Home,0.55,False,0.5,True,Win
+open,2026,8,401871094,UL Monroe,Troy,-16.03,-17.25,-13.5,Away,-1.22,False,3.75,True,Win
+open,2026,8,401871093,Old Dominion,Louisiana Tech,-2.35,-9.5,-13.5,Away,-7.15,True,-4.0,True,Loss
+open,2026,8,401864528,San José State,Nevada,-5.81,-5.25,-5.75,Home,0.56,False,0.5,True,Win
 open,2026,8,401869967,Louisiana,Southern Miss,7.76,10.25,11.5,Home,2.49,True,-1.25,True,Win
 open,2026,8,401860907,Boise State,Washington State,10.31,13.25,14.75,Home,2.94,True,-1.5,True,Loss
-open,2026,8,401860905,San Diego State,Colorado State,5.06,2.75,0.25,Away,-2.31,True,-2.5,True,Loss
+open,2026,8,401860905,San Diego State,Colorado State,5.88,2.75,0.25,Away,-3.13,True,-2.5,True,Loss
+open,2026,8,401869935,Georgia State,Arkansas State,-3.36,2.0,2.5,Home,5.36,True,-0.5,True,Win
 open,2026,8,401858276,Virginia Tech,Clemson,-2.11,-0.75,-3.0,Home,1.36,False,2.25,True,Loss
-open,2026,8,401869935,Georgia State,Arkansas State,-3.37,2.0,2.5,Home,5.37,True,-0.5,True,Win
 open,2026,8,401856836,Colorado,Oklahoma State,0.55,-14.0,-13.0,Away,-14.55,True,1.0,True,Loss
-open,2026,8,401856729,Vanderbilt,Kentucky,-3.17,-10.0,-10.0,Away,-6.83,True,0.0,True,Loss
-open,2026,8,401856732,Ole Miss,Texas,-0.25,-6.0,-3.0,Away,-5.75,True,3.0,True,Loss
-open,2026,8,401860906,Utah State,Texas State,-6.12,-10.5,-14.25,Away,-4.38,True,-3.75,True,Win
-open,2026,8,401856838,Iowa State,Arizona,-10.4,-9.75,-12.0,Home,0.65,False,2.25,True,Win
-open,2026,8,401858500,USC,Wisconsin,2.82,2.0,2.0,Away,-0.82,False,0.0,True,Loss
 open,2026,8,401858275,Syracuse,North Carolina,-10.19,-9.25,-8.25,Home,0.94,False,-1.0,True,Loss
+open,2026,8,401856838,Iowa State,Arizona,-10.4,-9.75,-12.0,Home,0.65,False,2.25,True,Win
+open,2026,8,401856732,Ole Miss,Texas,-0.26,-6.0,-3.0,Away,-5.74,True,3.0,True,Loss
+open,2026,8,401860906,Utah State,Texas State,-6.12,-10.5,-14.25,Away,-4.38,True,-3.75,True,Win
+open,2026,8,401856729,Vanderbilt,Kentucky,-3.18,-10.0,-10.0,Away,-6.82,True,0.0,True,Loss
+open,2026,8,401858500,USC,Wisconsin,2.82,2.0,2.0,Away,-0.82,False,0.0,True,Loss
 open,2026,8,401862811,UTSA,Tulane,-1.08,3.25,3.0,Home,4.33,True,0.25,True,Loss
-open,2026,8,401864527,North Dakota State,New Mexico,3.29,-3.75,-4.75,Away,-7.04,True,-1.0,True,Loss
 open,2026,8,401856837,Houston,Utah,-13.13,-6.5,-6.5,Home,6.63,True,0.0,True,Win
+open,2026,9,401864531,UTEP,North Dakota State,-35.44,-26.5,-23.75,Home,8.94,True,-2.75,True,Loss
 open,2026,9,401871071,Delaware,Western Kentucky,-3.44,1.75,-2.5,Home,5.19,True,4.25,True,Loss
-open,2026,9,401871072,Sam Houston,Missouri State,-8.12,-6.0,-5.25,Home,2.12,True,-0.75,True,Win
-open,2026,9,401871058,Kennesaw State,Middle Tennessee,-1.02,-2.75,1.25,Away,-1.73,False,4.0,True,Win
-open,2026,9,401871057,Jacksonville State,New Mexico State,3.29,3.0,3.0,Away,-0.29,False,0.0,True,Win
-open,2026,9,401869963,Troy,James Madison,-21.61,-19.25,-17.5,Home,2.36,True,-1.75,True,Loss
-open,2026,9,401862812,Florida Atlantic,North Texas,-15.26,-12.75,-15.5,Home,2.51,True,2.75,True,Loss
+open,2026,9,401871072,Sam Houston,Missouri State,-8.11,-6.0,-5.25,Home,2.11,True,-0.75,True,Win
+open,2026,9,401871058,Kennesaw State,Middle Tennessee,-1.11,-2.75,1.25,Away,-1.64,False,4.0,True,Win
+open,2026,9,401871057,Jacksonville State,New Mexico State,3.25,3.0,3.0,Away,-0.25,False,0.0,True,Win
+open,2026,9,401869963,Troy,James Madison,-21.59,-19.25,-17.5,Home,2.34,True,-1.75,True,Loss
+open,2026,9,401862812,Florida Atlantic,North Texas,-15.27,-12.75,-15.5,Home,2.52,True,2.75,True,Loss
 open,2026,9,401862813,Tulane,Charlotte,13.8,11.75,8.25,Away,-2.05,True,-3.5,True,Loss
 open,2026,9,401856844,Baylor,UCF,1.6,-1.75,2.0,Away,-3.35,True,3.75,True,Win
 open,2026,9,401866451,Kent State,Sacramento State,8.75,10.0,7.5,Home,1.25,False,2.5,True,Win
-open,2026,9,401858503,Illinois,Maryland,6.33,2.75,2.75,Away,-3.58,True,0.0,True,Win
-open,2026,9,401858277,California,NC State,-12.65,-8.5,-9.5,Home,4.15,True,1.0,True,Win
-open,2026,9,401858502,Wisconsin,Iowa,-9.27,-4.0,-2.5,Home,5.27,True,-1.5,True,Win
-open,2026,9,401866452,Bowling Green,Western Michigan,-16.24,-14.75,-14.0,Home,1.49,False,-0.75,True,Loss
 open,2026,9,401856842,Arizona,Texas Tech,-6.62,-5.5,-4.0,Home,1.12,False,-1.5,True,Win
-open,2026,9,401859185,Notre Dame,Navy,19.87,29.0,30.5,Home,9.13,True,-1.5,True,Win
 open,2026,9,401862816,UAB,South Florida,-13.2,-8.5,-7.5,Home,4.7,True,-1.0,True,Win
+open,2026,9,401858502,Wisconsin,Iowa,-9.27,-4.0,-2.5,Home,5.27,True,-1.5,True,Win
+open,2026,9,401859185,Notre Dame,Navy,19.86,29.0,30.5,Home,9.14,True,-1.5,True,Win
+open,2026,9,401858503,Illinois,Maryland,6.34,2.75,2.75,Away,-3.59,True,0.0,True,Win
+open,2026,9,401858277,California,NC State,-12.65,-8.5,-9.5,Home,4.15,True,1.0,True,Win
+open,2026,9,401866452,Bowling Green,Western Michigan,-16.24,-14.75,-14.0,Home,1.49,False,-0.75,True,Loss
 open,2026,9,401858278,SMU,Syracuse,10.51,11.0,9.0,Away,0.49,False,-2.0,True,Loss
 open,2026,9,401858279,Boston College,Duke,-13.67,-7.25,-7.0,Home,6.42,True,-0.25,True,Win
-open,2026,9,401858507,Michigan,Rutgers,9.58,14.0,16.25,Home,4.42,True,-2.25,True,Win
-open,2026,9,401856735,Auburn,Ole Miss,-15.18,-12.0,-11.25,Home,3.18,True,-0.75,True,Win
+open,2026,9,401858507,Michigan,Rutgers,9.59,14.0,16.25,Home,4.41,True,-2.25,True,Win
+open,2026,9,401856735,Auburn,Ole Miss,-15.31,-12.0,-11.25,Home,3.31,True,-0.75,True,Win
 open,2026,9,401871096,Marshall,Old Dominion,-8.9,2.75,2.75,Home,11.65,True,0.0,True,Loss
+open,2026,9,401856846,Kansas State,Colorado,4.51,3.25,-3.0,Away,-1.26,False,-6.25,True,Loss
 open,2026,9,401869944,Coastal Carolina,Georgia State,-5.56,-6.5,-3.75,Home,-0.94,False,-2.75,True,Loss
-open,2026,9,401856846,Kansas State,Colorado,4.52,3.25,-3.0,Away,-1.27,False,-6.25,True,Loss
-open,2026,9,401871097,Louisiana Tech,South Alabama,5.42,4.5,6.25,Away,-0.92,False,1.75,True,Win
 open,2026,9,401861966,UConn,Air Force,-4.56,-3.0,-0.75,Home,1.56,False,-2.25,True,Win
-open,2026,9,401862815,Temple,East Carolina,-10.01,-5.25,-4.25,Home,4.76,True,-1.0,True,Win
-open,2026,9,401858283,Stanford,Louisville,-18.21,-22.0,-22.75,Away,-3.79,True,-0.75,True,Loss
-open,2026,9,401856845,Kansas,TCU,-7.64,-4.75,-6.25,Home,2.89,True,1.5,True,Win
-open,2026,9,401864531,UTEP,North Dakota State,-35.37,-26.5,-23.75,Home,8.87,True,-2.75,True,Loss
-open,2026,9,401858505,Northwestern,Oregon,-5.16,-5.5,-4.0,Home,-0.34,False,-1.5,True,Win
+open,2026,9,401871097,Louisiana Tech,South Alabama,5.4,4.5,6.25,Away,-0.9,False,1.75,True,Win
+open,2026,9,401862815,Temple,East Carolina,-10.0,-5.25,-4.25,Home,4.75,True,-1.0,True,Win
+open,2026,9,401858283,Stanford,Louisville,-18.22,-22.0,-22.75,Away,-3.78,True,-0.75,True,Loss
+open,2026,9,401871095,Southern Miss,UL Monroe,5.81,3.0,3.5,Away,-2.81,True,0.5,True,Win
+open,2026,9,401856843,Arizona State,BYU,-13.17,-16.75,-17.0,Away,-3.58,True,-0.25,True,Win
+open,2026,9,401856734,Florida,Georgia,-13.2,-12.0,-11.75,Home,1.2,False,-0.25,True,Win
 open,2026,9,401871059,Florida International,Liberty,-10.82,-12.75,-13.75,Away,-1.93,False,-1.0,True,Loss
-open,2026,9,401860910,Colorado State,Utah State,-14.64,-5.0,-8.5,Home,9.64,True,3.5,True,Win
-open,2026,9,401858501,Minnesota,Indiana,-23.22,-21.25,-20.5,Home,1.97,False,-0.75,True,Loss
-open,2026,9,401856734,Florida,Georgia,-13.23,-12.0,-11.75,Home,1.23,False,-0.25,True,Win
-open,2026,9,401856843,Arizona State,BYU,-13.16,-16.75,-17.0,Away,-3.59,True,-0.25,True,Win
-open,2026,9,401871095,Southern Miss,UL Monroe,5.8,3.0,3.5,Away,-2.8,True,0.5,True,Win
-open,2026,9,401858284,Virginia,Wake Forest,-10.43,-13.75,-13.0,Away,-3.32,True,0.75,True,Loss
+open,2026,9,401860910,Colorado State,Utah State,-14.56,-5.0,-8.5,Home,9.56,True,3.5,True,Win
+open,2026,9,401856845,Kansas,TCU,-7.64,-4.75,-6.25,Home,2.89,True,1.5,True,Win
+open,2026,9,401858501,Minnesota,Indiana,-23.23,-21.25,-20.5,Home,1.98,False,-0.75,True,Loss
+open,2026,9,401858505,Northwestern,Oregon,-5.15,-5.5,-4.0,Home,-0.35,False,-1.5,True,Win
 open,2026,9,401856848,Utah,Cincinnati,8.75,8.0,7.25,Away,-0.75,False,-0.75,True,Win
-open,2026,9,401864529,New Mexico,San José State,15.19,14.75,15.25,Away,-0.44,False,0.5,True,Loss
-open,2026,9,401858508,Nevada,UCLA,-20.07,-23.0,-22.5,Away,-2.93,True,0.5,True,Loss
+open,2026,9,401858284,Virginia,Wake Forest,-10.42,-13.75,-13.0,Away,-3.33,True,0.75,True,Loss
+open,2026,9,401864529,New Mexico,San José State,15.21,14.75,15.25,Away,-0.46,False,0.5,True,Loss
+open,2026,9,401858508,Nevada,UCLA,-20.06,-23.0,-22.5,Away,-2.94,True,0.5,True,Loss
+open,2026,9,401856736,South Carolina,Oklahoma,-6.0,-5.0,-3.5,Home,1.0,False,-1.5,True,Loss
 open,2026,9,401858506,Purdue,Penn State,-13.72,-8.25,-10.0,Home,5.47,True,1.75,True,Win
-open,2026,9,401856736,South Carolina,Oklahoma,-5.89,-5.0,-3.5,Home,0.89,False,-1.5,True,Loss
-open,2026,9,401869846,App State,Georgia Southern,-5.64,-4.0,-6.0,Home,1.64,False,2.0,True,Win
-open,2026,9,401856847,Oklahoma State,Iowa State,-5.98,9.5,9.75,Home,15.48,True,-0.25,True,Win
-open,2026,9,401860909,Washington State,San Diego State,-0.15,-2.75,-2.5,Away,-2.6,True,0.25,True,Loss
+open,2026,9,401869846,App State,Georgia Southern,-5.65,-4.0,-6.0,Home,1.65,False,2.0,True,Win
 open,2026,9,401858280,Clemson,Florida State,-6.15,-2.25,-5.5,Home,3.9,True,3.25,True,Loss
-open,2026,9,401858282,Miami,North Carolina,19.07,14.5,13.75,Away,-4.57,True,-0.75,True,Loss
-open,2026,9,401858509,Ohio State,USC,11.48,7.25,6.25,Away,-4.23,True,-1.0,True,Loss
-open,2026,9,401858281,Georgia Tech,Pittsburgh,-9.17,-7.25,-8.5,Home,1.92,False,1.25,True,Win
+open,2026,9,401856847,Oklahoma State,Iowa State,-5.98,9.5,9.75,Home,15.48,True,-0.25,True,Win
+open,2026,9,401860909,Washington State,San Diego State,-0.89,-2.75,-2.5,Away,-1.86,False,0.25,True,Loss
+open,2026,9,401858509,Ohio State,USC,11.47,7.25,6.25,Away,-4.22,True,-1.0,True,Loss
 open,2026,9,401856737,Mississippi State,Texas,-17.95,-20.75,-20.0,Away,-2.8,True,0.75,True,Loss
-open,2026,9,401856733,Missouri,Arkansas,6.98,10.25,10.25,Home,3.27,True,0.0,True,Loss
+open,2026,9,401858281,Georgia Tech,Pittsburgh,-9.26,-7.25,-8.5,Home,2.01,True,1.25,True,Win
+open,2026,9,401858282,Miami,North Carolina,19.07,14.5,13.75,Away,-4.57,True,-0.75,True,Loss
+open,2026,9,401856733,Missouri,Arkansas,7.17,10.25,10.25,Home,3.08,True,0.0,True,Loss
 open,2026,9,401858504,Washington,Nebraska,-5.96,-8.75,-7.75,Away,-2.79,True,1.0,True,Win
 open,2026,9,401862814,Army,Memphis,-4.78,-6.5,-6.0,Away,-1.72,False,0.5,True,Loss
 open,2026,9,401860908,Texas State,Boise State,-12.94,-11.75,-10.5,Home,1.19,False,-1.25,True,Loss
-open,2026,9,401864530,Northern Illinois,UNLV,-27.35,-24.25,-21.75,Home,3.1,True,-2.5,True,Loss
-open,2026,9,401860924,Oregon State,Fresno State,1.49,6.75,6.0,Home,5.26,True,0.75,True,Win
+open,2026,9,401864530,Northern Illinois,UNLV,-27.36,-24.25,-21.75,Home,3.11,True,-2.5,True,Loss
+open,2026,9,401860924,Oregon State,Fresno State,1.4,6.75,6.0,Home,5.35,True,0.75,True,Win
 open,2026,10,401866453,Ohio,Akron,13.54,12.75,12.25,Away,-0.79,False,-0.5,True,Loss
-open,2026,10,401866454,Buffalo,Miami (OH),-4.56,-6.75,-6.5,Away,-2.19,True,0.25,True,Win
-open,2026,10,401866455,Ball State,Massachusetts,-2.36,-3.75,-2.5,Away,-1.39,False,1.25,True,Win
+open,2026,10,401866454,Buffalo,Miami (OH),-4.54,-6.75,-6.5,Away,-2.21,True,0.25,True,Win
 open,2026,10,401866457,Toledo,Sacramento State,19.25,25.75,25.5,Home,6.5,True,0.25,True,Win
+open,2026,10,401866455,Ball State,Massachusetts,-2.36,-3.75,-2.5,Away,-1.39,False,1.25,True,Win
 open,2026,10,401866456,Central Michigan,Eastern Michigan,4.26,-1.5,2.75,Away,-5.76,True,4.25,True,Win
 open,2026,10,401862817,UTSA,Florida Atlantic,10.03,6.75,7.0,Away,-3.28,True,0.25,True,Loss
 open,2026,10,401869964,James Madison,Southern Miss,12.78,15.0,13.5,Home,2.22,True,1.5,True,Loss
-open,2026,10,401858288,Virginia Tech,SMU,-8.19,-6.75,-6.0,Home,1.44,False,-0.75,True,Win
+open,2026,10,401858288,Virginia Tech,SMU,-8.2,-6.75,-6.0,Home,1.45,False,-0.75,True,Win
 open,2026,10,401862818,South Florida,East Carolina,1.53,-0.25,-2.0,Away,-1.78,False,-1.75,True,Loss
 open,2026,10,401858510,Nebraska,Illinois,2.15,5.25,4.5,Home,3.1,True,0.75,True,Win
-open,2026,10,401864533,New Mexico,Nevada,9.54,11.0,10.25,Home,1.46,False,0.75,True,Loss
+open,2026,10,401864533,New Mexico,Nevada,9.55,11.0,10.25,Home,1.45,False,0.75,True,Loss
 open,2026,10,401856855,TCU,Arizona,-11.06,-9.5,-6.75,Home,1.56,False,-2.75,True,Loss
-open,2026,10,401858285,Clemson,Syracuse,2.39,1.5,1.75,Away,-0.89,False,0.25,True,Win
-open,2026,10,401856853,Iowa State,Baylor,-8.73,-9.5,-10.0,Home,-0.77,False,0.5,True,Win
-open,2026,10,401856849,BYU,Utah,-9.29,-4.0,-4.25,Home,5.29,True,0.25,True,Win
-open,2026,10,401858512,UCLA,Minnesota,-0.61,6.5,3.75,Home,7.11,True,2.75,True,Loss
-open,2026,10,401856743,Texas,Missouri,3.79,3.25,2.5,Away,-0.54,False,-0.75,True,Win
-open,2026,10,401858292,North Carolina,UConn,5.97,7.75,7.5,Home,1.78,False,0.25,True,Loss
-open,2026,10,401858289,Florida State,Boston College,3.33,6.5,6.0,Home,3.17,True,0.5,True,Loss
 open,2026,10,401862822,Tulsa,Tulane,-6.5,2.0,3.0,Home,8.5,True,-1.0,True,Loss
+open,2026,10,401856849,BYU,Utah,-9.28,-4.0,-4.25,Home,5.28,True,0.25,True,Win
+open,2026,10,401858289,Florida State,Boston College,3.34,6.5,6.0,Home,3.16,True,0.5,True,Loss
+open,2026,10,401856743,Texas,Missouri,3.68,3.25,2.5,Away,-0.43,False,-0.75,True,Win
+open,2026,10,401858292,North Carolina,UConn,5.97,7.75,7.5,Home,1.78,False,0.25,True,Loss
+open,2026,10,401856853,Iowa State,Baylor,-8.73,-9.5,-10.0,Home,-0.77,False,0.5,True,Win
+open,2026,10,401858512,UCLA,Minnesota,-0.61,6.5,3.75,Home,7.11,True,2.75,True,Loss
+open,2026,10,401858285,Clemson,Syracuse,2.38,1.5,1.75,Away,-0.88,False,0.25,True,Win
 open,2026,10,401858515,Maryland,Purdue,-5.73,-6.75,-5.0,Away,-1.02,False,1.75,True,Win
-open,2026,10,401858286,Duke,NC State,5.38,5.0,4.5,Away,-0.38,False,-0.5,True,Win
-open,2026,10,401856738,Arkansas,Auburn,-9.08,-11.5,-10.5,Away,-2.42,True,1.0,True,Win
+open,2026,10,401858286,Duke,NC State,5.37,5.0,4.5,Away,-0.37,False,-0.5,True,Win
+open,2026,10,401856738,Arkansas,Auburn,-9.0,-11.5,-10.5,Away,-2.5,True,1.0,True,Win
 open,2026,10,401856854,Oklahoma State,Kansas State,-6.63,5.0,7.0,Home,11.63,True,-2.0,True,Loss
 open,2026,10,401869945,Old Dominion,Coastal Carolina,-0.35,-7.0,-6.5,Away,-6.65,True,0.5,True,Win
 open,2026,10,401869927,Georgia State,App State,-3.65,-3.5,-6.5,Home,0.15,False,3.0,True,Loss
-open,2026,10,401871073,Delaware,Kennesaw State,2.52,2.5,1.25,Away,-0.02,False,-1.25,True,Loss
-open,2026,10,401856744,Texas A&M,South Carolina,-3.23,-7.0,-6.75,Away,-3.77,True,0.25,True,Loss
-open,2026,10,401869936,UL Monroe,Arkansas State,-16.98,-14.5,-14.5,Home,2.48,True,0.0,True,Loss
-open,2026,10,401856740,Alabama,LSU,-4.38,-4.75,-6.0,Home,-0.37,False,1.25,True,Loss
-open,2026,10,401862820,Temple,Navy,-11.85,-7.5,-7.75,Home,4.35,True,0.25,True,Loss
-open,2026,10,401862819,Charlotte,UAB,-12.04,-10.5,-8.0,Home,1.54,False,-2.5,True,Win
-open,2026,10,401869951,Marshall,Georgia Southern,-8.65,-9.25,-7.75,Home,-0.6,False,-1.5,True,Win
-open,2026,10,401858514,Oregon,Ohio State,-15.87,-6.75,-7.75,Home,9.12,True,1.0,True,Loss
+open,2026,10,401871073,Delaware,Kennesaw State,2.6,2.5,1.25,Away,-0.1,False,-1.25,True,Loss
+open,2026,10,401869936,UL Monroe,Arkansas State,-16.97,-14.5,-14.5,Home,2.47,True,0.0,True,Loss
+open,2026,10,401856744,Texas A&M,South Carolina,-3.12,-7.0,-6.75,Away,-3.88,True,0.25,True,Loss
 open,2026,10,401856851,Cincinnati,Houston,-7.27,-10.75,-10.25,Away,-3.48,True,0.5,True,Win
+open,2026,10,401862820,Temple,Navy,-11.85,-7.5,-7.75,Home,4.35,True,0.25,True,Loss
+open,2026,10,401869951,Marshall,Georgia Southern,-8.66,-9.25,-7.75,Home,-0.59,False,-1.5,True,Win
+open,2026,10,401858514,Oregon,Ohio State,-15.87,-6.75,-7.75,Home,9.12,True,1.0,True,Loss
+open,2026,10,401862819,Charlotte,UAB,-12.04,-10.5,-8.0,Home,1.54,False,-2.5,True,Win
 open,2026,10,401858516,Penn State,Washington,-4.93,-2.25,-2.5,Home,2.68,True,0.25,True,Loss
-open,2026,10,401871076,Western Kentucky,Middle Tennessee,5.01,-1.25,2.0,Away,-6.26,True,3.25,True,Loss
+open,2026,10,401856740,Alabama,LSU,-4.41,-4.75,-6.0,Home,-0.34,False,1.25,True,Loss
+open,2026,10,401871076,Western Kentucky,Middle Tennessee,5.02,-1.25,2.0,Away,-6.27,True,3.25,True,Loss
 open,2026,10,401856850,UCF,Kansas,-6.86,-2.75,-4.75,Home,4.11,True,2.0,True,Loss
+open,2026,10,401862821,Rice,North Texas,-18.93,-16.75,-15.0,Home,2.18,True,-1.75,True,Win
 open,2026,10,401864534,Northern Illinois,San José State,-13.64,-10.75,-11.5,Home,2.89,True,0.75,True,Win
-open,2026,10,401871098,Louisiana Tech,Troy,6.06,6.0,6.5,Away,-0.06,False,0.5,True,Win
-open,2026,10,401871074,Missouri State,Florida International,-6.41,-4.25,-4.75,Home,2.16,True,0.5,True,Loss
-open,2026,10,401862821,Rice,North Texas,-18.92,-16.75,-15.0,Home,2.17,True,-1.75,True,Win
-open,2026,10,401856742,Vanderbilt,Mississippi State,-1.05,-3.25,-3.0,Away,-2.2,True,0.25,True,Win
+open,2026,10,401871098,Louisiana Tech,Troy,6.02,6.0,6.5,Away,-0.02,False,0.5,True,Win
+open,2026,10,401871074,Missouri State,Florida International,-6.42,-4.25,-4.75,Home,2.17,True,0.5,True,Loss
+open,2026,10,401856742,Vanderbilt,Mississippi State,-1.08,-3.25,-3.0,Away,-2.17,True,0.25,True,Win
 open,2026,10,401858517,Rutgers,Wisconsin,-10.78,-16.75,-19.5,Away,-5.97,True,-2.75,True,Loss
-open,2026,10,401869968,South Alabama,Louisiana,-8.67,-7.5,-7.0,Home,1.17,False,-0.5,True,Loss
-open,2026,10,401860911,Boise State,Colorado State,19.08,19.0,16.25,Away,-0.08,False,-2.75,True,Win
-open,2026,10,401856745,Kentucky,Tennessee,-9.23,-6.25,-6.25,Home,2.98,True,0.0,True,Win
-open,2026,10,401871075,Sam Houston,Jacksonville State,-20.34,-15.25,-17.0,Home,5.09,True,1.75,True,Win
-open,2026,10,401858511,Michigan State,Michigan,-12.68,-14.75,-14.0,Away,-2.07,True,0.75,True,Win
-open,2026,10,401858287,Louisville,Georgia Tech,12.87,14.0,14.75,Home,1.13,False,-0.75,True,Loss
+open,2026,10,401869968,South Alabama,Louisiana,-8.69,-7.5,-7.0,Home,1.19,False,-0.5,True,Loss
+open,2026,10,401860911,Boise State,Colorado State,19.04,19.0,16.25,Away,-0.04,False,-2.75,True,Win
+open,2026,10,401856745,Kentucky,Tennessee,-8.27,-6.25,-6.25,Home,2.02,True,0.0,True,Win
+open,2026,10,401871075,Sam Houston,Jacksonville State,-20.31,-15.25,-17.0,Home,5.06,True,1.75,True,Win
+open,2026,10,401858287,Louisville,Georgia Tech,12.95,14.0,14.75,Home,1.05,False,-0.75,True,Loss
+open,2026,10,401856741,Georgia,Ole Miss,-2.12,4.0,3.5,Home,6.12,True,0.5,True,Loss
 open,2026,10,401856852,Colorado,Arizona State,-8.29,-4.0,-3.25,Home,4.29,True,-0.75,True,Win
-open,2026,10,401856741,Georgia,Ole Miss,-2.1,4.0,3.5,Home,6.1,True,0.5,True,Loss
-open,2026,10,401858513,Iowa,Northwestern,6.25,-2.5,2.75,Away,-8.75,True,5.25,True,Win
+open,2026,10,401858513,Iowa,Northwestern,6.27,-2.5,2.75,Away,-8.77,True,5.25,True,Win
+open,2026,10,401858511,Michigan State,Michigan,-12.68,-14.75,-14.0,Away,-2.07,True,0.75,True,Win
 open,2026,10,401862823,Air Force,Army,-6.11,-4.75,-3.5,Home,1.36,False,-1.25,True,Loss
-open,2026,10,401858291,Miami,Notre Dame,-2.83,-6.0,-7.25,Away,-3.17,True,-1.25,True,Loss
-open,2026,10,401856739,Oklahoma,Florida,-1.14,-5.25,-4.75,Away,-4.11,True,0.5,True,Win
-open,2026,10,401870795,Liberty,New Mexico State,11.9,14.75,15.25,Home,2.85,True,-0.5,True,Loss
-open,2026,10,401864532,Hawai'i,UTEP,6.79,10.5,7.5,Home,3.71,True,3.0,True,Win
-open,2026,10,401860913,Fresno State,Utah State,-2.2,2.75,-0.25,Home,4.95,True,3.0,True,Win
+open,2026,10,401858291,Miami,Notre Dame,-2.85,-6.0,-7.25,Away,-3.15,True,-1.25,True,Loss
+open,2026,10,401856739,Oklahoma,Florida,-1.16,-5.25,-4.75,Away,-4.09,True,0.5,True,Win
+open,2026,10,401870795,Liberty,New Mexico State,11.89,14.75,15.25,Home,2.86,True,-0.5,True,Loss
+open,2026,10,401860913,Fresno State,Utah State,-2.12,2.75,-0.25,Home,4.87,True,3.0,True,Win
 open,2026,10,401856856,West Virginia,Texas Tech,-23.1,-17.25,-16.5,Home,5.85,True,-0.75,True,Loss
-open,2026,10,401864535,Wyoming,UNLV,-11.65,-7.75,-3.5,Home,3.9,True,-4.25,True,Loss
+open,2026,10,401864532,Hawai'i,UTEP,6.79,10.5,7.5,Home,3.71,True,3.0,True,Win
+open,2026,10,401864535,Wyoming,UNLV,-11.66,-7.75,-3.5,Home,3.91,True,-4.25,True,Loss
 open,2026,10,401860912,Texas State,Oregon State,-1.64,-7.5,-4.75,Away,-5.86,True,2.75,True,Win
+open,2026,11,401864537,North Dakota State,Hawai'i,13.32,8.0,8.0,Away,-5.32,True,0.0,True,Push
+open,2026,11,401866458,Western Michigan,Akron,16.92,13.75,15.25,Away,-3.17,True,1.5,True,Win
 open,2026,11,401866459,Kent State,Bowling Green,-7.83,-5.75,-3.75,Home,2.08,True,-2.0,True,Loss
-open,2026,11,401866458,Western Michigan,Akron,16.91,13.75,15.25,Away,-3.16,True,1.5,True,Win
 open,2026,11,401866460,Ohio,Miami (OH),0.84,-0.25,1.5,Away,-1.09,False,1.75,True,Loss
-open,2026,11,401866461,Buffalo,Ball State,6.36,2.75,1.25,Away,-3.61,True,-1.5,True,Win
-open,2026,11,401866462,Sacramento State,Central Michigan,-18.6,-16.75,-17.25,Home,1.85,False,0.5,True,Win
+open,2026,11,401866462,Sacramento State,Central Michigan,-18.59,-16.75,-17.25,Home,1.84,False,0.5,True,Win
 open,2026,11,401866463,Massachusetts,Toledo,-19.24,-14.25,-14.0,Home,4.99,True,-0.25,True,Win
+open,2026,11,401866461,Buffalo,Ball State,6.38,2.75,1.25,Away,-3.63,True,-1.5,True,Win
 open,2026,11,401862824,Memphis,South Florida,-0.52,5.25,4.75,Home,5.77,True,0.5,True,Loss
-open,2026,11,401869969,Louisiana,UL Monroe,12.03,10.5,10.0,Away,-1.53,False,-0.5,True,Win
-open,2026,11,401858293,Florida State,Pittsburgh,-4.54,-3.25,-3.0,Home,1.29,False,-0.25,True,Loss
+open,2026,11,401869969,Louisiana,UL Monroe,12.04,10.5,10.0,Away,-1.54,False,-0.5,True,Win
+open,2026,11,401858293,Florida State,Pittsburgh,-4.52,-3.25,-3.0,Home,1.27,False,-0.25,True,Loss
 open,2026,11,401858526,Illinois,UCLA,-6.86,-11.25,-10.5,Away,-4.39,True,0.75,True,Win
 open,2026,11,401856860,Houston,Colorado,7.48,10.0,7.5,Home,2.52,True,2.5,True,Win
-open,2026,11,401858522,Northwestern,Ohio State,-17.48,-10.5,-14.5,Home,6.98,True,4.0,True,Loss
-open,2026,11,401858520,Wisconsin,Maryland,6.7,8.25,8.25,Home,1.55,False,0.0,True,Win
-open,2026,11,401856859,Cincinnati,Iowa State,-0.65,-2.25,-2.5,Away,-1.6,False,-0.25,True,Loss
-open,2026,11,401858300,Syracuse,NC State,-6.33,2.25,2.75,Home,8.58,True,-0.5,True,Loss
-open,2026,11,401858296,Duke,Miami,-10.72,-17.25,-14.0,Away,-6.53,True,3.25,True,Win
-open,2026,11,401858301,Wake Forest,SMU,-0.57,2.5,-2.5,Home,3.07,True,5.0,True,Loss
 open,2026,11,401861967,James Madison,UConn,8.12,2.5,4.25,Away,-5.62,True,1.75,True,Loss
-open,2026,11,401858297,Georgia Tech,Clemson,-8.84,-13.5,-15.5,Away,-4.66,True,-2.0,True,Win
+open,2026,11,401858522,Northwestern,Ohio State,-17.49,-10.5,-14.5,Home,6.99,True,4.0,True,Loss
+open,2026,11,401858301,Wake Forest,SMU,-0.57,2.5,-2.5,Home,3.07,True,5.0,True,Loss
+open,2026,11,401858300,Syracuse,NC State,-6.33,2.25,2.75,Home,8.58,True,-0.5,True,Loss
+open,2026,11,401856859,Cincinnati,Iowa State,-0.64,-2.25,-2.5,Away,-1.61,False,-0.25,True,Loss
+open,2026,11,401858296,Duke,Miami,-10.71,-17.25,-14.0,Away,-6.54,True,3.25,True,Win
+open,2026,11,401858520,Wisconsin,Maryland,6.69,8.25,8.25,Home,1.56,False,0.0,True,Win
+open,2026,11,401858297,Georgia Tech,Clemson,-8.91,-13.5,-15.5,Away,-4.59,True,-2.0,True,Win
 open,2026,11,401858525,Nebraska,Rutgers,10.34,13.0,15.75,Home,2.66,True,-2.75,True,Loss
-open,2026,11,401856889,Alabama,Vanderbilt,9.38,18.25,15.75,Home,8.87,True,2.5,True,Win
-open,2026,11,401862825,East Carolina,Charlotte,14.56,12.75,12.0,Away,-1.81,False,-0.75,True,Loss
-open,2026,11,401862829,UAB,Temple,-3.46,-2.5,-2.5,Home,0.96,False,0.0,True,Loss
-open,2026,11,401869937,Arkansas State,Coastal Carolina,-1.06,-1.5,0.25,Home,-0.44,False,-1.75,True,Win
+open,2026,11,401856889,Alabama,Vanderbilt,9.35,18.25,15.75,Home,8.9,True,2.5,True,Win
+open,2026,11,401862829,UAB,Temple,-3.47,-2.5,-2.5,Home,0.97,False,0.0,True,Loss
+open,2026,11,401862825,East Carolina,Charlotte,14.55,12.75,12.0,Away,-1.8,False,-0.75,True,Loss
+open,2026,11,401869937,Arkansas State,Coastal Carolina,-1.07,-1.5,0.25,Home,-0.43,False,-1.75,True,Win
 open,2026,11,401856862,Kansas State,TCU,-8.84,-9.25,-14.0,Home,-0.41,False,4.75,True,Win
-open,2026,11,401870769,Kennesaw State,Sam Houston,8.79,7.75,9.0,Away,-1.04,False,1.25,True,Win
-open,2026,11,401870796,New Mexico State,Missouri State,-4.85,-2.0,-1.25,Home,2.85,True,-0.75,True,Win
-open,2026,11,401856888,Tennessee,Texas A&M,2.37,-3.0,1.25,Away,-5.37,True,4.25,True,Win
+open,2026,11,401870769,Kennesaw State,Sam Houston,8.72,7.75,9.0,Away,-0.97,False,1.25,True,Win
 open,2026,11,401871060,Florida International,Delaware,-7.56,-5.75,-4.0,Home,1.81,False,-1.75,True,Win
+open,2026,11,401856888,Tennessee,Texas A&M,1.5,-3.0,1.25,Away,-4.5,True,4.25,True,Win
+open,2026,11,401870796,New Mexico State,Missouri State,-4.85,-2.0,-1.25,Home,2.85,True,-0.75,True,Win
+open,2026,11,401858518,USC,Indiana,-14.24,-8.75,-9.25,Home,5.49,True,0.5,True,Win
 open,2026,11,401858294,Boston College,Notre Dame,-27.51,-30.75,-29.25,Away,-3.24,True,1.5,True,Loss
-open,2026,11,401858518,USC,Indiana,-14.23,-8.75,-9.25,Home,5.48,True,0.5,True,Win
+open,2026,11,401870752,Jacksonville State,Western Kentucky,3.65,6.5,7.5,Home,2.85,True,-1.0,True,Win
+open,2026,11,401856861,Kansas,West Virginia,-1.88,-2.75,-1.5,Home,-0.87,False,-1.25,True,Loss
 open,2026,11,401858523,Michigan,Oregon,-12.83,-12.0,-10.0,Home,0.83,False,-2.0,True,Win
-open,2026,11,401871061,Middle Tennessee,Liberty,-18.48,-21.25,-22.25,Away,-2.77,True,-1.0,True,Win
-open,2026,11,401858295,California,Virginia,-15.84,-12.0,-11.5,Home,3.84,True,-0.5,True,Win
-open,2026,11,401856861,Kansas,West Virginia,-1.89,-2.75,-1.5,Home,-0.86,False,-1.25,True,Loss
-open,2026,11,401856883,Missouri,Georgia,-16.6,-13.5,-16.75,Home,3.1,True,3.25,True,Win
-open,2026,11,401870752,Jacksonville State,Western Kentucky,3.68,6.5,7.5,Home,2.82,True,-1.0,True,Win
-open,2026,11,401869952,Georgia Southern,Georgia State,3.87,5.25,5.0,Home,1.38,False,0.25,True,Loss
 open,2026,11,401864536,Nevada,Northern Illinois,7.13,8.75,6.5,Home,1.62,False,2.25,True,Loss
-open,2026,11,401860916,Fresno State,Texas State,-8.4,-8.25,-11.25,Home,0.15,False,3.0,True,Loss
-open,2026,11,401856886,Auburn,Mississippi State,-0.58,3.25,2.75,Home,3.83,True,0.5,True,Loss
+open,2026,11,401858295,California,Virginia,-15.84,-12.0,-11.5,Home,3.84,True,-0.5,True,Win
+open,2026,11,401871061,Middle Tennessee,Liberty,-18.48,-21.25,-22.25,Away,-2.77,True,-1.0,True,Win
+open,2026,11,401869952,Georgia Southern,Georgia State,3.88,5.25,5.0,Home,1.37,False,0.25,True,Loss
+open,2026,11,401856883,Missouri,Georgia,-16.46,-13.5,-16.75,Home,2.96,True,3.25,True,Win
+open,2026,11,401860916,Fresno State,Texas State,-8.32,-8.25,-11.25,Home,0.07,False,3.0,True,Loss
+open,2026,11,401856886,Auburn,Mississippi State,-0.68,3.25,2.75,Home,3.93,True,0.5,True,Loss
 open,2026,11,401862828,Tulane,Rice,6.81,-0.75,-4.0,Away,-7.56,True,-3.25,True,Win
-open,2026,11,401871099,Southern Miss,Louisiana Tech,-16.59,-18.0,-17.5,Away,-1.41,False,0.5,True,Loss
+open,2026,11,401871099,Southern Miss,Louisiana Tech,-16.57,-18.0,-17.5,Away,-1.43,False,0.5,True,Loss
 open,2026,11,401858521,Washington,Michigan State,5.18,4.0,2.75,Away,-1.18,False,-1.25,True,Win
 open,2026,11,401856857,Arizona State,UCF,0.77,-2.75,-3.5,Away,-3.52,True,-0.75,True,Win
-open,2026,11,401860914,Oregon State,Boise State,-15.23,-7.75,-17.5,Home,7.48,True,9.75,True,Loss
+open,2026,11,401860914,Oregon State,Boise State,-15.26,-7.75,-17.5,Home,7.51,True,9.75,True,Loss
 open,2026,11,401869928,App State,Marshall,-2.05,2.0,-1.25,Home,4.05,True,3.25,True,Loss
-open,2026,11,401856884,Florida,Kentucky,-3.63,-2.25,-3.0,Home,1.38,False,0.75,True,Loss
-open,2026,11,401858298,Louisville,North Carolina,6.89,2.75,3.5,Away,-4.14,True,0.75,True,Loss
+open,2026,11,401856884,Florida,Kentucky,-3.52,-2.25,-3.0,Home,1.27,False,0.75,True,Loss
+open,2026,11,401858298,Louisville,North Carolina,6.88,2.75,3.5,Away,-4.13,True,0.75,True,Loss
 open,2026,11,401858524,Minnesota,Penn State,-9.14,-8.25,-12.25,Home,0.89,False,4.0,True,Win
 open,2026,11,401864538,San José State,Air Force,-13.12,-10.75,-15.0,Home,2.37,True,4.25,True,Win
-open,2026,11,401871100,Troy,South Alabama,-4.08,-2.5,-3.0,Home,1.58,False,0.5,True,Win
 open,2026,11,401856858,Baylor,BYU,-7.5,-7.5,-8.5,Home,0.0,False,1.0,True,Win
+open,2026,11,401871100,Troy,South Alabama,-4.06,-2.5,-3.0,Home,1.56,False,0.5,True,Win
 open,2026,11,401862826,Florida Atlantic,Tulsa,-5.64,-5.5,-6.75,Home,0.14,False,1.25,True,Win
-open,2026,11,401856885,Texas,LSU,1.29,-0.5,-5.25,Away,-1.79,False,-4.75,True,Win
 open,2026,11,401858299,Stanford,Virginia Tech,-10.77,-15.75,-17.25,Away,-4.98,True,-1.5,True,Win
 open,2026,11,401858519,Purdue,Iowa,-21.46,-17.0,-19.25,Home,4.46,True,2.25,True,Win
-open,2026,11,401864539,UNLV,New Mexico,-11.26,-14.0,-19.5,Away,-2.74,True,-5.5,True,Win
-open,2026,11,401856882,South Carolina,Arkansas,8.3,8.25,6.5,Away,-0.05,False,-1.75,True,Loss
+open,2026,11,401864539,UNLV,New Mexico,-11.27,-14.0,-19.5,Away,-2.73,True,-5.5,True,Win
+open,2026,11,401856885,Texas,LSU,1.34,-0.5,-5.25,Away,-1.84,False,-4.75,True,Win
+open,2026,11,401856882,South Carolina,Arkansas,8.24,8.25,6.5,Away,0.01,False,-1.75,True,Loss
 open,2026,11,401862827,North Texas,UTSA,-0.45,1.25,2.75,Home,1.7,False,-1.5,True,Win
-open,2026,11,401860915,Utah State,San Diego State,3.44,2.0,3.0,Away,-1.44,False,1.0,True,Loss
+open,2026,11,401860915,Utah State,San Diego State,2.8,2.0,3.0,Away,-0.8,False,1.0,True,Loss
 open,2026,11,401856863,Texas Tech,Oklahoma State,10.19,6.0,-4.25,Away,-4.19,True,-10.25,True,Win
 open,2026,11,401864540,Wyoming,UTEP,9.53,9.5,7.0,Away,-0.03,False,-2.5,True,Win
 open,2026,11,401860917,Colorado State,Washington State,-11.95,-8.25,-7.5,Home,3.7,True,-0.75,True,Win
-open,2026,11,401856864,Utah,Arizona,3.66,2.0,2.5,Away,-1.66,False,0.5,True,Loss
-open,2026,11,401864537,North Dakota State,Hawai'i,13.26,8.0,8.0,Away,-5.26,True,0.0,True,Push
-open,2026,11,401856887,Ole Miss,Oklahoma,4.45,-1.0,-2.5,Away,-5.45,True,-1.5,True,Loss
-open,2026,12,401866465,Eastern Michigan,Western Michigan,-20.92,-14.5,-18.0,Home,6.42,True,3.5,True,Loss
+open,2026,11,401856864,Utah,Arizona,3.67,2.0,2.5,Away,-1.67,False,0.5,True,Loss
+open,2026,11,401856887,Ole Miss,Oklahoma,4.46,-1.0,-2.5,Away,-5.46,True,-1.5,True,Loss
+open,2026,12,401864543,Northern Illinois,North Dakota State,-33.57,-25.75,-25.25,Home,7.82,True,-0.5,True,Loss
+open,2026,12,401866465,Eastern Michigan,Western Michigan,-20.93,-14.5,-18.0,Home,6.43,True,3.5,True,Loss
 open,2026,12,401866464,Ball State,Ohio,-15.6,-10.25,-10.0,Home,5.35,True,-0.25,True,Loss
 open,2026,12,401866466,Miami (OH),Kent State,8.8,9.0,9.0,Away,0.2,False,0.0,True,Win
 open,2026,12,401866467,Akron,Massachusetts,-3.61,-3.5,-3.0,Home,0.11,False,-0.5,True,Loss
-open,2026,12,401866469,Central Michigan,Buffalo,-2.36,-2.0,-2.5,Home,0.36,False,0.5,True,Win
+open,2026,12,401866469,Central Michigan,Buffalo,-2.37,-2.0,-2.5,Home,0.37,False,0.5,True,Win
 open,2026,12,401862830,Rice,Temple,-7.76,-3.75,-2.75,Home,4.01,True,-1.0,True,Loss
 open,2026,12,401856869,Iowa State,UCF,3.05,-2.0,1.5,Away,-5.05,True,3.5,True,Loss
 open,2026,12,401858303,Clemson,Duke,-14.55,-10.25,-11.5,Home,4.3,True,1.25,True,Loss
 open,2026,12,401866468,Bowling Green,Toledo,-13.67,-15.5,-16.75,Away,-1.83,False,-1.25,True,Loss
-open,2026,12,401858529,Oregon,Michigan State,11.78,13.25,19.5,Home,1.47,False,-6.25,True,Loss
 open,2026,12,401864545,UTEP,Air Force,-22.38,-22.0,-23.0,Home,0.38,False,1.0,True,Win
-open,2026,12,401864542,New Mexico,Wyoming,9.52,9.0,10.5,Away,-0.52,False,1.5,True,Loss
-open,2026,12,401858533,Wisconsin,Purdue,4.21,5.75,4.5,Home,1.54,False,1.25,True,Loss
-open,2026,12,401862834,Memphis,Navy,2.56,3.0,1.5,Away,0.44,False,-1.5,True,Loss
-open,2026,12,401856866,BYU,Kansas,7.51,6.5,4.75,Away,-1.01,False,-1.75,True,Loss
-open,2026,12,401856748,Vanderbilt,Florida,-5.18,-13.5,-13.5,Away,-8.32,True,0.0,True,Win
-open,2026,12,401862835,North Texas,Tulane,0.24,10.25,7.5,Home,10.01,True,2.75,True,Win
-open,2026,12,401858310,Wake Forest,Georgia Tech,14.72,20.75,22.25,Home,6.03,True,-1.5,True,Loss
-open,2026,12,401862831,East Carolina,Army,-3.6,-4.5,-4.5,Home,-0.9,False,0.0,True,Loss
-open,2026,12,401858309,Syracuse,Boston College,-1.23,3.25,3.0,Home,4.48,True,0.25,True,Win
-open,2026,12,401858530,Northwestern,Minnesota,1.85,3.0,3.0,Home,1.15,False,0.0,True,Win
-open,2026,12,401858531,Ohio State,Nebraska,7.04,4.25,3.5,Away,-2.79,True,-0.75,True,Loss
+open,2026,12,401858529,Oregon,Michigan State,11.77,13.25,19.5,Home,1.48,False,-6.25,True,Loss
+open,2026,12,401864542,New Mexico,Wyoming,9.54,9.0,10.5,Away,-0.54,False,1.5,True,Loss
 open,2026,12,401856867,Colorado,Cincinnati,-4.88,-3.0,-3.0,Home,1.88,False,0.0,True,Win
+open,2026,12,401856866,BYU,Kansas,7.51,6.5,4.75,Away,-1.01,False,-1.75,True,Loss
+open,2026,12,401858310,Wake Forest,Georgia Tech,14.78,20.75,22.25,Home,5.97,True,-1.5,True,Loss
+open,2026,12,401858533,Wisconsin,Purdue,4.21,5.75,4.5,Home,1.54,False,1.25,True,Loss
+open,2026,12,401862835,North Texas,Tulane,0.41,10.25,7.5,Home,9.84,True,2.75,True,Win
+open,2026,12,401858309,Syracuse,Boston College,-1.22,3.25,3.0,Home,4.47,True,0.25,True,Win
+open,2026,12,401858531,Ohio State,Nebraska,7.04,4.25,3.5,Away,-2.79,True,-0.75,True,Loss
+open,2026,12,401858530,Northwestern,Minnesota,1.84,3.0,3.0,Home,1.16,False,0.0,True,Win
+open,2026,12,401856748,Vanderbilt,Florida,-5.18,-13.5,-13.5,Away,-8.32,True,0.0,True,Win
+open,2026,12,401862831,East Carolina,Army,-3.61,-4.5,-4.5,Home,-0.89,False,0.0,True,Loss
+open,2026,12,401862834,Memphis,Navy,2.56,3.0,1.5,Away,0.44,False,-1.5,True,Loss
 open,2026,12,401858305,North Carolina,Virginia,-2.76,-0.25,1.25,Home,2.51,True,-1.5,True,Win
-open,2026,12,401871080,Western Kentucky,Liberty,-11.33,-15.5,-18.25,Away,-4.17,True,-2.75,True,Loss
-open,2026,12,401856868,Houston,West Virginia,2.29,7.0,6.5,Home,4.71,True,0.5,True,Win
-open,2026,12,401871079,Missouri State,Jacksonville State,-10.96,-10.5,-12.25,Home,0.46,False,1.75,True,Loss
-open,2026,12,401862832,Charlotte,Tulsa,-18.26,-21.0,-22.5,Away,-2.74,True,-1.5,True,Loss
+open,2026,12,401856868,Houston,West Virginia,2.27,7.0,6.5,Home,4.73,True,0.5,True,Win
+open,2026,12,401871080,Western Kentucky,Liberty,-11.32,-15.5,-18.25,Away,-4.18,True,-2.75,True,Loss
 open,2026,12,401871081,Middle Tennessee,Sam Houston,6.81,6.0,6.0,Away,-0.81,False,0.0,True,Loss
+open,2026,12,401862832,Charlotte,Tulsa,-18.26,-21.0,-22.5,Away,-2.74,True,-1.5,True,Loss
+open,2026,12,401871079,Missouri State,Jacksonville State,-10.94,-10.5,-12.25,Home,0.44,False,1.75,True,Loss
+open,2026,12,401869929,UL Monroe,App State,-12.84,-14.0,-14.0,Away,-1.16,False,0.0,True,Win
 open,2026,12,401862833,South Florida,Florida Atlantic,5.41,-1.25,2.5,Away,-6.66,True,3.75,True,Loss
 open,2026,12,401858527,Iowa,Illinois,8.44,6.0,7.75,Away,-2.44,True,1.75,True,Win
-open,2026,12,401869929,UL Monroe,App State,-12.84,-14.0,-14.0,Away,-1.16,False,0.0,True,Win
+open,2026,12,401871078,Florida International,Kennesaw State,-4.1,-4.0,-2.0,Home,0.1,False,-2.0,True,Win
+open,2026,12,401869946,Coastal Carolina,Louisiana,-9.22,-8.75,-10.25,Home,0.47,False,1.5,True,Win
 open,2026,12,401871077,Delaware,New Mexico State,5.1,4.0,2.0,Away,-1.1,False,-2.0,True,Win
-open,2026,12,401871078,Florida International,Kennesaw State,-4.16,-4.0,-2.0,Home,0.16,False,-2.0,True,Win
-open,2026,12,401869946,Coastal Carolina,Louisiana,-9.21,-8.75,-10.25,Home,0.46,False,1.5,True,Win
-open,2026,12,401858528,UCLA,Michigan,1.8,5.5,3.5,Home,3.7,True,2.0,True,Win
-open,2026,12,401856755,Arkansas,Texas,-18.89,-21.0,-18.5,Away,-2.11,True,2.5,True,Loss
 open,2026,12,401858532,Rutgers,Penn State,-21.59,-22.25,-24.75,Home,-0.66,False,2.5,True,Loss
-open,2026,12,401858304,NC State,Florida State,-7.47,-9.5,-10.5,Away,-2.03,True,-1.0,True,Win
 open,2026,12,401856871,Texas Tech,Baylor,7.56,2.5,5.0,Away,-5.06,True,2.5,True,Win
+open,2026,12,401856754,LSU,Tennessee,-3.34,1.25,2.0,Home,4.59,True,-0.75,True,Win
+open,2026,12,401858304,NC State,Florida State,-7.47,-9.5,-10.5,Away,-2.03,True,-1.0,True,Win
+open,2026,12,401856755,Arkansas,Texas,-18.95,-21.0,-18.5,Away,-2.05,True,2.5,True,Loss
+open,2026,12,401858535,Indiana,Washington,8.64,7.5,9.25,Away,-1.14,False,1.75,True,Loss
+open,2026,12,401858528,UCLA,Michigan,1.81,5.5,3.5,Home,3.69,True,2.0,True,Win
 open,2026,12,401861968,Old Dominion,UConn,-7.48,-14.0,-14.0,Away,-6.52,True,0.0,True,Win
-open,2026,12,401858535,Indiana,Washington,8.63,7.5,9.25,Away,-1.13,False,1.75,True,Loss
-open,2026,12,401856754,LSU,Tennessee,-4.11,1.25,2.0,Home,5.36,True,-0.75,True,Win
-open,2026,12,401856752,Texas A&M,Oklahoma,-6.19,-4.75,-7.0,Home,1.44,False,2.25,True,Win
-open,2026,12,401864543,Northern Illinois,North Dakota State,-33.51,-25.75,-25.25,Home,7.76,True,-0.5,True,Loss
+open,2026,12,401856752,Texas A&M,Oklahoma,-6.27,-4.75,-7.0,Home,1.52,False,2.25,True,Win
+open,2026,12,401869958,Georgia State,Marshall,0.08,1.25,-3.0,Home,1.17,False,4.25,True,Win
 open,2026,12,401871101,South Alabama,Southern Miss,2.76,5.5,5.5,Home,2.74,True,0.0,True,Win
-open,2026,12,401869958,Georgia State,Marshall,0.09,1.25,-3.0,Home,1.16,False,4.25,True,Win
 open,2026,12,401869953,Georgia Southern,Troy,8.71,8.25,7.75,Away,-0.46,False,-0.5,True,Win
-open,2026,12,401860920,Washington State,Texas State,-10.94,-12.5,-14.0,Away,-1.56,False,-1.5,True,Loss
-open,2026,12,401858534,Maryland,USC,-18.01,-16.75,-18.75,Home,1.26,False,2.0,True,Loss
-open,2026,12,401856865,Arizona,Kansas State,9.7,9.75,10.0,Away,0.05,False,0.25,True,Loss
-open,2026,12,401858302,Virginia Tech,Miami,-25.2,-18.5,-21.5,Home,6.7,True,3.0,True,Loss
-open,2026,12,401869938,Arkansas State,Louisiana Tech,-15.01,-15.5,-14.5,Home,-0.49,False,-1.0,True,Win
+open,2026,12,401860920,Washington State,Texas State,-10.87,-12.5,-14.0,Away,-1.63,False,-1.5,True,Loss
+open,2026,12,401858534,Maryland,USC,-18.02,-16.75,-18.75,Home,1.27,False,2.0,True,Loss
+open,2026,12,401869938,Arkansas State,Louisiana Tech,-15.0,-15.5,-14.5,Home,-0.5,False,-1.0,True,Win
 open,2026,12,401864544,UNLV,San José State,8.4,4.5,6.25,Away,-3.9,True,1.75,True,Loss
+open,2026,12,401858302,Virginia Tech,Miami,-25.21,-18.5,-21.5,Home,6.71,True,3.0,True,Loss
+open,2026,12,401856865,Arizona,Kansas State,9.7,9.75,10.0,Away,0.05,False,0.25,True,Loss
+open,2026,12,401856751,Kentucky,Missouri,-6.97,-6.0,-4.5,Home,0.97,False,-1.5,True,Win
 open,2026,12,401858306,Pittsburgh,Louisville,-10.4,-13.0,-10.5,Away,-2.6,True,2.5,True,Loss
 open,2026,12,401858307,SMU,Notre Dame,-17.67,-19.0,-20.5,Away,-1.33,False,-1.5,True,Loss
-open,2026,12,401856751,Kentucky,Missouri,-6.77,-6.0,-4.5,Home,0.77,False,-1.5,True,Win
-open,2026,12,401856753,Georgia,South Carolina,15.29,13.5,15.5,Away,-1.79,False,2.0,True,Win
-open,2026,12,401858308,Stanford,California,4.77,2.0,2.5,Away,-2.77,True,0.5,True,Win
-open,2026,12,401860918,Colorado State,Fresno State,-18.79,-20.5,-20.5,Away,-1.71,False,0.0,True,Win
+open,2026,12,401860918,Colorado State,Fresno State,-18.78,-20.5,-20.5,Away,-1.72,False,0.0,True,Win
+open,2026,12,401858308,Stanford,California,4.76,2.0,2.5,Away,-2.76,True,0.5,True,Win
+open,2026,12,401856753,Georgia,South Carolina,15.37,13.5,15.5,Away,-1.87,False,2.0,True,Win
 open,2026,12,401862836,UTSA,UAB,5.05,6.75,4.0,Home,1.7,False,2.75,True,Win
-open,2026,12,401856872,Utah,TCU,9.38,6.0,8.75,Away,-3.38,True,2.75,True,Win
-open,2026,12,401860925,San Diego State,Boise State,-16.91,-17.75,-20.5,Home,-0.84,False,2.75,True,Loss
-open,2026,12,401856870,Oklahoma State,Arizona State,-7.8,3.5,3.25,Home,11.3,True,0.25,True,Win
-open,2026,12,401864541,Hawai'i,Nevada,-4.29,-3.25,-7.0,Home,1.04,False,3.75,True,Win
-open,2026,12,401860919,Utah State,Oregon State,-5.11,-9.25,-6.5,Away,-4.14,True,2.75,True,Win
-open,2026,13,401866470,Kent State,Eastern Michigan,-5.54,-5.75,-7.0,Home,-0.21,False,1.25,True,Loss
+open,2026,12,401856872,Utah,TCU,10.8,6.0,8.75,Away,-4.8,True,2.75,True,Win
+open,2026,12,401860925,San Diego State,Boise State,-16.3,-17.75,-20.5,Away,-1.45,False,-2.75,True,Win
+open,2026,12,401856870,Oklahoma State,Arizona State,-7.81,3.5,3.25,Home,11.31,True,0.25,True,Win
+open,2026,12,401860919,Utah State,Oregon State,-5.04,-9.25,-6.5,Away,-4.21,True,2.75,True,Win
+open,2026,12,401864541,Hawai'i,Nevada,-4.28,-3.25,-7.0,Home,1.03,False,3.75,True,Win
+open,2026,13,401864549,North Dakota State,San José State,12.68,10.75,10.0,Away,-1.93,False,-0.75,True,Loss
 open,2026,13,401866471,Miami (OH),Western Michigan,-8.75,-7.5,-4.25,Home,1.25,False,-3.25,True,Loss
-open,2026,13,401856879,TCU,Texas Tech,-15.33,-14.75,-13.75,Home,0.58,False,-1.0,True,Win
+open,2026,13,401866470,Kent State,Eastern Michigan,-5.54,-5.75,-7.0,Home,-0.21,False,1.25,True,Loss
+open,2026,13,401856879,TCU,Texas Tech,-14.29,-14.75,-13.75,Home,-0.46,False,-1.0,True,Win
+open,2026,13,401856762,Mississippi State,Ole Miss,-18.54,-16.75,-17.25,Home,1.79,False,0.5,True,Win
 open,2026,13,401862840,Tulsa,UTSA,-5.05,-2.0,1.25,Home,3.05,True,-3.25,True,Win
-open,2026,13,401866472,Buffalo,Akron,11.32,9.5,7.5,Away,-1.82,False,-2.0,True,Loss
-open,2026,13,401866473,Toledo,Ohio,3.31,4.0,3.5,Away,0.69,False,-0.5,True,Loss
-open,2026,13,401856762,Mississippi State,Ole Miss,-18.55,-16.75,-17.25,Home,1.8,False,0.5,True,Win
+open,2026,13,401866472,Buffalo,Akron,11.33,9.5,7.5,Away,-1.83,False,-2.0,True,Loss
+open,2026,13,401866473,Toledo,Ohio,3.32,4.0,3.5,Away,0.68,False,-0.5,True,Loss
 open,2026,13,401858536,Nebraska,Iowa,-8.31,-6.0,-3.5,Home,2.31,True,-2.5,True,Win
 open,2026,13,401869930,App State,South Alabama,-5.93,-2.75,-3.5,Home,3.18,True,0.75,True,Win
-open,2026,13,401856759,Florida,Florida State,2.86,5.0,6.5,Home,2.14,True,-1.5,True,Loss
-open,2026,13,401864549,North Dakota State,San José State,12.59,10.75,10.0,Away,-1.84,False,-0.75,True,Loss
 open,2026,13,401862838,Temple,Memphis,-20.38,-17.25,-19.25,Home,3.13,True,2.0,True,Loss
-open,2026,13,401864546,Air Force,New Mexico,-6.73,-6.75,-7.25,Home,-0.02,False,0.5,True,Win
+open,2026,13,401856759,Florida,Florida State,2.86,5.0,6.5,Home,2.14,True,-1.5,True,Loss
+open,2026,13,401864546,Air Force,New Mexico,-6.74,-6.75,-7.25,Home,-0.01,False,0.5,True,Win
+open,2026,13,401856756,Texas,Texas A&M,10.85,7.0,10.0,Away,-3.85,True,3.0,True,Win
 open,2026,13,401858544,Minnesota,Wisconsin,-6.62,-6.75,-8.75,Home,-0.13,False,2.0,True,Win
-open,2026,13,401856756,Texas,Texas A&M,10.75,7.0,10.0,Away,-3.75,True,3.0,True,Win
-open,2026,13,401856880,West Virginia,Utah,-25.81,-20.75,-24.5,Home,5.06,True,3.75,True,Win
-open,2026,13,401858313,NC State,North Carolina,-3.38,-2.0,-6.0,Home,1.38,False,4.0,True,Win
+open,2026,13,401856880,West Virginia,Utah,-25.67,-20.75,-24.5,Home,4.92,True,3.75,True,Win
 open,2026,13,401861969,UConn,Wyoming,1.29,2.75,3.75,Home,1.46,False,-1.0,True,Loss
-open,2026,13,401858540,Michigan,Ohio State,-17.42,-12.25,-10.25,Home,5.17,True,-2.0,True,Win
-open,2026,13,401866474,Central Michigan,Ball State,6.86,5.5,3.5,Away,-1.36,False,-2.0,True,Win
-open,2026,13,401856761,Louisville,Kentucky,7.0,0.75,3.0,Away,-6.25,True,2.25,True,Loss
-open,2026,13,401862842,Navy,Charlotte,15.93,16.0,16.75,Away,0.07,False,0.75,True,Loss
+open,2026,13,401869954,Louisiana Tech,Georgia Southern,-0.25,-2.0,-1.25,Away,-1.75,False,0.75,True,Loss
 open,2026,13,401858314,Notre Dame,Syracuse,22.17,22.75,24.5,Away,0.58,False,1.75,True,Win
-open,2026,13,401858311,Boston College,Miami,-25.67,-26.25,-24.5,Home,-0.58,False,-1.75,True,Win
-open,2026,13,401869954,Louisiana Tech,Georgia Southern,-0.23,-2.0,-1.25,Away,-1.77,False,0.75,True,Loss
-open,2026,13,401858537,Illinois,Northwestern,-5.62,0.5,-5.25,Home,6.12,True,5.75,True,Win
-open,2026,13,401856758,LSU,Arkansas,8.78,13.5,14.5,Home,4.72,True,-1.0,True,Loss
-open,2026,13,401870804,Kennesaw State,Western Kentucky,-1.58,2.25,3.5,Home,3.83,True,-1.25,True,Loss
+open,2026,13,401866474,Central Michigan,Ball State,6.86,5.5,3.5,Away,-1.36,False,-2.0,True,Win
+open,2026,13,401858313,NC State,North Carolina,-3.38,-2.0,-6.0,Home,1.38,False,4.0,True,Win
+open,2026,13,401862842,Navy,Charlotte,15.93,16.0,16.75,Away,0.07,False,0.75,True,Loss
+open,2026,13,401856761,Louisville,Kentucky,7.06,0.75,3.0,Away,-6.31,True,2.25,True,Loss
+open,2026,13,401858540,Michigan,Ohio State,-17.42,-12.25,-10.25,Home,5.17,True,-2.0,True,Win
+open,2026,13,401858311,Boston College,Miami,-25.68,-26.25,-24.5,Home,-0.57,False,-1.75,True,Win
+open,2026,13,401858537,Illinois,Northwestern,-5.59,0.5,-5.25,Home,6.09,True,5.75,True,Win
+open,2026,13,401856758,LSU,Arkansas,8.72,13.5,14.5,Home,4.78,True,-1.0,True,Loss
 open,2026,13,401871102,Marshall,UL Monroe,4.51,4.5,7.0,Away,-0.01,False,2.5,True,Win
 open,2026,13,401871103,Southern Miss,Old Dominion,-10.8,-5.0,-3.75,Home,5.8,True,-1.25,True,Loss
 open,2026,13,401862837,Florida Atlantic,East Carolina,-5.02,-2.25,-3.0,Home,2.77,True,0.75,True,Loss
-open,2026,13,401871083,New Mexico State,Middle Tennessee,-5.19,-3.25,-3.0,Home,1.94,False,-0.25,True,Win
-open,2026,13,401871082,Sam Houston,Florida International,-14.24,-10.75,-12.25,Home,3.49,True,1.5,True,Win
-open,2026,13,401871063,Liberty,Missouri State,11.3,15.0,19.75,Home,3.7,True,-4.75,True,Loss
+open,2026,13,401870804,Kennesaw State,Western Kentucky,-1.64,2.25,3.5,Home,3.89,True,-1.25,True,Loss
 open,2026,13,401862841,Army,Rice,8.22,7.0,4.5,Away,-1.22,False,-2.5,True,Win
-open,2026,13,401869947,Coastal Carolina,James Madison,-16.07,-14.5,-17.25,Home,1.57,False,2.75,True,Win
-open,2026,13,401856875,UCF,Colorado,-2.41,-1.5,-2.5,Home,0.91,False,1.0,True,Win
-open,2026,13,401869959,Louisiana,Georgia State,3.33,4.25,4.25,Away,0.92,False,0.0,True,Loss
+open,2026,13,401871063,Liberty,Missouri State,11.3,15.0,19.75,Home,3.7,True,-4.75,True,Loss
 open,2026,13,401856878,Kansas State,Iowa State,-3.47,-5.0,-6.0,Away,-1.53,False,-1.0,True,Loss
+open,2026,13,401869959,Louisiana,Georgia State,3.33,4.25,4.25,Away,0.92,False,0.0,True,Loss
+open,2026,13,401871082,Sam Houston,Florida International,-14.24,-10.75,-12.25,Home,3.49,True,1.5,True,Win
+open,2026,13,401871083,New Mexico State,Middle Tennessee,-5.19,-3.25,-3.0,Home,1.94,False,-0.25,True,Win
+open,2026,13,401869947,Coastal Carolina,James Madison,-16.08,-14.5,-17.25,Home,1.58,False,2.75,True,Win
+open,2026,13,401856875,UCF,Colorado,-2.41,-1.5,-2.5,Home,0.91,False,1.0,True,Win
+open,2026,13,401869939,Troy,Arkansas State,-5.58,-3.5,-3.5,Home,2.08,True,0.0,True,Win
+open,2026,13,401856764,South Carolina,Clemson,1.3,0.75,7.0,Away,-0.55,False,6.25,True,Loss
 open,2026,13,401858317,Virginia,Virginia Tech,3.24,-2.25,-1.5,Away,-5.49,True,0.75,True,Win
-open,2026,13,401856764,South Carolina,Clemson,1.36,0.75,7.0,Away,-0.61,False,6.25,True,Loss
-open,2026,13,401869939,Troy,Arkansas State,-5.6,-3.5,-3.5,Home,2.1,True,0.0,True,Win
-open,2026,13,401864550,UTEP,Northern Illinois,-4.64,-4.5,-5.5,Home,0.14,False,1.0,True,Win
-open,2026,13,401858316,SMU,Stanford,4.26,9.0,7.0,Home,4.74,True,2.0,True,Win
-open,2026,13,401862839,Tulane,South Florida,-7.8,-7.5,-7.0,Home,0.3,False,-0.5,True,Win
-open,2026,13,401856876,Cincinnati,BYU,-15.62,-14.0,-17.25,Home,1.62,False,3.25,True,Win
-open,2026,13,401858312,Duke,Wake Forest,-8.25,-12.25,-14.25,Away,-4.0,True,-2.0,True,Loss
-open,2026,13,401858539,Penn State,Maryland,9.23,7.25,9.5,Away,-1.98,False,2.25,True,Loss
-open,2026,13,401871062,Jacksonville State,Delaware,-2.8,-2.0,-3.0,Home,0.8,False,1.0,True,Loss
-open,2026,13,401856760,Georgia Tech,Georgia,-32.75,-35.5,-37.5,Away,-2.75,True,-2.0,True,Loss
+open,2026,13,401858543,USC,UCLA,-0.54,8.75,4.25,Home,9.29,True,4.5,True,Loss
+open,2026,13,401858312,Duke,Wake Forest,-8.26,-12.25,-14.25,Away,-3.99,True,-2.0,True,Loss
 open,2026,13,401866475,Massachusetts,Bowling Green,-9.21,-2.25,-3.75,Home,6.96,True,1.5,True,Loss
-open,2026,13,401858543,USC,UCLA,-0.55,8.75,4.25,Home,9.3,True,4.5,True,Loss
-open,2026,13,401862843,UAB,North Texas,-4.46,-4.0,-2.75,Home,0.46,False,-1.25,True,Win
-open,2026,13,401856763,Oklahoma,Missouri,0.88,-1.5,0.25,Away,-2.38,True,1.75,True,Win
+open,2026,13,401856760,Georgia Tech,Georgia,-32.8,-35.5,-37.5,Away,-2.7,True,-2.0,True,Loss
+open,2026,13,401858539,Penn State,Maryland,9.23,7.25,9.5,Away,-1.98,False,2.25,True,Loss
+open,2026,13,401858316,SMU,Stanford,4.27,9.0,7.0,Home,4.73,True,2.0,True,Win
+open,2026,13,401871062,Jacksonville State,Delaware,-2.82,-2.0,-3.0,Home,0.82,False,1.0,True,Loss
+open,2026,13,401864550,UTEP,Northern Illinois,-4.65,-4.5,-5.5,Home,0.15,False,1.0,True,Win
+open,2026,13,401856876,Cincinnati,BYU,-15.63,-14.0,-17.25,Home,1.63,False,3.25,True,Win
+open,2026,13,401862839,Tulane,South Florida,-7.78,-7.5,-7.0,Home,0.28,False,-0.5,True,Win
+open,2026,13,401862843,UAB,North Texas,-4.62,-4.0,-2.75,Home,0.62,False,-1.25,True,Win
+open,2026,13,401856763,Oklahoma,Missouri,0.78,-1.5,0.25,Away,-2.28,True,1.75,True,Win
 open,2026,13,401858542,Michigan State,Rutgers,0.85,3.5,2.5,Home,2.65,True,1.0,True,Loss
-open,2026,13,401860926,Boise State,Colorado State,19.49,21.25,21.5,Home,1.76,False,-0.25,True,Win
-open,2026,13,401856877,Kansas,Oklahoma State,-1.27,-6.75,-5.75,Away,-5.48,True,1.0,True,Win
-open,2026,13,401860929,San Diego State,Washington State,-0.87,1.0,-3.5,Home,1.87,False,4.5,True,Win
-open,2026,13,401856765,Tennessee,Vanderbilt,11.15,7.25,14.0,Away,-3.9,True,6.75,True,Win
-open,2026,13,401858538,Purdue,Indiana,-27.76,-22.5,-23.75,Home,5.26,True,1.25,True,Win
-open,2026,13,401858541,Washington,Oregon,-9.64,-14.75,-13.5,Away,-5.11,True,1.25,True,Win
-open,2026,13,401856757,Auburn,Alabama,-15.05,-13.5,-12.75,Home,1.55,False,-0.75,True,Loss
+open,2026,13,401860926,Boise State,Colorado State,19.48,21.25,21.5,Home,1.77,False,-0.25,True,Win
+open,2026,13,401856877,Kansas,Oklahoma State,-1.26,-6.75,-5.75,Away,-5.49,True,1.0,True,Win
+open,2026,13,401860929,San Diego State,Washington State,-0.4,1.0,-3.5,Home,1.4,False,4.5,True,Win
+open,2026,13,401858538,Purdue,Indiana,-27.77,-22.5,-23.75,Home,5.27,True,1.25,True,Win
+open,2026,13,401856765,Tennessee,Vanderbilt,10.46,7.25,14.0,Away,-3.21,True,6.75,True,Win
 open,2026,13,401858315,Pittsburgh,California,9.46,1.0,10.0,Away,-8.46,True,9.0,True,Loss
+open,2026,13,401858541,Washington,Oregon,-9.63,-14.75,-13.5,Away,-5.12,True,1.25,True,Win
+open,2026,13,401856757,Auburn,Alabama,-15.1,-13.5,-12.75,Home,1.6,False,-0.75,True,Loss
 open,2026,13,401856873,Arizona State,Arizona,-10.79,-6.0,-9.25,Home,4.79,True,3.25,True,Win
-open,2026,13,401864548,Nevada,UNLV,-9.18,-4.5,-3.5,Home,4.68,True,-1.0,True,Win
-open,2026,13,401856874,Baylor,Houston,-0.59,-5.25,-3.5,Away,-4.66,True,1.75,True,Win
-open,2026,13,401860928,Texas State,Utah State,5.09,7.25,7.0,Home,2.16,True,0.25,True,Win
-open,2026,13,401860927,Oregon State,Fresno State,-3.87,-2.25,-1.5,Home,1.62,False,-0.75,True,Loss
-open,2026,13,401864547,Sacramento State,Hawai'i,-17.18,-13.5,-13.5,Home,3.68,True,0.0,True,Loss
+open,2026,13,401864548,Nevada,UNLV,-9.17,-4.5,-3.5,Home,4.67,True,-1.0,True,Win
+open,2026,13,401856874,Baylor,Houston,-0.57,-5.25,-3.5,Away,-4.68,True,1.75,True,Win
+open,2026,13,401860928,Texas State,Utah State,5.03,7.25,7.0,Home,2.22,True,0.25,True,Win
+open,2026,13,401860927,Oregon State,Fresno State,-3.94,-2.25,-1.5,Home,1.69,False,-0.75,True,Loss
+open,2026,13,401864547,Sacramento State,Hawai'i,-17.19,-13.5,-13.5,Home,3.69,True,0.0,True,Loss
+open,2026,14,401874049,North Dakota State,New Mexico,-4.63,-6.75,-9.5,Away,-2.12,True,-2.75,True,Win
+open,2026,14,401869535,Jacksonville State,Liberty,-9.9,-13.0,-12.75,Away,-3.1,True,0.25,True,Win
+open,2026,14,401869546,Louisiana Tech,Georgia Southern,-6.44,-3.5,-3.5,Home,2.94,True,0.0,True,Win
+open,2026,14,401869542,San Diego State,Boise State,-14.05,-16.0,-17.5,Away,-1.95,False,-1.5,True,Win
+open,2026,14,401869533,Texas Tech,Utah,-1.43,-2.5,-1.25,Away,-1.07,False,1.25,True,Win
+open,2026,14,401858318,Wake Forest,Miami,-2.75,-3.0,-3.0,Home,-0.25,False,0.0,True,Loss
+open,2026,14,401869536,Toledo,Buffalo,4.96,7.5,8.25,Home,2.54,True,-0.75,True,Win
+open,2026,14,401869545,Texas,Georgia,-6.16,-9.25,-7.5,Away,-3.09,True,1.75,True,Loss
+open,2026,14,401869534,UCLA,Indiana,-13.66,-13.75,-14.0,Home,-0.09,False,0.25,True,Loss
+open,2026,14,401869532,North Texas,UTSA,-5.73,-7.5,-4.5,Away,-1.77,False,3.0,True,Win
