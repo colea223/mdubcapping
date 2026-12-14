@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T14:02:05Z",
+    "generated_at": "2026-12-14T23:02:13Z",
     "current_week": {
       "season": 2026,
       "week": 1
@@ -111750,6 +111750,62 @@
       }
     },
     "401874413": {
+      "BetMGM": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -8.0,
+            "total": 53.5,
+            "home_ml": -300,
+            "away_ml": 250,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetOnline.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -7.5,
+            "total": 53.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetRivers": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -7.5,
+            "total": 53.5,
+            "home_ml": -305,
+            "away_ml": 230,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetUS": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -7.5,
+            "total": 53.5,
+            "home_ml": -290,
+            "away_ml": 240,
+            "source": "odds_api"
+          }
+        ]
+      },
       "Bovada": {
         "open_spread": -7.0,
         "open_total": 53.5,
@@ -111769,6 +111825,14 @@
             "home_ml": -280,
             "away_ml": 230,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -8.0,
+            "total": 53.5,
+            "home_ml": -310,
+            "away_ml": 255,
+            "source": "odds_api"
           }
         ]
       },
@@ -111791,11 +111855,103 @@
             "home_ml": -305,
             "away_ml": 245,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -8.5,
+            "total": 53.5,
+            "home_ml": -305,
+            "away_ml": 245,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "FanDuel": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -8.5,
+            "total": 53.5,
+            "home_ml": -320,
+            "away_ml": 255,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "LowVig.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -7.5,
+            "total": 53.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
           }
         ]
       }
     },
     "401874414": {
+      "BetMGM": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 41.5,
+            "home_ml": 130,
+            "away_ml": -155,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetOnline.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 42.0,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetRivers": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 41.5,
+            "home_ml": 128,
+            "away_ml": -159,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetUS": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 42.0,
+            "home_ml": 129,
+            "away_ml": -150,
+            "source": "odds_api"
+          }
+        ]
+      },
       "Bovada": {
         "open_spread": 2.5,
         "open_total": 42.0,
@@ -111815,6 +111971,14 @@
             "home_ml": 112,
             "away_ml": -132,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 42.0,
+            "home_ml": 132,
+            "away_ml": -155,
+            "source": "odds_api"
           }
         ]
       },
@@ -111837,11 +112001,103 @@
             "home_ml": 130,
             "away_ml": -155,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 41.5,
+            "home_ml": 130,
+            "away_ml": -155,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "FanDuel": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.5,
+            "total": 42.5,
+            "home_ml": 130,
+            "away_ml": -156,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "LowVig.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 3.0,
+            "total": 42.0,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
           }
         ]
       }
     },
     "401874415": {
+      "BetMGM": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": 110,
+            "away_ml": -130,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetOnline.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetRivers": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": 112,
+            "away_ml": -139,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetUS": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": 115,
+            "away_ml": -135,
+            "source": "odds_api"
+          }
+        ]
+      },
       "Bovada": {
         "open_spread": 3.0,
         "open_total": 45.5,
@@ -111861,6 +112117,14 @@
             "home_ml": 138,
             "away_ml": -163,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": 115,
+            "away_ml": -135,
+            "source": "odds_api"
           }
         ]
       },
@@ -111883,11 +112147,103 @@
             "home_ml": 110,
             "away_ml": -130,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": 110,
+            "away_ml": -130,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "FanDuel": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": 108,
+            "away_ml": -130,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "LowVig.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": 2.5,
+            "total": 45.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
           }
         ]
       }
     },
     "401874416": {
+      "BetMGM": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.5,
+            "total": 51.5,
+            "home_ml": -130,
+            "away_ml": 110,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetOnline.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.5,
+            "total": 51.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetRivers": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.0,
+            "total": 51.5,
+            "home_ml": -130,
+            "away_ml": 106,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetUS": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.5,
+            "total": 51.5,
+            "home_ml": -125,
+            "away_ml": 105,
+            "source": "odds_api"
+          }
+        ]
+      },
       "Bovada": {
         "open_spread": -3.0,
         "open_total": 52.0,
@@ -111907,6 +112263,14 @@
             "home_ml": -145,
             "away_ml": 125,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.0,
+            "total": 51.5,
+            "home_ml": -132,
+            "away_ml": 112,
+            "source": "odds_api"
           }
         ]
       },
@@ -111929,6 +112293,42 @@
             "home_ml": -135,
             "away_ml": 114,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.5,
+            "total": 51.5,
+            "home_ml": -135,
+            "away_ml": 114,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "FanDuel": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.5,
+            "total": 51.5,
+            "home_ml": -134,
+            "away_ml": 112,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "LowVig.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -2.5,
+            "total": 51.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
           }
         ]
       }
@@ -112754,6 +113154,62 @@
       }
     },
     "401923399": {
+      "BetMGM": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.0,
+            "total": 44.5,
+            "home_ml": -375,
+            "away_ml": 300,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetOnline.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.5,
+            "total": 44.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetRivers": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.0,
+            "total": 44.5,
+            "home_ml": -420,
+            "away_ml": 310,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "BetUS": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.5,
+            "total": 44.5,
+            "home_ml": -415,
+            "away_ml": 330,
+            "source": "odds_api"
+          }
+        ]
+      },
       "Bovada": {
         "open_spread": -10.0,
         "open_total": 44.5,
@@ -112773,6 +113229,14 @@
             "home_ml": -410,
             "away_ml": 315,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.5,
+            "total": 44.5,
+            "home_ml": -425,
+            "away_ml": 325,
+            "source": "odds_api"
           }
         ]
       },
@@ -112795,6 +113259,42 @@
             "home_ml": -380,
             "away_ml": 300,
             "source": "cfbd"
+          },
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.0,
+            "total": 44.5,
+            "home_ml": -395,
+            "away_ml": 310,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "FanDuel": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.5,
+            "total": 44.5,
+            "home_ml": -385,
+            "away_ml": 300,
+            "source": "odds_api"
+          }
+        ]
+      },
+      "LowVig.ag": {
+        "open_spread": null,
+        "open_total": null,
+        "points": [
+          {
+            "t": "2026-12-14T22:39:16Z",
+            "spread": -10.5,
+            "total": 44.5,
+            "home_ml": null,
+            "away_ml": null,
+            "source": "odds_api"
           }
         ]
       }

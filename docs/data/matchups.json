@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T14:02:05Z",
+    "generated_at": "2026-12-14T23:02:13Z",
     "current_week": {
       "season": 2026,
       "week": 1
@@ -138,32 +138,6 @@
       "away_points": 17
     },
     {
-      "game_id": 401864570,
-      "week": 1,
-      "date": "2026-08-29",
-      "start_time": "2026-08-29T23:00:00Z",
-      "away_team": "New Mexico State",
-      "home_team": "Florida State",
-      "home_conf": "ACC",
-      "away_conf": "Conference USA",
-      "home_record": [
-        5,
-        7
-      ],
-      "away_record": [
-        3,
-        9
-      ],
-      "market_spread_home": -30.8,
-      "market_total": 53.5,
-      "home_moneyline": -54000,
-      "away_moneyline": 2500,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 34,
-      "away_points": 17
-    },
-    {
       "game_id": 401858201,
       "week": 1,
       "date": "2026-08-29",
@@ -188,6 +162,32 @@
       "completed": true,
       "home_points": 37,
       "away_points": 27
+    },
+    {
+      "game_id": 401864570,
+      "week": 1,
+      "date": "2026-08-29",
+      "start_time": "2026-08-29T23:00:00Z",
+      "away_team": "New Mexico State",
+      "home_team": "Florida State",
+      "home_conf": "ACC",
+      "away_conf": "Conference USA",
+      "home_record": [
+        5,
+        7
+      ],
+      "away_record": [
+        3,
+        9
+      ],
+      "market_spread_home": -30.8,
+      "market_total": 53.5,
+      "home_moneyline": -54000,
+      "away_moneyline": 2500,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 34,
+      "away_points": 17
     },
     {
       "game_id": 401862693,
@@ -242,6 +242,58 @@
       "away_points": 37
     },
     {
+      "game_id": 401858204,
+      "week": 1,
+      "date": "2026-09-03",
+      "start_time": "2026-09-03T23:00:00Z",
+      "away_team": "Akron",
+      "home_team": "Wake Forest",
+      "home_conf": "ACC",
+      "away_conf": "Mid-American",
+      "home_record": [
+        12,
+        1
+      ],
+      "away_record": [
+        2,
+        10
+      ],
+      "market_spread_home": -27.5,
+      "market_total": 50.5,
+      "home_moneyline": -3550,
+      "away_moneyline": 1300,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 38,
+      "away_points": 16
+    },
+    {
+      "game_id": 401866409,
+      "week": 1,
+      "date": "2026-09-03",
+      "start_time": "2026-09-03T23:00:00Z",
+      "away_team": "UAlbany",
+      "home_team": "Buffalo",
+      "home_conf": "Mid-American",
+      "away_conf": "Coastal Athletic",
+      "home_record": [
+        9,
+        4
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -18.5,
+      "market_total": 47.5,
+      "home_moneyline": -1000,
+      "away_moneyline": 650,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 21,
+      "away_points": 17
+    },
+    {
       "game_id": 401856767,
       "week": 1,
       "date": "2026-09-03",
@@ -294,58 +346,6 @@
       "away_points": 0
     },
     {
-      "game_id": 401866409,
-      "week": 1,
-      "date": "2026-09-03",
-      "start_time": "2026-09-03T23:00:00Z",
-      "away_team": "UAlbany",
-      "home_team": "Buffalo",
-      "home_conf": "Mid-American",
-      "away_conf": "Coastal Athletic",
-      "home_record": [
-        9,
-        4
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -18.5,
-      "market_total": 47.5,
-      "home_moneyline": -1000,
-      "away_moneyline": 650,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 21,
-      "away_points": 17
-    },
-    {
-      "game_id": 401858204,
-      "week": 1,
-      "date": "2026-09-03",
-      "start_time": "2026-09-03T23:00:00Z",
-      "away_team": "Akron",
-      "home_team": "Wake Forest",
-      "home_conf": "ACC",
-      "away_conf": "Mid-American",
-      "home_record": [
-        12,
-        1
-      ],
-      "away_record": [
-        2,
-        10
-      ],
-      "market_spread_home": -27.5,
-      "market_total": 50.5,
-      "home_moneyline": -3550,
-      "away_moneyline": 1300,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 38,
-      "away_points": 16
-    },
-    {
       "game_id": 401864424,
       "week": 1,
       "date": "2026-09-03",
@@ -369,6 +369,32 @@
       "manual_line_used": false,
       "completed": true,
       "home_points": 42,
+      "away_points": 7
+    },
+    {
+      "game_id": 401858422,
+      "week": 1,
+      "date": "2026-09-04",
+      "start_time": "2026-09-04T00:00:00Z",
+      "away_team": "Eastern Illinois",
+      "home_team": "Minnesota",
+      "home_conf": "Big Ten",
+      "away_conf": "OVC",
+      "home_record": [
+        6,
+        6
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -42.5,
+      "market_total": 52.5,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 59,
       "away_points": 7
     },
     {
@@ -424,30 +450,30 @@
       "away_points": 14
     },
     {
-      "game_id": 401858422,
+      "game_id": 401856768,
       "week": 1,
       "date": "2026-09-04",
-      "start_time": "2026-09-04T00:00:00Z",
-      "away_team": "Eastern Illinois",
-      "home_team": "Minnesota",
-      "home_conf": "Big Ten",
-      "away_conf": "OVC",
+      "start_time": "2026-09-04T01:00:00Z",
+      "away_team": "Idaho",
+      "home_team": "Utah",
+      "home_conf": "Big 12",
+      "away_conf": "Big Sky",
       "home_record": [
-        6,
-        6
+        13,
+        0
       ],
       "away_record": [
         0,
         1
       ],
-      "market_spread_home": -42.5,
-      "market_total": 52.5,
-      "home_moneyline": null,
-      "away_moneyline": null,
+      "market_spread_home": -38.5,
+      "market_total": 60.5,
+      "home_moneyline": -100000,
+      "away_moneyline": 5000,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 59,
-      "away_points": 7
+      "home_points": 66,
+      "away_points": 14
     },
     {
       "game_id": 401858424,
@@ -474,32 +500,6 @@
       "completed": true,
       "home_points": 42,
       "away_points": 23
-    },
-    {
-      "game_id": 401856768,
-      "week": 1,
-      "date": "2026-09-04",
-      "start_time": "2026-09-04T01:00:00Z",
-      "away_team": "Idaho",
-      "home_team": "Utah",
-      "home_conf": "Big 12",
-      "away_conf": "Big Sky",
-      "home_record": [
-        13,
-        0
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -38.5,
-      "market_total": 60.5,
-      "home_moneyline": -100000,
-      "away_moneyline": 5000,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 66,
-      "away_points": 14
     },
     {
       "game_id": 401864495,
@@ -580,32 +580,6 @@
       "away_points": 19
     },
     {
-      "game_id": 401856769,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T00:00:00Z",
-      "away_team": "Long Island University",
-      "home_team": "Kansas",
-      "home_conf": "Big 12",
-      "away_conf": "NEC",
-      "home_record": [
-        4,
-        8
-      ],
-      "away_record": [
-        0,
-        2
-      ],
-      "market_spread_home": -43.2,
-      "market_total": 56.0,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 51,
-      "away_points": 6
-    },
-    {
       "game_id": 401856664,
       "week": 1,
       "date": "2026-09-05",
@@ -656,6 +630,32 @@
       "completed": true,
       "home_points": 30,
       "away_points": 20
+    },
+    {
+      "game_id": 401856769,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T00:00:00Z",
+      "away_team": "Long Island University",
+      "home_team": "Kansas",
+      "home_conf": "Big 12",
+      "away_conf": "NEC",
+      "home_record": [
+        4,
+        8
+      ],
+      "away_record": [
+        0,
+        2
+      ],
+      "market_spread_home": -43.2,
+      "market_total": 56.0,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 51,
+      "away_points": 6
     },
     {
       "game_id": 401858436,
@@ -710,30 +710,82 @@
       "away_points": 45
     },
     {
-      "game_id": 401856780,
+      "game_id": 401858430,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "Coastal Carolina",
-      "home_team": "West Virginia",
-      "home_conf": "Big 12",
-      "away_conf": "Sun Belt",
+      "away_team": "Ohio",
+      "home_team": "Nebraska",
+      "home_conf": "Big Ten",
+      "away_conf": "Mid-American",
       "home_record": [
-        5,
-        7
+        7,
+        5
       ],
       "away_record": [
-        4,
-        8
+        8,
+        4
       ],
-      "market_spread_home": -21.0,
-      "market_total": 54.5,
-      "home_moneyline": -1588,
-      "away_moneyline": -49575,
+      "market_spread_home": -23.8,
+      "market_total": 47.0,
+      "home_moneyline": -2450,
+      "away_moneyline": 1100,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 31,
-      "away_points": 24
+      "home_points": 49,
+      "away_points": 21
+    },
+    {
+      "game_id": 401869960,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T16:00:00Z",
+      "away_team": "Liberty",
+      "home_team": "James Madison",
+      "home_conf": "Sun Belt",
+      "away_conf": "Conference USA",
+      "home_record": [
+        9,
+        3
+      ],
+      "away_record": [
+        11,
+        2
+      ],
+      "market_spread_home": -6.0,
+      "market_total": 50.5,
+      "home_moneyline": -238,
+      "away_moneyline": 198,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 20,
+      "away_points": 13
+    },
+    {
+      "game_id": 401858425,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T16:00:00Z",
+      "away_team": "North Texas",
+      "home_team": "Indiana",
+      "home_conf": "Big Ten",
+      "away_conf": "American Athletic",
+      "home_record": [
+        11,
+        2
+      ],
+      "away_record": [
+        8,
+        5
+      ],
+      "market_spread_home": -40.0,
+      "market_total": 56.8,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 52,
+      "away_points": 16
     },
     {
       "game_id": 401862701,
@@ -762,82 +814,30 @@
       "away_points": 3
     },
     {
-      "game_id": 401856778,
+      "game_id": 401866410,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "Oregon State",
-      "home_team": "Houston",
-      "home_conf": "Big 12",
-      "away_conf": "Pac-12",
+      "away_team": "Tarleton State",
+      "home_team": "Bowling Green",
+      "home_conf": "Mid-American",
+      "away_conf": "UAC",
       "home_record": [
-        9,
-        3
+        3,
+        9
       ],
       "away_record": [
-        7,
-        5
+        1,
+        0
       ],
-      "market_spread_home": -20.8,
-      "market_total": 50.5,
-      "home_moneyline": -1375,
-      "away_moneyline": 788,
+      "market_spread_home": -1.8,
+      "market_total": 48.8,
+      "home_moneyline": -122,
+      "away_moneyline": 102,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 33,
+      "home_points": 13,
       "away_points": 20
-    },
-    {
-      "game_id": 401858430,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "Ohio",
-      "home_team": "Nebraska",
-      "home_conf": "Big Ten",
-      "away_conf": "Mid-American",
-      "home_record": [
-        7,
-        5
-      ],
-      "away_record": [
-        8,
-        4
-      ],
-      "market_spread_home": -23.8,
-      "market_total": 47.0,
-      "home_moneyline": -2450,
-      "away_moneyline": 1100,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 49,
-      "away_points": 21
-    },
-    {
-      "game_id": 401858208,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "New Hampshire",
-      "home_team": "Syracuse",
-      "home_conf": "ACC",
-      "away_conf": "Coastal Athletic",
-      "home_record": [
-        5,
-        7
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -35.0,
-      "market_total": 56.0,
-      "home_moneyline": -100000,
-      "away_moneyline": 5000,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 66,
-      "away_points": 3
     },
     {
       "game_id": 401861962,
@@ -892,82 +892,82 @@
       "away_points": 10
     },
     {
-      "game_id": 401869960,
+      "game_id": 401856780,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "Liberty",
-      "home_team": "James Madison",
-      "home_conf": "Sun Belt",
-      "away_conf": "Conference USA",
+      "away_team": "Coastal Carolina",
+      "home_team": "West Virginia",
+      "home_conf": "Big 12",
+      "away_conf": "Sun Belt",
+      "home_record": [
+        5,
+        7
+      ],
+      "away_record": [
+        4,
+        8
+      ],
+      "market_spread_home": -21.0,
+      "market_total": 54.5,
+      "home_moneyline": -1588,
+      "away_moneyline": -49575,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 31,
+      "away_points": 24
+    },
+    {
+      "game_id": 401858208,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T16:00:00Z",
+      "away_team": "New Hampshire",
+      "home_team": "Syracuse",
+      "home_conf": "ACC",
+      "away_conf": "Coastal Athletic",
+      "home_record": [
+        5,
+        7
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -35.0,
+      "market_total": 56.0,
+      "home_moneyline": -100000,
+      "away_moneyline": 5000,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 66,
+      "away_points": 3
+    },
+    {
+      "game_id": 401856778,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T16:00:00Z",
+      "away_team": "Oregon State",
+      "home_team": "Houston",
+      "home_conf": "Big 12",
+      "away_conf": "Pac-12",
       "home_record": [
         9,
         3
       ],
       "away_record": [
-        11,
-        2
-      ],
-      "market_spread_home": -6.0,
-      "market_total": 50.5,
-      "home_moneyline": -238,
-      "away_moneyline": 198,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 20,
-      "away_points": 13
-    },
-    {
-      "game_id": 401866410,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "Tarleton State",
-      "home_team": "Bowling Green",
-      "home_conf": "Mid-American",
-      "away_conf": "UAC",
-      "home_record": [
-        3,
-        9
-      ],
-      "away_record": [
-        1,
-        0
-      ],
-      "market_spread_home": -1.8,
-      "market_total": 48.8,
-      "home_moneyline": -122,
-      "away_moneyline": 102,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 13,
-      "away_points": 20
-    },
-    {
-      "game_id": 401858425,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T16:00:00Z",
-      "away_team": "North Texas",
-      "home_team": "Indiana",
-      "home_conf": "Big Ten",
-      "away_conf": "American Athletic",
-      "home_record": [
-        11,
-        2
-      ],
-      "away_record": [
-        8,
+        7,
         5
       ],
-      "market_spread_home": -40.0,
-      "market_total": 56.8,
-      "home_moneyline": null,
-      "away_moneyline": null,
+      "market_spread_home": -20.8,
+      "market_total": 50.5,
+      "home_moneyline": -1375,
+      "away_moneyline": 788,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 52,
-      "away_points": 16
+      "home_points": 33,
+      "away_points": 20
     },
     {
       "game_id": 401858432,
@@ -1074,32 +1074,6 @@
       "away_points": 0
     },
     {
-      "game_id": 401856779,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T17:00:00Z",
-      "away_team": "Southeast Missouri State",
-      "home_team": "Iowa State",
-      "home_conf": "Big 12",
-      "away_conf": "OVC",
-      "home_record": [
-        6,
-        6
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -29.5,
-      "market_total": 52.5,
-      "home_moneyline": -9000,
-      "away_moneyline": 2500,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 38,
-      "away_points": 10
-    },
-    {
       "game_id": 401856659,
       "week": 1,
       "date": "2026-09-05",
@@ -1124,6 +1098,32 @@
       "completed": true,
       "home_points": 45,
       "away_points": 13
+    },
+    {
+      "game_id": 401856779,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T17:00:00Z",
+      "away_team": "Southeast Missouri State",
+      "home_team": "Iowa State",
+      "home_conf": "Big 12",
+      "away_conf": "OVC",
+      "home_record": [
+        6,
+        6
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -29.5,
+      "market_total": 52.5,
+      "home_moneyline": -9000,
+      "away_moneyline": 2500,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 38,
+      "away_points": 10
     },
     {
       "game_id": 401862698,
@@ -1230,134 +1230,30 @@
       "away_points": 16
     },
     {
-      "game_id": 401866627,
+      "game_id": 401856666,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "Maine",
-      "home_team": "App State",
-      "home_conf": "Sun Belt",
-      "away_conf": "Coastal Athletic",
-      "home_record": [
-        7,
-        5
-      ],
-      "away_record": [
-        0,
-        2
-      ],
-      "market_spread_home": -21.0,
-      "market_total": 53.8,
-      "home_moneyline": -1375,
-      "away_moneyline": 788,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 55,
-      "away_points": 3
-    },
-    {
-      "game_id": 401856667,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "Texas State",
-      "home_team": "Texas",
+      "away_team": "Furman",
+      "home_team": "Tennessee",
       "home_conf": "SEC",
-      "away_conf": "Pac-12",
-      "home_record": [
-        10,
-        3
-      ],
-      "away_record": [
-        7,
-        5
-      ],
-      "market_spread_home": -29.5,
-      "market_total": 60.8,
-      "home_moneyline": -9500,
-      "away_moneyline": 2500,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 59,
-      "away_points": 7
-    },
-    {
-      "game_id": 401858434,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "Marshall",
-      "home_team": "Penn State",
-      "home_conf": "Big Ten",
-      "away_conf": "Sun Belt",
-      "home_record": [
-        7,
-        5
-      ],
-      "away_record": [
-        7,
-        5
-      ],
-      "market_spread_home": -23.2,
-      "market_total": 52.8,
-      "home_moneyline": -2650,
-      "away_moneyline": 1050,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 45,
-      "away_points": 0
-    },
-    {
-      "game_id": 401862694,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "The Citadel",
-      "home_team": "Charlotte",
-      "home_conf": "American Athletic",
       "away_conf": "Southern",
       "home_record": [
-        1,
-        11
-      ],
-      "away_record": [
-        1,
-        1
-      ],
-      "market_spread_home": -20.5,
-      "market_total": 49.2,
-      "home_moneyline": -1525,
-      "away_moneyline": 850,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 41,
-      "away_points": 43
-    },
-    {
-      "game_id": 401862696,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "Towson",
-      "home_team": "Navy",
-      "home_conf": "American Athletic",
-      "away_conf": "Coastal Athletic",
-      "home_record": [
-        5,
-        7
+        10,
+        2
       ],
       "away_record": [
         0,
-        2
+        1
       ],
-      "market_spread_home": -31.0,
-      "market_total": 50.5,
-      "home_moneyline": -100000,
-      "away_moneyline": 5000,
+      "market_spread_home": -49.2,
+      "market_total": 66.5,
+      "home_moneyline": null,
+      "away_moneyline": null,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 42,
-      "away_points": 15
+      "home_points": 56,
+      "away_points": 9
     },
     {
       "game_id": 401858433,
@@ -1386,56 +1282,108 @@
       "away_points": 27
     },
     {
-      "game_id": 401858209,
+      "game_id": 401856667,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "Tulane",
-      "home_team": "Duke",
-      "home_conf": "ACC",
-      "away_conf": "American Athletic",
+      "away_team": "Texas State",
+      "home_team": "Texas",
+      "home_conf": "SEC",
+      "away_conf": "Pac-12",
+      "home_record": [
+        10,
+        3
+      ],
+      "away_record": [
+        7,
+        5
+      ],
+      "market_spread_home": -29.5,
+      "market_total": 60.8,
+      "home_moneyline": -9500,
+      "away_moneyline": 2500,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 59,
+      "away_points": 7
+    },
+    {
+      "game_id": 401862694,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T19:30:00Z",
+      "away_team": "The Citadel",
+      "home_team": "Charlotte",
+      "home_conf": "American Athletic",
+      "away_conf": "Southern",
+      "home_record": [
+        1,
+        11
+      ],
+      "away_record": [
+        1,
+        1
+      ],
+      "market_spread_home": -20.5,
+      "market_total": 49.2,
+      "home_moneyline": -1525,
+      "away_moneyline": 850,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 41,
+      "away_points": 43
+    },
+    {
+      "game_id": 401858434,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T19:30:00Z",
+      "away_team": "Marshall",
+      "home_team": "Penn State",
+      "home_conf": "Big Ten",
+      "away_conf": "Sun Belt",
       "home_record": [
         7,
         5
       ],
       "away_record": [
-        6,
-        6
+        7,
+        5
       ],
-      "market_spread_home": -8.8,
-      "market_total": 51.0,
-      "home_moneyline": -430,
-      "away_moneyline": 325,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 17,
-      "away_points": 3
-    },
-    {
-      "game_id": 401862700,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "UT Rio Grande Valley",
-      "home_team": "UTSA",
-      "home_conf": "American Athletic",
-      "away_conf": "Southland",
-      "home_record": [
-        11,
-        2
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -28.5,
-      "market_total": 59.5,
-      "home_moneyline": -8250,
-      "away_moneyline": 1800,
+      "market_spread_home": -23.2,
+      "market_total": 52.8,
+      "home_moneyline": -2650,
+      "away_moneyline": 1050,
       "manual_line_used": false,
       "completed": true,
       "home_points": 45,
-      "away_points": 16
+      "away_points": 0
+    },
+    {
+      "game_id": 401866627,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T19:30:00Z",
+      "away_team": "Maine",
+      "home_team": "App State",
+      "home_conf": "Sun Belt",
+      "away_conf": "Coastal Athletic",
+      "home_record": [
+        7,
+        5
+      ],
+      "away_record": [
+        0,
+        2
+      ],
+      "market_spread_home": -21.0,
+      "market_total": 53.8,
+      "home_moneyline": -1375,
+      "away_moneyline": 788,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 55,
+      "away_points": 3
     },
     {
       "game_id": 401856777,
@@ -1464,30 +1412,82 @@
       "away_points": 15
     },
     {
-      "game_id": 401856666,
+      "game_id": 401862700,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T19:30:00Z",
-      "away_team": "Furman",
-      "home_team": "Tennessee",
-      "home_conf": "SEC",
-      "away_conf": "Southern",
+      "away_team": "UT Rio Grande Valley",
+      "home_team": "UTSA",
+      "home_conf": "American Athletic",
+      "away_conf": "Southland",
       "home_record": [
-        10,
+        11,
         2
       ],
       "away_record": [
         0,
         1
       ],
-      "market_spread_home": -49.2,
-      "market_total": 66.5,
-      "home_moneyline": null,
-      "away_moneyline": null,
+      "market_spread_home": -28.5,
+      "market_total": 59.5,
+      "home_moneyline": -8250,
+      "away_moneyline": 1800,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 56,
-      "away_points": 9
+      "home_points": 45,
+      "away_points": 16
+    },
+    {
+      "game_id": 401858209,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T19:30:00Z",
+      "away_team": "Tulane",
+      "home_team": "Duke",
+      "home_conf": "ACC",
+      "away_conf": "American Athletic",
+      "home_record": [
+        7,
+        5
+      ],
+      "away_record": [
+        6,
+        6
+      ],
+      "market_spread_home": -8.8,
+      "market_total": 51.0,
+      "home_moneyline": -430,
+      "away_moneyline": 325,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 17,
+      "away_points": 3
+    },
+    {
+      "game_id": 401862696,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T19:30:00Z",
+      "away_team": "Towson",
+      "home_team": "Navy",
+      "home_conf": "American Athletic",
+      "away_conf": "Coastal Athletic",
+      "home_record": [
+        5,
+        7
+      ],
+      "away_record": [
+        0,
+        2
+      ],
+      "market_spread_home": -31.0,
+      "market_total": 50.5,
+      "home_moneyline": -100000,
+      "away_moneyline": 5000,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 42,
+      "away_points": 15
     },
     {
       "game_id": 401856772,
@@ -1646,30 +1646,30 @@
       "away_points": 13
     },
     {
-      "game_id": 401856669,
+      "game_id": 401867866,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T23:00:00Z",
-      "away_team": "Austin Peay",
-      "home_team": "Vanderbilt",
-      "home_conf": "SEC",
-      "away_conf": "UAC",
+      "away_team": "Murray State",
+      "home_team": "Middle Tennessee",
+      "home_conf": "Conference USA",
+      "away_conf": "MVFC",
       "home_record": [
-        4,
-        8
+        7,
+        5
       ],
       "away_record": [
         0,
-        1
+        2
       ],
-      "market_spread_home": -29.2,
-      "market_total": 58.2,
-      "home_moneyline": -6250,
-      "away_moneyline": 1662,
+      "market_spread_home": -22.5,
+      "market_total": 55.8,
+      "home_moneyline": -1800,
+      "away_moneyline": 925,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 28,
-      "away_points": 9
+      "home_points": 38,
+      "away_points": 14
     },
     {
       "game_id": 401870763,
@@ -1698,30 +1698,30 @@
       "away_points": 21
     },
     {
-      "game_id": 401856770,
+      "game_id": 401862699,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T23:00:00Z",
-      "away_team": "Abilene Christian",
-      "home_team": "Texas Tech",
-      "home_conf": "Big 12",
-      "away_conf": "UAC",
+      "away_team": "Florida International",
+      "home_team": "South Florida",
+      "home_conf": "American Athletic",
+      "away_conf": "Conference USA",
       "home_record": [
-        11,
-        2
+        7,
+        5
       ],
       "away_record": [
-        0,
-        1
+        5,
+        7
       ],
-      "market_spread_home": -45.0,
-      "market_total": 61.0,
-      "home_moneyline": null,
-      "away_moneyline": null,
+      "market_spread_home": -14.5,
+      "market_total": 53.2,
+      "home_moneyline": -555,
+      "away_moneyline": 405,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 33,
-      "away_points": 10
+      "home_points": 19,
+      "away_points": 9
     },
     {
       "game_id": 401860880,
@@ -1776,30 +1776,82 @@
       "away_points": 0
     },
     {
-      "game_id": 401862699,
+      "game_id": 401856770,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T23:00:00Z",
-      "away_team": "Florida International",
-      "home_team": "South Florida",
-      "home_conf": "American Athletic",
-      "away_conf": "Conference USA",
+      "away_team": "Abilene Christian",
+      "home_team": "Texas Tech",
+      "home_conf": "Big 12",
+      "away_conf": "UAC",
+      "home_record": [
+        11,
+        2
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -45.0,
+      "market_total": 61.0,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 33,
+      "away_points": 10
+    },
+    {
+      "game_id": 401868316,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T23:00:00Z",
+      "away_team": "SE Louisiana",
+      "home_team": "South Alabama",
+      "home_conf": "Sun Belt",
+      "away_conf": "Southland",
       "home_record": [
         7,
         5
       ],
       "away_record": [
+        1,
+        1
+      ],
+      "market_spread_home": -13.8,
+      "market_total": 53.5,
+      "home_moneyline": -542,
+      "away_moneyline": 398,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 39,
+      "away_points": 14
+    },
+    {
+      "game_id": 401862695,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T23:00:00Z",
+      "away_team": "Arkansas State",
+      "home_team": "Memphis",
+      "home_conf": "American Athletic",
+      "away_conf": "Sun Belt",
+      "home_record": [
+        8,
+        4
+      ],
+      "away_record": [
         5,
         7
       ],
-      "market_spread_home": -14.5,
-      "market_total": 53.2,
-      "home_moneyline": -555,
-      "away_moneyline": 405,
+      "market_spread_home": -10.5,
+      "market_total": 52.2,
+      "home_moneyline": -368,
+      "away_moneyline": 290,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 19,
-      "away_points": 9
+      "home_points": 42,
+      "away_points": 24
     },
     {
       "game_id": 401868170,
@@ -1880,6 +1932,32 @@
       "away_points": 3
     },
     {
+      "game_id": 401856669,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T23:00:00Z",
+      "away_team": "Austin Peay",
+      "home_team": "Vanderbilt",
+      "home_conf": "SEC",
+      "away_conf": "UAC",
+      "home_record": [
+        4,
+        8
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -29.2,
+      "market_total": 58.2,
+      "home_moneyline": -6250,
+      "away_moneyline": 1662,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 28,
+      "away_points": 9
+    },
+    {
       "game_id": 401868140,
       "week": 1,
       "date": "2026-09-05",
@@ -1904,84 +1982,6 @@
       "completed": true,
       "home_points": 49,
       "away_points": 7
-    },
-    {
-      "game_id": 401862695,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T23:00:00Z",
-      "away_team": "Arkansas State",
-      "home_team": "Memphis",
-      "home_conf": "American Athletic",
-      "away_conf": "Sun Belt",
-      "home_record": [
-        8,
-        4
-      ],
-      "away_record": [
-        5,
-        7
-      ],
-      "market_spread_home": -10.5,
-      "market_total": 52.2,
-      "home_moneyline": -368,
-      "away_moneyline": 290,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 42,
-      "away_points": 24
-    },
-    {
-      "game_id": 401868316,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T23:00:00Z",
-      "away_team": "SE Louisiana",
-      "home_team": "South Alabama",
-      "home_conf": "Sun Belt",
-      "away_conf": "Southland",
-      "home_record": [
-        7,
-        5
-      ],
-      "away_record": [
-        1,
-        1
-      ],
-      "market_spread_home": -13.8,
-      "market_total": 53.5,
-      "home_moneyline": -542,
-      "away_moneyline": 398,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 39,
-      "away_points": 14
-    },
-    {
-      "game_id": 401867866,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T23:00:00Z",
-      "away_team": "Murray State",
-      "home_team": "Middle Tennessee",
-      "home_conf": "Conference USA",
-      "away_conf": "MVFC",
-      "home_record": [
-        7,
-        5
-      ],
-      "away_record": [
-        0,
-        2
-      ],
-      "market_spread_home": -22.5,
-      "market_total": 55.8,
-      "home_moneyline": -1800,
-      "away_moneyline": 925,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 38,
-      "away_points": 14
     },
     {
       "game_id": 401856660,
@@ -2010,56 +2010,30 @@
       "away_points": 10
     },
     {
-      "game_id": 401869129,
+      "game_id": 401858428,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T23:30:00Z",
-      "away_team": "Northwestern State",
-      "home_team": "Louisiana Tech",
-      "home_conf": "Sun Belt",
-      "away_conf": "Southland",
+      "away_team": "Western Michigan",
+      "home_team": "Michigan",
+      "home_conf": "Big Ten",
+      "away_conf": "Mid-American",
       "home_record": [
-        9,
+        6,
+        6
+      ],
+      "away_record": [
+        8,
         4
       ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -44.5,
-      "market_total": 56.5,
-      "home_moneyline": null,
-      "away_moneyline": null,
+      "market_spread_home": -27.5,
+      "market_total": 50.0,
+      "home_moneyline": -6750,
+      "away_moneyline": 1650,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 80,
-      "away_points": 6
-    },
-    {
-      "game_id": 401856662,
-      "week": 1,
-      "date": "2026-09-05",
-      "start_time": "2026-09-05T23:30:00Z",
-      "away_team": "UL Monroe",
-      "home_team": "Mississippi State",
-      "home_conf": "SEC",
-      "away_conf": "Sun Belt",
-      "home_record": [
-        5,
-        7
-      ],
-      "away_record": [
-        2,
-        10
-      ],
-      "market_spread_home": -28.5,
-      "market_total": 54.8,
-      "home_moneyline": -52000,
-      "away_moneyline": 2050,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 62,
-      "away_points": 13
+      "home_points": 13,
+      "away_points": 12
     },
     {
       "game_id": 401858211,
@@ -2088,30 +2062,56 @@
       "away_points": 3
     },
     {
-      "game_id": 401858428,
+      "game_id": 401856662,
       "week": 1,
       "date": "2026-09-05",
       "start_time": "2026-09-05T23:30:00Z",
-      "away_team": "Western Michigan",
-      "home_team": "Michigan",
-      "home_conf": "Big Ten",
-      "away_conf": "Mid-American",
+      "away_team": "UL Monroe",
+      "home_team": "Mississippi State",
+      "home_conf": "SEC",
+      "away_conf": "Sun Belt",
       "home_record": [
-        6,
-        6
+        5,
+        7
       ],
       "away_record": [
-        8,
-        4
+        2,
+        10
       ],
-      "market_spread_home": -27.5,
-      "market_total": 50.0,
-      "home_moneyline": -6750,
-      "away_moneyline": 1650,
+      "market_spread_home": -28.5,
+      "market_total": 54.8,
+      "home_moneyline": -52000,
+      "away_moneyline": 2050,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 13,
-      "away_points": 12
+      "home_points": 62,
+      "away_points": 13
+    },
+    {
+      "game_id": 401869129,
+      "week": 1,
+      "date": "2026-09-05",
+      "start_time": "2026-09-05T23:30:00Z",
+      "away_team": "Northwestern State",
+      "home_team": "Louisiana Tech",
+      "home_conf": "Sun Belt",
+      "away_conf": "Southland",
+      "home_record": [
+        9,
+        4
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -44.5,
+      "market_total": 56.5,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 80,
+      "away_points": 6
     },
     {
       "game_id": 401856637,
@@ -2192,32 +2192,6 @@
       "away_points": 7
     },
     {
-      "game_id": 401858431,
-      "week": 1,
-      "date": "2026-09-06",
-      "start_time": "2026-09-06T00:00:00Z",
-      "away_team": "South Dakota State",
-      "home_team": "Northwestern",
-      "home_conf": "Big Ten",
-      "away_conf": "MVFC",
-      "home_record": [
-        7,
-        5
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -13.2,
-      "market_total": 49.0,
-      "home_moneyline": -562,
-      "away_moneyline": 408,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 34,
-      "away_points": 18
-    },
-    {
       "game_id": 401856775,
       "week": 1,
       "date": "2026-09-06",
@@ -2242,6 +2216,32 @@
       "completed": true,
       "home_points": 63,
       "away_points": 7
+    },
+    {
+      "game_id": 401858431,
+      "week": 1,
+      "date": "2026-09-06",
+      "start_time": "2026-09-06T00:00:00Z",
+      "away_team": "South Dakota State",
+      "home_team": "Northwestern",
+      "home_conf": "Big Ten",
+      "away_conf": "MVFC",
+      "home_record": [
+        7,
+        5
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -13.2,
+      "market_total": 49.0,
+      "home_moneyline": -562,
+      "away_moneyline": 408,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 34,
+      "away_points": 18
     },
     {
       "game_id": 401870790,
@@ -2270,6 +2270,32 @@
       "away_points": 14
     },
     {
+      "game_id": 401856773,
+      "week": 1,
+      "date": "2026-09-06",
+      "start_time": "2026-09-06T01:30:00Z",
+      "away_team": "Northern Arizona",
+      "home_team": "Arizona",
+      "home_conf": "Big 12",
+      "away_conf": "Big Sky",
+      "home_record": [
+        9,
+        3
+      ],
+      "away_record": [
+        0,
+        1
+      ],
+      "market_spread_home": -32.5,
+      "market_total": 59.0,
+      "home_moneyline": -8250,
+      "away_moneyline": 1800,
+      "manual_line_used": false,
+      "completed": true,
+      "home_points": 35,
+      "away_points": 7
+    },
+    {
       "game_id": 401860879,
       "week": 1,
       "date": "2026-09-06",
@@ -2296,30 +2322,30 @@
       "away_points": 20
     },
     {
-      "game_id": 401856773,
+      "game_id": 401866411,
       "week": 1,
       "date": "2026-09-06",
-      "start_time": "2026-09-06T01:30:00Z",
-      "away_team": "Northern Arizona",
-      "home_team": "Arizona",
-      "home_conf": "Big 12",
-      "away_conf": "Big Sky",
+      "start_time": "2026-09-06T02:00:00Z",
+      "away_team": "Mississippi Valley State",
+      "home_team": "Sacramento State",
+      "home_conf": "Mid-American",
+      "away_conf": "SWAC",
       "home_record": [
-        9,
-        3
+        2,
+        10
       ],
       "away_record": [
         0,
         1
       ],
-      "market_spread_home": -32.5,
-      "market_total": 59.0,
-      "home_moneyline": -8250,
-      "away_moneyline": 1800,
+      "market_spread_home": -38.5,
+      "market_total": 56.5,
+      "home_moneyline": null,
+      "away_moneyline": null,
       "manual_line_used": false,
       "completed": true,
-      "home_points": 35,
-      "away_points": 7
+      "home_points": 52,
+      "away_points": 0
     },
     {
       "game_id": 401864498,
@@ -2372,32 +2398,6 @@
       "completed": true,
       "home_points": 6,
       "away_points": 21
-    },
-    {
-      "game_id": 401866411,
-      "week": 1,
-      "date": "2026-09-06",
-      "start_time": "2026-09-06T02:00:00Z",
-      "away_team": "Mississippi Valley State",
-      "home_team": "Sacramento State",
-      "home_conf": "Mid-American",
-      "away_conf": "SWAC",
-      "home_record": [
-        2,
-        10
-      ],
-      "away_record": [
-        0,
-        1
-      ],
-      "market_spread_home": -38.5,
-      "market_total": 56.5,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "manual_line_used": false,
-      "completed": true,
-      "home_points": 52,
-      "away_points": 0
     },
     {
       "game_id": 401856774,
