@@ -1,29 +1,6 @@
 {
  "season": 2026,
- "week": 15,
- "lines_last_pulled": "2026-12-08 12:51:50",
- "games": [
-  {
-   "game_id": 401862844,
-   "home": "Army",
-   "away": "Navy",
-   "kickoff": "2026-12-12T20:00:00",
-   "model_spread_home": 1.1,
-   "consensus_spread_home": 2.0,
-   "n_books": 2,
-   "lean": "Away",
-   "books": {
-    "Bovada": 1.5,
-    "DraftKings": 2.5
-   },
-   "edge_vs_consensus": 0.9,
-   "best_book": "Bovada",
-   "best_spread_home": 1.5,
-   "edge_at_best": 0.4,
-   "worst_book": "DraftKings",
-   "worst_spread_home": 2.5,
-   "points_gained_by_shopping": 1.0,
-   "best_is_value": false
-  }
- ]
+ "week": 1,
+ "lines_last_pulled": "2026-12-14 13:08:05",
+ "games": []
 }

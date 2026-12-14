@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-08 13:10 UTC",
+ "generated": "2026-12-14 13:23 UTC",
  "bases": {
   "logged": {
    "all": {
-    "games": 330,
-    "mean_clv": 0.083,
-    "pct_positive": 0.47,
-    "pct_negative": 0.406,
-    "pct_unchanged": 0.124
+    "games": 382,
+    "mean_clv": 0.074,
+    "pct_positive": 0.408,
+    "pct_negative": 0.351,
+    "pct_unchanged": 0.241
    },
    "real_edge": {
-    "games": 195,
-    "mean_clv": 0.186,
-    "pct_positive": 0.477,
-    "pct_negative": 0.405,
-    "pct_unchanged": 0.118
+    "games": 234,
+    "mean_clv": 0.155,
+    "pct_positive": 0.397,
+    "pct_negative": 0.338,
+    "pct_unchanged": 0.265
    }
   },
   "open": {
    "all": {
-    "games": 723,
-    "mean_clv": 0.263,
-    "pct_positive": 0.499,
-    "pct_negative": 0.411,
+    "games": 724,
+    "mean_clv": 0.272,
+    "pct_positive": 0.5,
+    "pct_negative": 0.41,
     "pct_unchanged": 0.09
    },
    "real_edge": {
     "games": 463,
-    "mean_clv": 0.377,
+    "mean_clv": 0.376,
     "pct_positive": 0.518,
     "pct_negative": 0.393,
     "pct_unchanged": 0.089
@@ -35,6 +35,23 @@
   }
  },
  "recent_logged": [
+  {
+   "basis": "logged",
+   "season": 2026,
+   "week": 15,
+   "game_id": 401862844,
+   "away_team": "Navy",
+   "home_team": "Army",
+   "gamma_spread": 1.07,
+   "entry_spread": 2.0,
+   "close_spread": 3.0,
+   "lean": "Away",
+   "edge": 0.93,
+   "is_bet": false,
+   "clv_pts": 1.0,
+   "completed": true,
+   "result": "Loss"
+  },
   {
    "basis": "logged",
    "season": 2026,
@@ -442,23 +459,6 @@
    "clv_pts": -0.25,
    "completed": true,
    "result": "Win"
-  },
-  {
-   "basis": "logged",
-   "season": 2026,
-   "week": 13,
-   "game_id": 401866473,
-   "away_team": "Toledo",
-   "home_team": "Ohio",
-   "gamma_spread": 3.39,
-   "entry_spread": 3.0,
-   "close_spread": 3.5,
-   "lean": "Away",
-   "edge": -0.39,
-   "is_bet": false,
-   "clv_pts": 0.5,
-   "completed": true,
-   "result": "Push"
   }
  ]
 }

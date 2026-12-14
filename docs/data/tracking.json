@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T14:08:12Z",
+    "generated_at": "2026-12-14T14:02:05Z",
     "current_week": {
       "season": 2026,
-      "week": 15
+      "week": 1
     }
   },
   "tracking": {
@@ -1454,17 +1454,17 @@
       "n_games": 81,
       "spread": {
         "n_bets": 80,
-        "wins": 40,
-        "losses": 40,
+        "wins": 41,
+        "losses": 39,
         "pushes": 1,
-        "win_rate": 0.5,
-        "units": -3.64,
-        "n_real_edge_bets": 56,
-        "real_edge_wins": 25,
-        "real_edge_losses": 30,
-        "real_edge_win_rate": 0.4545
+        "win_rate": 0.5125,
+        "units": -1.73,
+        "n_real_edge_bets": 58,
+        "real_edge_wins": 26,
+        "real_edge_losses": 31,
+        "real_edge_win_rate": 0.4561
       },
-      "agree_rate": 0.5926,
+      "agree_rate": 0.6296,
       "note": null
     },
     "ridge_model": {
