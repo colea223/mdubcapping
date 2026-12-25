@@ -34,17 +34,18 @@ season,team,name,position,usage_overall
 2026,UAB,Lamar White,WR,0.015
 2026,UAB,Sean Persson,TE,0.028
 2026,UAB,Jayson Moll,RB,0.032
-2026,South Alabama,Bishop Davenport,QB,0.504
-2026,South Alabama,Anthony Eager,WR,0.086
-2026,South Alabama,Trae'von Dunbar,RB,0.128
-2026,South Alabama,PJ Martin,RB,0.221
+2026,South Alabama,Bishop Davenport,QB,0.53
+2026,South Alabama,Anthony Eager,WR,0.088
+2026,South Alabama,Trae'von Dunbar,RB,0.123
+2026,South Alabama,PJ Martin,RB,0.214
 2026,South Alabama,Jared Hollins,QB,0.456
 2026,South Alabama,Micah Woods,WR,0.037
 2026,South Alabama,Everett Hunter,TE,0.033
 2026,South Alabama,Brendan Jenkins,WR,0.1
 2026,South Alabama,Noah Toster,WR,0.013
 2026,South Alabama,Rod Gibbs,TE,0.037
-2026,South Alabama,Trae Stevenson,WR,0.046
+2026,South Alabama,Trae Stevenson,WR,0.056
+2026,South Alabama,Julius Mathis,TE,0.024
 2026,South Alabama,Caleb Wynn,RB,0.03
 2026,South Alabama,Jeremiah Jones-Thomas,WR,0.056
 2026,South Alabama,Keenan Phillips,RB,0.178
@@ -67,7 +68,7 @@ season,team,name,position,usage_overall
 2026,Arkansas,Jasper Parker,RB,0.03
 2026,Arkansas,Cam Settles,RB,0.183
 2026,Arkansas,Matt Adcock,TE,0.016
-2026,Arizona State,Mikey Keene,QB,0.259
+2026,Arizona State,Mikey Keene,QB,0.19
 2026,Arizona State,Jalen Moss,WR,0.018
 2026,Arizona State,Omarion Miller,WR,0.126
 2026,Arizona State,Marquis Gillis,RB,0.071
@@ -75,18 +76,21 @@ season,team,name,position,usage_overall
 2026,Arizona State,Reed Harris,WR,0.153
 2026,Arizona State,Jason Brown Jr.,RB,0.037
 2026,Arizona State,Jaren Hamilton,WR,0.016
-2026,Arizona State,Kyson Brown,RB,0.12
-2026,Arizona State,Anthony Miller Jr.,TE,0.021
+2026,Arizona State,Kyson Brown,RB,0.116
+2026,Arizona State,Anthony Miller Jr.,TE,0.02
 2026,Arizona State,Cutter Boley,QB,0.496
 2026,Arizona State,AJ Ia,TE,0.027
-2026,Arizona State,James Giggey,TE,0.017
-2026,Arizona State,Derek Eusebio,WR,0.083
-2026,Arizona State,Cory Butler Jr.,WR,0.029
-2026,Arizona State,Raiden Vines-Bright,WR,0.038
-2026,Arizona State,Jake Fette,QB,0.513
-2026,Arizona State,Cardae Mack,RB,0.26
+2026,Arizona State,James Giggey,TE,0.016
+2026,Arizona State,Derek Eusebio,WR,0.089
+2026,Arizona State,Cory Butler Jr.,WR,0.03
+2026,Arizona State,Raiden Vines-Bright,WR,0.037
+2026,Arizona State,Jake Fette,QB,0.522
+2026,Arizona State,Cardae Mack,RB,0.256
+2026,Arizona State,Landen Miree,TE,0.016
+2026,Arizona State,Uriah Neloms,WR,0.016
 2026,Arizona State,Demarius Robinson,RB,0.026
-2026,Arizona State,Grayson Rigdon,RB,0.05
+2026,Arizona State,David Avit,RB,0.016
+2026,Arizona State,Grayson Rigdon,RB,0.061
 2026,Arizona,Antwan Roberts,RB,0.065
 2026,Arizona,Cole Rusk,TE,0.042
 2026,Arizona,Noah Fifita,QB,0.647
@@ -149,22 +153,25 @@ season,team,name,position,usage_overall
 2026,San Diego State,Jayden Denegal,QB,0.381
 2026,San Diego State,Jacob Bostick,WR,0.055
 2026,San Diego State,Justius Lowe,WR,0.034
-2026,San Diego State,Lucky Sutton,RB,0.311
+2026,San Diego State,Lucky Sutton,RB,0.299
 2026,San Diego State,Bert Emanuel Jr.,WR,0.051
 2026,San Diego State,Jordan Napier,WR,0.06
 2026,San Diego State,Nathan Acevedo,WR,0.094
-2026,San Diego State,Stone Saunders,QB,0.434
+2026,San Diego State,Stone Saunders,QB,0.441
 2026,San Diego State,Jackson Ford,TE,0.039
 2026,San Diego State,Will Cianfrini,WR,0.034
 2026,San Diego State,Jordin Thomas,RB,0.037
-2026,San Diego State,Ryan Wolfer,TE,0.025
+2026,San Diego State,Ryan Wolfer,TE,0.033
 2026,San Diego State,Jaylon Hawkins,WR,0.087
+2026,San Diego State,Parker Threatt,WR,0.032
 2026,San Diego State,Josiah Lucas,RB,0.282
-2026,San Diego State,Javion Kinnard,RB,0.23
-2026,San Diego State,Derek Stevenson,WR,0.061
-2026,San Diego State,Carson Diehl,WR,0.017
+2026,San Diego State,Javion Kinnard,RB,0.234
+2026,San Diego State,Derek Stevenson,WR,0.071
+2026,San Diego State,Daishaun Davis,WR,0.016
+2026,San Diego State,Carson Diehl,WR,0.041
 2026,San Diego State,Draiden Trudeau,QB,0.02
 2026,San Diego State,Donovan Brown,WR,0.066
+2026,San Diego State,Elijah Muliufi,TE,0.016
 2026,San Diego State,Kime Fangupo,TE,0.017
 2026,San José State,Jabari Bates,RB,0.269
 2026,San José State,Anthony Ivey,WR,0.039
@@ -182,25 +189,27 @@ season,team,name,position,usage_overall
 2026,San José State,Dominique McKenzie,WR,0.05
 2026,San José State,Luke Weaver,QB,0.589
 2026,San José State,Tama Amisone,WR,0.024
-2026,Stanford,Sedrick Irvin,RB,0.075
-2026,Stanford,Davis Warren,QB,0.556
+2026,Stanford,Sedrick Irvin,RB,0.077
+2026,Stanford,Tuna Altahir,RB,0.014
+2026,Stanford,Davis Warren,QB,0.548
 2026,Stanford,David Pantelis,WR,0.022
-2026,Stanford,Chico Holt,TE,0.027
+2026,Stanford,Chico Holt,TE,0.03
 2026,Stanford,Chris Davis Jr.,RB,0.042
-2026,Stanford,Nico Brown,WR,0.107
-2026,Stanford,Jordan Onovughe,WR,0.045
+2026,Stanford,Nico Brown,WR,0.1
+2026,Stanford,Jordan Onovughe,WR,0.046
 2026,Stanford,Micah Ford,RB,0.367
-2026,Stanford,Benjamin Blackburn,TE,0.081
-2026,Stanford,Caleb Hampton,RB,0.065
+2026,Stanford,Benjamin Blackburn,TE,0.077
+2026,Stanford,Caleb Hampton,RB,0.066
 2026,Stanford,Zach Giuliano,TE,0.017
-2026,Stanford,Jonanthony Hall,WR,0.049
+2026,Stanford,Jonanthony Hall,WR,0.05
 2026,Stanford,Langdon Horace,WR,0.014
+2026,Stanford,Mike Mitchell Jr.,QB,0.028
 2026,Stanford,Liam Thorpe,WR,0.043
 2026,Stanford,Zion Robinson,WR,0.039
-2026,Stanford,Aiden Black,TE,0.02
-2026,Stanford,Caden High,WR,0.112
+2026,Stanford,Aiden Black,TE,0.022
+2026,Stanford,Caden High,WR,0.105
 2026,Stanford,Jacob Butler,WR,0.015
-2026,Stanford,Atticus Joseph,WR,0.035
+2026,Stanford,Atticus Joseph,WR,0.036
 2026,California,Kyion Grayes,WR,0.042
 2026,California,Quaron Adams,WR,0.014
 2026,California,Jordan King,WR,0.044
@@ -303,25 +312,25 @@ season,team,name,position,usage_overall
 2026,Colorado,Quentin Gibson,WR,0.031
 2026,Colorado,Zach Atkins,TE,0.02
 2026,Colorado,Jaquail Smith,RB,0.145
-2026,UConn,Kenji Christian,RB,0.154
+2026,UConn,Kenji Christian,RB,0.153
 2026,UConn,Matt Ragan,TE,0.025
-2026,UConn,Shamar Porter,WR,0.054
-2026,UConn,Trey Cornist,RB,0.072
+2026,UConn,Shamar Porter,WR,0.053
+2026,UConn,Trey Cornist,RB,0.069
 2026,UConn,Tucker McDonald,QB,0.013
 2026,UConn,Zy'marion Lang,WR,0.023
-2026,UConn,Kalieb Osborne,QB,0.584
+2026,UConn,Kalieb Osborne,QB,0.585
 2026,UConn,Jaden Hart,RB,0.015
 2026,UConn,Michael Burton,TE,0.016
 2026,UConn,Jediyah Willoughby,WR,0.047
 2026,UConn,Teddy Williams,WR,0.017
-2026,UConn,Julian Allen,WR,0.032
+2026,UConn,Julian Allen,WR,0.038
 2026,UConn,Javon Brown,WR,0.058
 2026,UConn,Alex Godavitarne,TE,0.024
 2026,UConn,Xavier Watson,TE,0.029
-2026,UConn,Ryder Treadway,WR,0.061
-2026,UConn,Cam Abshire,WR,0.025
-2026,UConn,Cyncir Bowers,RB,0.227
-2026,UConn,Ky Wilson,WR,0.064
+2026,UConn,Ryder Treadway,WR,0.059
+2026,UConn,Cam Abshire,WR,0.024
+2026,UConn,Cyncir Bowers,RB,0.228
+2026,UConn,Ky Wilson,WR,0.063
 2026,UConn,Raymond Liggins III,WR,0.016
 2026,Yale,Dante Reno,QB,0.512
 2026,Yale,Chase Collyer,WR,0.03
@@ -376,23 +385,23 @@ season,team,name,position,usage_overall
 2026,Howard,Jadarian Collins,WR,0.041
 2026,Howard,Ryan Umphrey,QB,0.118
 2026,Howard,Michael Boateng,WR,0.015
-2026,Delaware,Da'Wain Lofton,WR,0.071
-2026,Delaware,Kaderris Roberts,RB,0.12
-2026,Delaware,Jo'Nathan Silver,RB,0.18
+2026,Delaware,Da'Wain Lofton,WR,0.072
+2026,Delaware,Kaderris Roberts,RB,0.117
+2026,Delaware,Jo'Nathan Silver,RB,0.174
 2026,Delaware,Elijah Sessoms,TE,0.031
-2026,Delaware,Nick Minicucci,QB,0.624
-2026,Delaware,Donovan Lewis,WR,0.083
-2026,Delaware,Bryson Graves,WR,0.097
-2026,Delaware,Viron Ellison Jr.,RB,0.089
+2026,Delaware,Nick Minicucci,QB,0.623
+2026,Delaware,Donovan Lewis,WR,0.082
+2026,Delaware,Bryson Graves,WR,0.099
+2026,Delaware,Viron Ellison Jr.,RB,0.091
 2026,Delaware,Braden Streeter,QB,0.149
-2026,Delaware,Sean Wilson,WR,0.149
+2026,Delaware,Sean Wilson,WR,0.146
 2026,Delaware,Matt McKinley,WR,0.021
-2026,Delaware,Tyler Bell,QB,0.307
+2026,Delaware,Tyler Bell,QB,0.256
 2026,Delaware,Josh Humes,TE,0.018
 2026,Delaware,EJ Archield Jr.,QB,0.489
 2026,Delaware,Ty Salazer,WR,0.015
 2026,Delaware,Jared Porter,RB,0.042
-2026,Delaware,Scott Moore,TE,0.037
+2026,Delaware,Scott Moore,TE,0.039
 2026,Florida A&M,Dustin Fletcher,QB,0.235
 2026,Florida A&M,Chase Gillespie,RB,0.129
 2026,Florida A&M,Isaiah Knowles,QB,0.459
@@ -432,19 +441,20 @@ season,team,name,position,usage_overall
 2026,Florida State,Jasen Lopez,WR,0.102
 2026,Florida State,Greyson Labiad,TE,0.013
 2026,Florida State,Amari Thomas,RB,0.169
-2026,Jacksonville State,Deondre Johnson,WR,0.084
+2026,Jacksonville State,Deondre Johnson,WR,0.09
 2026,Jacksonville State,Jamill Williams,WR,0.075
 2026,Jacksonville State,David Alpers,TE,0.022
 2026,Jacksonville State,Caden Creel,QB,0.681
-2026,Jacksonville State,Darius Cannon,WR,0.07
-2026,Jacksonville State,Ronnel Johnson,WR,0.052
-2026,Jacksonville State,Justus Savage,RB,0.094
+2026,Jacksonville State,Darius Cannon,WR,0.072
+2026,Jacksonville State,Ronnel Johnson,WR,0.054
+2026,Jacksonville State,Justus Savage,RB,0.106
 2026,Jacksonville State,AJ Watkins,WR,0.017
 2026,Jacksonville State,Dylan Gentry,WR,0.029
-2026,Jacksonville State,Khristian Lando,RB,0.085
-2026,Jacksonville State,Jalen Likely,RB,0.123
+2026,Jacksonville State,Jack Moran,QB,0.681
+2026,Jacksonville State,Khristian Lando,RB,0.086
+2026,Jacksonville State,Jalen Likely,RB,0.117
 2026,Jacksonville State,Lucas Farrington,RB,0.106
-2026,Jacksonville State,Luke Gilbert,TE,0.066
+2026,Jacksonville State,Luke Gilbert,TE,0.067
 2026,Jacksonville State,Jameson Scissum,TE,0.024
 2026,Jacksonville State,Cedric Kouemi,RB,0.04
 2026,Jacksonville State,Andrevius Smith,TE,0.022
@@ -576,28 +586,28 @@ season,team,name,position,usage_overall
 2026,Iowa State,Carter Pabst,WR,0.036
 2026,Iowa State,Malcolm Watkins,WR,0.031
 2026,Iowa State,Jamal Polite Jr.,WR,0.068
-2026,Boise State,Ben Ford,WR,0.036
+2026,Boise State,Ben Ford,WR,0.035
 2026,Boise State,Austin Terry,TE,0.018
-2026,Boise State,Maddux Madsen,QB,0.465
-2026,Boise State,Matt Wagner,TE,0.067
+2026,Boise State,Maddux Madsen,QB,0.454
+2026,Boise State,Matt Wagner,TE,0.069
 2026,Boise State,Darren Morris,WR,0.015
 2026,Boise State,Akeem Wright,WR,0.053
 2026,Boise State,Juelz Goff,RB,0.063
 2026,Boise State,Harry Stewart III,RB,0.05
-2026,Boise State,Dylan Riley,RB,0.297
-2026,Boise State,Sire Gaines,RB,0.236
-2026,Boise State,Cameron Bates,WR,0.037
-2026,Boise State,Max Cutforth,QB,0.238
+2026,Boise State,Dylan Riley,RB,0.288
+2026,Boise State,Sire Gaines,RB,0.232
+2026,Boise State,Cameron Bates,WR,0.036
+2026,Boise State,Max Cutforth,QB,0.284
 2026,Boise State,Quinton Brown,WR,0.037
 2026,Boise State,AJ Jones,WR,0.025
 2026,Boise State,Carter Kuchenbuch,TE,0.016
 2026,Boise State,Troy Grizzle,TE,0.013
 2026,Boise State,Cash Herrera,QB,0.015
-2026,Boise State,Qumonte Williams Jr.,WR,0.023
-2026,Boise State,Terrious Favors,WR,0.029
-2026,Boise State,Rasean Jones,WR,0.127
+2026,Boise State,Qumonte Williams Jr.,WR,0.024
+2026,Boise State,Terrious Favors,WR,0.028
+2026,Boise State,Rasean Jones,WR,0.136
 2026,Boise State,Romeo Carter,WR,0.014
-2026,Boise State,Keawe Browne,TE,0.029
+2026,Boise State,Keawe Browne,TE,0.034
 2026,Idaho,Lonyatta Alexander,WR,0.057
 2026,Idaho,Chance Bogan,TE,0.013
 2026,Idaho,Joshua Wood,QB,0.613
@@ -645,20 +655,20 @@ season,team,name,position,usage_overall
 2026,Southern Illinois,ET Harris,WR,0.018
 2026,Southern Illinois,Karsen Konkel,TE,0.025
 2026,Southern Illinois,Chandler Chapman,RB,0.192
-2026,Indiana,Josh Hoover,QB,0.431
-2026,Indiana,Tyler Morris,WR,0.04
-2026,Indiana,Shazz Preston,WR,0.049
+2026,Indiana,Josh Hoover,QB,0.428
+2026,Indiana,Tyler Morris,WR,0.041
+2026,Indiana,Shazz Preston,WR,0.048
 2026,Indiana,Grant Wilson,QB,0.37
-2026,Indiana,Nick Marsh,WR,0.113
-2026,Indiana,Lee Beebe,RB,0.254
-2026,Indiana,Khobie Martin,RB,0.141
+2026,Indiana,Nick Marsh,WR,0.11
+2026,Indiana,Lee Beebe,RB,0.26
+2026,Indiana,Khobie Martin,RB,0.145
 2026,Indiana,Brock Schott,TE,0.039
-2026,Indiana,Turbo Richard,RB,0.223
+2026,Indiana,Turbo Richard,RB,0.21
 2026,Indiana,Charlie Becker,WR,0.138
 2026,Indiana,Davion Chandler,WR,0.032
 2026,Indiana,LeBron Bond,WR,0.073
 2026,Indiana,Andrew Barker,TE,0.014
-2026,Indiana,Trevor Gibbs,TE,0.019
+2026,Indiana,Trevor Gibbs,TE,0.021
 2026,Notre Dame,Ty Washington,TE,0.019
 2026,Notre Dame,Cooper Flanagan,TE,0.045
 2026,Notre Dame,Jaden Greathouse,WR,0.059
@@ -971,13 +981,13 @@ season,team,name,position,usage_overall
 2026,Ole Miss,JT Lindsey,RB,0.1
 2026,Ole Miss,Shekai Mills-Knight,RB,0.19
 2026,Ole Miss,Caleb Cunningham,WR,0.078
-2026,Montana State,Justin Lamson,QB,0.549
+2026,Montana State,Justin Lamson,QB,0.551
 2026,Montana State,Jordan Reed,WR,0.029
-2026,Montana State,Jared White,RB,0.119
+2026,Montana State,Jared White,RB,0.113
 2026,Montana State,Taco Dowler,WR,0.152
-2026,Montana State,Rylan Schlepp,TE,0.02
+2026,Montana State,Rylan Schlepp,TE,0.019
 2026,Montana State,Bruin Fleischmann,TE,0.013
-2026,Montana State,Adam Jones,RB,0.275
+2026,Montana State,Adam Jones,RB,0.283
 2026,Montana State,Patrick Duchien,QB,0.341
 2026,Montana State,Colson Coon,RB,0.134
 2026,Montana State,Parker Mady,WR,0.032
@@ -985,7 +995,7 @@ season,team,name,position,usage_overall
 2026,Montana State,Jabez Woods,WR,0.031
 2026,Montana State,Dane Steel,WR,0.108
 2026,Montana State,Luvens Valcin,TE,0.036
-2026,Montana State,Rocky Lencioni,TE,0.072
+2026,Montana State,Rocky Lencioni,TE,0.075
 2026,Montana State,Carter Curnow,TE,0.016
 2026,Montana State,Carter Dahlke,WR,0.113
 2026,Montana,Dylan Paine,RB,0.06
@@ -1220,23 +1230,23 @@ season,team,name,position,usage_overall
 2026,New Mexico State,Jaylen Stokes,WR,0.017
 2026,New Mexico,Troy Omeire,WR,0.068
 2026,New Mexico,Joey Olsen,TE,0.014
-2026,New Mexico,Miles Williams,WR,0.039
-2026,New Mexico,Luke Moga,QB,0.426
-2026,New Mexico,Kiefer Sibley,RB,0.219
-2026,New Mexico,Tripp Walsh,TE,0.036
-2026,New Mexico,Deshaun Buchanan,RB,0.044
+2026,New Mexico,Miles Williams,WR,0.04
+2026,New Mexico,Luke Moga,QB,0.444
+2026,New Mexico,Kiefer Sibley,RB,0.224
+2026,New Mexico,Tripp Walsh,TE,0.038
+2026,New Mexico,Deshaun Buchanan,RB,0.05
 2026,New Mexico,Scottre Humphrey,RB,0.195
 2026,New Mexico,Massiah Mingo,WR,0.042
 2026,New Mexico,Cade Keith,TE,0.069
 2026,New Mexico,Kader Diop,WR,0.016
 2026,New Mexico,James Laubstein,QB,0.058
-2026,New Mexico,Toa Faavae,QB,0.352
-2026,New Mexico,DJ Darling,WR,0.046
-2026,New Mexico,Cameron Mathews,RB,0.036
+2026,New Mexico,Toa Faavae,QB,0.325
+2026,New Mexico,DJ Darling,WR,0.048
+2026,New Mexico,Cameron Mathews,RB,0.041
 2026,New Mexico,Zhaiel Smith,WR,0.033
 2026,New Mexico,Dorian Patterson,WR,0.017
-2026,New Mexico,Bailen George,WR,0.112
-2026,New Mexico,Trey Moore,TE,0.036
+2026,New Mexico,Bailen George,WR,0.111
+2026,New Mexico,Trey Moore,TE,0.027
 2026,Columbia,Chase Goodwin,QB,0.609
 2026,Columbia,Xander Menapace,QB,0.022
 2026,Columbia,Jaylen Carter,WR,0.012
@@ -1323,19 +1333,19 @@ season,team,name,position,usage_overall
 2026,Bowling Green,Jay Kastantin,QB,0.57
 2026,Bowling Green,Marceles Carey,RB,0.028
 2026,Miami (OH),Cade Yacamelli,RB,0.034
-2026,Miami (OH),Christian Ross,TE,0.033
-2026,Miami (OH),Maleek Huggins,WR,0.084
-2026,Miami (OH),Damarion Witten,WR,0.055
-2026,Miami (OH),Lynel Billups-Williams,WR,0.066
+2026,Miami (OH),Christian Ross,TE,0.032
+2026,Miami (OH),Maleek Huggins,WR,0.081
+2026,Miami (OH),Damarion Witten,WR,0.059
+2026,Miami (OH),Lynel Billups-Williams,WR,0.067
 2026,Miami (OH),David McComb,QB,0.598
 2026,Miami (OH),Braylon Isom,WR,0.073
-2026,Miami (OH),Rodney Nelson,RB,0.181
+2026,Miami (OH),Rodney Nelson,RB,0.189
 2026,Miami (OH),Carl Jenkins Jr.,WR,0.021
-2026,Miami (OH),D'Shawntae Jones,RB,0.188
-2026,Miami (OH),Brendan Loftus,TE,0.032
-2026,Miami (OH),Lazaro Rogers,RB,0.054
-2026,Miami (OH),Drew Bellisari,QB,0.374
-2026,Miami (OH),Scoop Smith,WR,0.066
+2026,Miami (OH),D'Shawntae Jones,RB,0.185
+2026,Miami (OH),Brendan Loftus,TE,0.03
+2026,Miami (OH),Lazaro Rogers,RB,0.051
+2026,Miami (OH),Drew Bellisari,QB,0.396
+2026,Miami (OH),Scoop Smith,WR,0.065
 2026,Miami (OH),Caleb Heavner,QB,0.433
 2026,Ohio State,Hunter Welcing,TE,0.045
 2026,Ohio State,Bennett Christian,TE,0.019
@@ -1404,45 +1414,46 @@ season,team,name,position,usage_overall
 2026,Oklahoma,Jacob Jordan,WR,0.035
 2026,Oklahoma,Mackenzie Alleyne,WR,0.046
 2026,Oklahoma,Manny Choice,WR,0.038
-2026,Tulsa,Jimmy Calloway,WR,0.116
-2026,Tulsa,Dexter Williams II,QB,0.198
+2026,Tulsa,Jimmy Calloway,WR,0.12
+2026,Tulsa,Dexter Williams II,QB,0.259
 2026,Tulsa,Sevion Morrison,RB,0.026
-2026,Tulsa,Damari Alston,RB,0.231
-2026,Tulsa,Oran Singleton Jr.,WR,0.154
+2026,Tulsa,Damari Alston,RB,0.229
+2026,Tulsa,Oran Singleton Jr.,WR,0.157
 2026,Tulsa,Seth Davis,RB,0.085
 2026,Tulsa,Grayson Tempest,WR,0.024
 2026,Tulsa,DJ McKinney,RB,0.042
 2026,Tulsa,Josh Smith,WR,0.012
 2026,Tulsa,Jewlyen Roberts,TE,0.014
-2026,Tulsa,David Wells Jr.,WR,0.053
+2026,Tulsa,David Wells Jr.,WR,0.05
+2026,Tulsa,Jackson Shockley,TE,0.014
 2026,Tulsa,Luke Tevis,TE,0.017
 2026,Tulsa,Donnell Gee Jr.,WR,0.045
 2026,Tulsa,Baylor Hayes,QB,0.57
 2026,Tulsa,Javon Ross,WR,0.09
 2026,Tulsa,Xavier Green,WR,0.015
 2026,Tulsa,Grant McAtee,TE,0.016
-2026,Tulsa,Trequan Jones,RB,0.132
-2026,Tulsa,Chris Gacayan II,TE,0.032
-2026,Oregon State,Maalik Murphy,QB,0.425
-2026,Oregon State,D.C. Temple,TE,0.062
+2026,Tulsa,Trequan Jones,RB,0.136
+2026,Tulsa,Chris Gacayan II,TE,0.029
+2026,Oregon State,Maalik Murphy,QB,0.462
+2026,Oregon State,D.C. Temple,TE,0.063
 2026,Oregon State,Jackson Bowers,TE,0.013
 2026,Oregon State,Gabe Milbourn,TE,0.02
-2026,Oregon State,AJ Newberry,RB,0.169
+2026,Oregon State,AJ Newberry,RB,0.16
 2026,Oregon State,Aaron Butler,WR,0.065
-2026,Oregon State,Jake Reichle,RB,0.098
-2026,Oregon State,Eric Olsen,TE,0.082
+2026,Oregon State,Jake Reichle,RB,0.107
+2026,Oregon State,Eric Olsen,TE,0.081
 2026,Oregon State,Malachi Durant,WR,0.04
-2026,Oregon State,Cynai Thomas,WR,0.041
+2026,Oregon State,Cynai Thomas,WR,0.044
 2026,Oregon State,Xayvion Noland,WR,0.035
 2026,Oregon State,Cornell Hatcher Jr.,RB,0.097
 2026,Oregon State,Eddie Freauff,WR,0.026
-2026,Oregon State,Kourdey Glass,RB,0.077
-2026,Oregon State,Jameson Powell,WR,0.036
+2026,Oregon State,Kourdey Glass,RB,0.092
+2026,Oregon State,Jameson Powell,WR,0.039
 2026,Oregon State,Braden Atkinson,QB,0.686
-2026,Oregon State,Jesse Legree,WR,0.161
+2026,Oregon State,Jesse Legree,WR,0.152
 2026,Oregon State,Aeryn Hampton,WR,0.106
 2026,Oregon State,Brady Jones,QB,0.042
-2026,Oregon State,Adonis McDaniel,WR,0.059
+2026,Oregon State,Adonis McDaniel,WR,0.063
 2026,Oregon State,Tre Garrison,RB,0.027
 2026,Penn State,Rocco Becht,QB,0.57
 2026,Penn State,Gabe Burkle,TE,0.023
@@ -1607,17 +1618,17 @@ season,team,name,position,usage_overall
 2026,South Dakota,Bryce Cohoon,WR,0.026
 2026,South Dakota,Charles Pierre Jr.,RB,0.247
 2026,South Dakota,Tysen Boze,WR,0.063
-2026,South Dakota,Tennel Bryant,WR,0.059
-2026,South Dakota,Jesse Miller,TE,0.04
-2026,South Dakota,Reid Watkins,RB,0.073
-2026,South Dakota,Keyondray Jones-Logan,RB,0.137
+2026,South Dakota,Tennel Bryant,WR,0.058
+2026,South Dakota,Jesse Miller,TE,0.039
+2026,South Dakota,Reid Watkins,RB,0.071
+2026,South Dakota,Keyondray Jones-Logan,RB,0.141
 2026,South Dakota,Julius Ellens,RB,0.027
 2026,South Dakota,Caden Frey,TE,0.018
-2026,South Dakota,Austyn Modrzewski,QB,0.5
-2026,South Dakota,Carson Fletcher,RB,0.11
+2026,South Dakota,Austyn Modrzewski,QB,0.505
+2026,South Dakota,Carson Fletcher,RB,0.109
 2026,South Dakota,Chris Herrin,TE,0.036
-2026,South Dakota,Brayden White,WR,0.118
-2026,South Dakota,Courtney Rivers,RB,0.137
+2026,South Dakota,Brayden White,WR,0.116
+2026,South Dakota,Courtney Rivers,RB,0.147
 2026,Memphis,Alante Brown,WR,0.022
 2026,Memphis,Tychaun Chapman,WR,0.046
 2026,Memphis,Dallan Hayden,RB,0.064
@@ -1742,52 +1753,54 @@ season,team,name,position,usage_overall
 2026,Houston,Kaleb Thomas,TE,0.013
 2026,Houston,DJ Butler,RB,0.024
 2026,Houston,Keisean Henderson,QB,0.341
-2026,North Texas,Tayven Jackson,QB,0.532
-2026,North Texas,Max Reese,TE,0.07
-2026,North Texas,Jahiem White,RB,0.321
+2026,North Texas,Tayven Jackson,QB,0.538
+2026,North Texas,Max Reese,TE,0.075
+2026,North Texas,Jahiem White,RB,0.315
 2026,North Texas,Grayson O'Bara,WR,0.053
 2026,North Texas,Dalton Carnes,WR,0.045
 2026,North Texas,Josiah Martin,WR,0.047
 2026,North Texas,Justin Stevenson,WR,0.11
-2026,North Texas,Corri Milliner,WR,0.089
-2026,North Texas,Baron Tipton,WR,0.036
+2026,North Texas,Corri Milliner,WR,0.078
+2026,North Texas,Baron Tipton,WR,0.043
 2026,North Texas,Victor Aderungboye,TE,0.029
-2026,North Texas,James Tyre,WR,0.338
+2026,North Texas,James Tyre,WR,0.264
 2026,North Texas,TJ Chukwurah,WR,0.021
 2026,North Texas,Chris Jimerson Jr.,QB,0.128
-2026,North Texas,Kyle Koch,WR,0.076
+2026,North Texas,Kyle Koch,WR,0.087
 2026,North Texas,Chaston Ditta,QB,0.094
 2026,North Texas,Nick Osho,RB,0.017
-2026,North Texas,Brendon Haygood,RB,0.136
+2026,North Texas,Brendon Haygood,RB,0.131
+2026,North Texas,Lathon Latiolais,WR,0.029
 2026,North Texas,Brec Long,TE,0.035
 2026,North Texas,Keenan Jackson,RB,0.025
 2026,North Texas,Adarion Nettles,RB,0.061
-2026,Texas,Raleek Brown,RB,0.214
+2026,Texas,Raleek Brown,RB,0.204
 2026,Texas,Michael Masunas,TE,0.032
-2026,Texas,Arch Manning,QB,0.597
+2026,Texas,Arch Manning,QB,0.592
 2026,Texas,Daylan Smothers,RB,0.219
 2026,Texas,Ryan Niblett,RB,0.014
 2026,Texas,Spencer Shannon,TE,0.025
-2026,Texas,Cam Coleman,WR,0.075
-2026,Texas,Emmett Mosley V,WR,0.081
-2026,Texas,Michael Terry III,RB,0.104
-2026,Texas,Emaree Winston,TE,0.036
-2026,Texas,Jermaine Bishop Jr.,WR,0.053
+2026,Texas,Cam Coleman,WR,0.073
+2026,Texas,Emmett Mosley V,WR,0.083
+2026,Texas,Michael Terry III,RB,0.098
+2026,Texas,Emaree Winston,TE,0.035
+2026,Texas,Jermaine Bishop Jr.,WR,0.056
 2026,Texas,Nick Townsend,TE,0.041
-2026,Texas,Derrek Cooper,RB,0.076
-2026,Texas,Ryan Wingo,WR,0.124
-2026,BYU,Kyler Kasper,WR,0.107
-2026,BYU,LJ Martin,RB,0.229
+2026,Texas,Derrek Cooper,RB,0.098
+2026,Texas,Ryan Wingo,WR,0.125
+2026,BYU,Kyler Kasper,WR,0.106
+2026,BYU,LJ Martin,RB,0.236
 2026,BYU,Tiger Bachmeier,WR,0.019
 2026,BYU,Keayen Nead,TE,0.024
-2026,BYU,Preston Rex,RB,0.113
+2026,BYU,Preston Rex,RB,0.107
 2026,BYU,Roger Saleapaga,TE,0.052
-2026,BYU,Bear Bachmeier,QB,0.616
-2026,BYU,Jojo Phillips,WR,0.045
+2026,BYU,Bear Bachmeier,QB,0.615
+2026,BYU,Jojo Phillips,WR,0.044
+2026,BYU,Noah Moeaki,TE,0.015
 2026,BYU,Sione I Moa,RB,0.167
-2026,BYU,Walker Lyons,TE,0.088
+2026,BYU,Walker Lyons,TE,0.087
 2026,BYU,Terrance Saryon,WR,0.016
-2026,BYU,Legend Glasker,WR,0.128
+2026,BYU,Legend Glasker,WR,0.122
 2026,BYU,Devaughn Eka,RB,0.067
 2026,BYU,Reggie Frischknecht,WR,0.022
 2026,BYU,Journee Tonga,RB,0.081
@@ -1888,23 +1901,23 @@ season,team,name,position,usage_overall
 2026,Virginia Tech,Que'Sean Brown,WR,0.132
 2026,Virginia Tech,Marcellous Hawkins,RB,0.028
 2026,Washington,Trevion Cooley,RB,0.089
-2026,Washington,Jayden Limar,RB,0.165
+2026,Washington,Jayden Limar,RB,0.151
 2026,Washington,Rashid Williams,WR,0.08
-2026,Washington,Kade Eldridge,TE,0.02
-2026,Washington,Elijah Brown,QB,0.475
-2026,Washington,Decker DeGraaf,TE,0.045
-2026,Washington,Demond Williams Jr.,QB,0.606
-2026,Washington,Chris Lawson,WR,0.131
+2026,Washington,Kade Eldridge,TE,0.021
+2026,Washington,Elijah Brown,QB,0.35
+2026,Washington,Decker DeGraaf,TE,0.044
+2026,Washington,Demond Williams Jr.,QB,0.605
+2026,Washington,Chris Lawson,WR,0.126
 2026,Washington,Justice Williams,WR,0.015
-2026,Washington,Jordan Clay,WR,0.043
-2026,Washington,Ansu Sanoe,RB,0.045
+2026,Washington,Jordan Clay,WR,0.038
+2026,Washington,Ansu Sanoe,RB,0.054
 2026,Washington,Baron Naone,TE,0.046
-2026,Washington,Dezmen Roebuck,WR,0.156
+2026,Washington,Dezmen Roebuck,WR,0.161
 2026,Washington,Mason James,WR,0.026
-2026,Washington,Brian Bonner Jr.,RB,0.144
+2026,Washington,Brian Bonner Jr.,RB,0.147
 2026,Washington,Quaid Carr,RB,0.094
 2026,Washington,Derek Zammit,QB,0.013
-2026,Washington,Trez Davis,WR,0.028
+2026,Washington,Trez Davis,WR,0.036
 2026,Washington,Ryken Moon,RB,0.016
 2026,Washington State,Darrius Clemons,WR,0.08
 2026,Washington State,Jack Pedersen,TE,0.039
@@ -1973,18 +1986,18 @@ season,team,name,position,usage_overall
 2026,West Virginia,Keon Hutchins,WR,0.014
 2026,West Virginia,Martavious Boswell,RB,0.023
 2026,West Virginia,Armoni Weaver-Bomar,WR,0.021
-2026,Fresno State,Rayshon Luke,RB,0.191
+2026,Fresno State,Rayshon Luke,RB,0.198
 2026,Fresno State,Darrian Anderson,WR,0.014
-2026,Fresno State,Jake Appleget,TE,0.045
+2026,Fresno State,Jake Appleget,TE,0.043
 2026,Fresno State,Jahlil McClain,WR,0.056
 2026,Fresno State,Jayden Mandal,QB,0.566
-2026,Fresno State,Josiah Freeman,WR,0.148
+2026,Fresno State,Josiah Freeman,WR,0.149
 2026,Fresno State,Brock Lium,TE,0.019
 2026,Fresno State,Ezekiel Avit,WR,0.065
 2026,Fresno State,Jordan Malau'ulu,WR,0.016
-2026,Fresno State,Khristian Martin,QB,0.053
-2026,Fresno State,Bryson Donelson,RB,0.194
-2026,Fresno State,Harold Duvall,WR,0.023
+2026,Fresno State,Khristian Martin,QB,0.17
+2026,Fresno State,Bryson Donelson,RB,0.205
+2026,Fresno State,Harold Duvall,WR,0.027
 2026,Fresno State,Jaylen Garrison,WR,0.021
 2026,Fresno State,Tariq Thomas,RB,0.019
 2026,Fresno State,Julius Gillick,RB,0.071
@@ -2036,26 +2049,26 @@ season,team,name,position,usage_overall
 2026,Stonehill,Jaylin Baker,WR,0.065
 2026,Stonehill,Rayshaun King,RB,0.068
 2026,Georgia Southern,Terrance Gibbs,RB,0.131
-2026,Georgia Southern,Andre Greene Jr.,WR,0.073
-2026,Georgia Southern,Max Johnson,QB,0.542
-2026,Georgia Southern,River Helms,TE,0.071
-2026,Georgia Southern,Josh Dallas,WR,0.112
+2026,Georgia Southern,Andre Greene Jr.,WR,0.075
+2026,Georgia Southern,Max Johnson,QB,0.544
+2026,Georgia Southern,River Helms,TE,0.074
+2026,Georgia Southern,Josh Dallas,WR,0.111
 2026,Georgia Southern,Ashton Hollins,WR,0.084
-2026,Georgia Southern,Turner Helton,QB,0.395
+2026,Georgia Southern,Turner Helton,QB,0.244
 2026,Georgia Southern,Alex Taylor,WR,0.117
 2026,Georgia Southern,JP Mikhael,TE,0.015
-2026,Georgia Southern,Taylor Bradshaw,WR,0.038
-2026,Georgia Southern,Jamarian Samuel,RB,0.062
-2026,Georgia Southern,David Mbadinga,RB,0.142
-2026,Georgia Southern,Taeo Todd,RB,0.083
-2026,Georgia Southern,Weston Bryan,QB,0.095
+2026,Georgia Southern,Taylor Bradshaw,WR,0.04
+2026,Georgia Southern,Jamarian Samuel,RB,0.056
+2026,Georgia Southern,David Mbadinga,RB,0.14
+2026,Georgia Southern,Taeo Todd,RB,0.081
+2026,Georgia Southern,Weston Bryan,QB,0.094
 2026,Georgia Southern,Cam'Ron King,WR,0.037
 2026,Georgia Southern,Jeremiah Ware,WR,0.053
 2026,Georgia Southern,Ty Cummings,RB,0.03
-2026,Georgia Southern,Zay Hilliard,WR,0.036
+2026,Georgia Southern,Zay Hilliard,WR,0.03
 2026,Georgia Southern,JQ Crosby,TE,0.015
 2026,Georgia Southern,King Phillips,WR,0.021
-2026,Georgia Southern,Tyrese Woodgett,RB,0.124
+2026,Georgia Southern,Tyrese Woodgett,RB,0.12
 2026,UT Rio Grande Valley,Garret Rangel,QB,0.444
 2026,UT Rio Grande Valley,Reid Mikeska,TE,0.02
 2026,UT Rio Grande Valley,Malachi Lane,RB,0.02
@@ -2146,19 +2159,20 @@ season,team,name,position,usage_overall
 2026,Idaho State,Jimmy Trilla,WR,0.046
 2026,Idaho State,Owen Tomich,WR,0.064
 2026,Louisiana,Jaydon Johnson,WR,0.019
-2026,Louisiana,Shelton Sampson Jr.,WR,0.069
-2026,Louisiana,D'Wayne' Winfield,QB,0.547
-2026,Louisiana,Kedarius Wade,WR,0.058
+2026,Louisiana,Shelton Sampson Jr.,WR,0.073
+2026,Louisiana,D'Wayne' Winfield,QB,0.539
+2026,Louisiana,Kedarius Wade,WR,0.053
 2026,Louisiana,Russell Babineaux,WR,0.042
 2026,Louisiana,Rahji Dennis,WR,0.015
 2026,Louisiana,Daniel Beale,QB,0.03
 2026,Louisiana,Brock Chappell,TE,0.041
 2026,Louisiana,Caden Jensen,TE,0.05
-2026,Louisiana,Steven Blanco,RB,0.165
+2026,Louisiana,Steven Blanco,RB,0.178
 2026,Louisiana,Ja'Corian Norris,WR,0.029
-2026,Louisiana,Landon Strother,WR,0.073
-2026,Louisiana,Teddy Gawlik,TE,0.016
-2026,Louisiana,Trenton Chaney,WR,0.056
+2026,Louisiana,Ke'Rynn Smith,RB,0.192
+2026,Louisiana,Landon Strother,WR,0.06
+2026,Louisiana,Teddy Gawlik,TE,0.015
+2026,Louisiana,Trenton Chaney,WR,0.059
 2026,Louisiana,Darrell Smith,RB,0.106
 2026,Louisiana,Anthony Reagan Jr.,RB,0.107
 2026,Louisiana,JJ Garner,RB,0.132
@@ -2228,20 +2242,21 @@ season,team,name,position,usage_overall
 2026,Texas State,Jaylen Jenkins,RB,0.061
 2026,Texas State,Chris Dawn Jr.,WR,0.108
 2026,Texas State,Ty Stamey,TE,0.027
-2026,Texas State,Torrance Burgess Jr.,RB,0.274
+2026,Texas State,Torrance Burgess Jr.,RB,0.276
 2026,Texas State,Jake Simpson,TE,0.01
-2026,Texas State,Zechariah Sample,WR,0.06
+2026,Texas State,Zechariah Sample,WR,0.063
 2026,Texas State,Taji Atkins,RB,0.027
-2026,Texas State,Brad Jackson,QB,0.564
+2026,Texas State,Brad Jackson,QB,0.568
 2026,Texas State,Kylen Evans,WR,0.041
-2026,Texas State,Beau Sparks,WR,0.103
+2026,Texas State,Beau Sparks,WR,0.106
 2026,Texas State,Jordan Martin,WR,0.018
-2026,Texas State,Davian Jackson,RB,0.156
-2026,Texas State,Arvis Battle Jr.,TE,0.017
-2026,Texas State,Tucker Cusano,WR,0.035
+2026,Texas State,Davian Jackson,RB,0.148
+2026,Texas State,Arvis Battle Jr.,TE,0.021
+2026,Texas State,Tucker Cusano,WR,0.04
 2026,Texas State,Cole Pryor,RB,0.013
 2026,Texas State,Juntavious Harris,RB,0.024
 2026,Texas State,LaKeyleon Graves,WR,0.018
+2026,Texas State,Dameon Crowe,WR,0.021
 2026,Utah State,Demick Starling,WR,0.057
 2026,Utah State,Javen Jacobs,RB,0.232
 2026,Utah State,McCae Hillstead,QB,0.506
@@ -2279,39 +2294,39 @@ season,team,name,position,usage_overall
 2026,Eastern Washington,Jaxon Bell,RB,0.107
 2026,Eastern Washington,Will McKissick,TE,0.029
 2026,Eastern Washington,Oliver Luebkert,WR,0.037
-2026,Alabama,Noah Rogers,WR,0.017
-2026,Alabama,Danny Lewis Jr.,TE,0.028
-2026,Alabama,Daniel Hill,RB,0.191
+2026,Alabama,Noah Rogers,WR,0.016
+2026,Alabama,Danny Lewis Jr.,TE,0.024
+2026,Alabama,Daniel Hill,RB,0.181
 2026,Alabama,Austin Mack,QB,0.581
-2026,Alabama,Rico Scott,WR,0.099
+2026,Alabama,Rico Scott,WR,0.105
 2026,Alabama,Kevin Riley,RB,0.042
 2026,Alabama,Josh Ford,TE,0.037
 2026,Alabama,Lotzeir Brooks,WR,0.083
-2026,Alabama,Keelon Russell,QB,0.593
+2026,Alabama,Keelon Russell,QB,0.59
 2026,Alabama,Ryan Williams,WR,0.096
 2026,Alabama,Jay Lindsey,TE,0.014
-2026,Alabama,Kaleb Edwards,TE,0.038
-2026,Alabama,Derek Meadows,WR,0.04
-2026,Alabama,Marshall Pritchett,TE,0.039
-2026,Alabama,Cederian Morgan,WR,0.019
+2026,Alabama,Kaleb Edwards,TE,0.039
+2026,Alabama,Derek Meadows,WR,0.037
+2026,Alabama,Marshall Pritchett,TE,0.038
+2026,Alabama,Cederian Morgan,WR,0.03
 2026,Alabama,EJ Crowell,RB,0.062
-2026,Alabama,Trae'shawn Brown,RB,0.149
+2026,Alabama,Trae'shawn Brown,RB,0.166
 2026,Kennesaw State,Rickie Collins,QB,0.579
-2026,Kennesaw State,Dylan Gary,WR,0.102
+2026,Kennesaw State,Dylan Gary,WR,0.112
 2026,Kennesaw State,Gerard Bullock,TE,0.016
-2026,Kennesaw State,Davis Bryson,WR,0.074
+2026,Kennesaw State,Davis Bryson,WR,0.082
 2026,Kennesaw State,Javon Rogers,WR,0.055
-2026,Kennesaw State,Reed Jesiolowski,TE,0.036
-2026,Kennesaw State,Navelle Dean,WR,0.041
+2026,Kennesaw State,Reed Jesiolowski,TE,0.037
+2026,Kennesaw State,Navelle Dean,WR,0.042
 2026,Kennesaw State,Zion Booker,WR,0.127
-2026,Kennesaw State,Brayden Munroe,WR,0.093
-2026,Kennesaw State,Alan Woods III,RB,0.249
-2026,Kennesaw State,Latrelle Murrell,RB,0.093
+2026,Kennesaw State,Brayden Munroe,WR,0.094
+2026,Kennesaw State,Alan Woods III,RB,0.252
+2026,Kennesaw State,Latrelle Murrell,RB,0.089
 2026,Kennesaw State,Keon Davis,WR,0.016
 2026,Kennesaw State,Triston Morgan,RB,0.056
 2026,Kennesaw State,Jamari Harrold,TE,0.031
 2026,Kennesaw State,Skyler Williams,QB,0.04
-2026,Kennesaw State,Landon Varnes,QB,0.503
+2026,Kennesaw State,Landon Varnes,QB,0.544
 2026,Mississippi State,Riley Williams,TE,0.018
 2026,Mississippi State,Anthony Evans III,WR,0.154
 2026,Mississippi State,Sam West,TE,0.035
@@ -2409,21 +2424,22 @@ season,team,name,position,usage_overall
 2026,Air Force,Kemper Hodges,QB,0.179
 2026,Air Force,Grant Wayne,WR,0.019
 2026,Air Force,Owen Chambers,WR,0.013
-2026,Air Force,Owen Allen,RB,0.162
-2026,Air Force,Rocco Conti,RB,0.099
+2026,Air Force,Owen Allen,RB,0.159
+2026,Air Force,Rocco Conti,RB,0.101
 2026,Air Force,Griffin Stalfort,TE,0.015
 2026,Air Force,Simon Kibbee,TE,0.024
 2026,Air Force,Adam Hrynciw,WR,0.036
 2026,Air Force,Liam Szarka,QB,0.461
-2026,Air Force,Matt Long,WR,0.057
+2026,Air Force,Matt Long,WR,0.058
 2026,Air Force,Jonah Dawson,WR,0.026
-2026,Air Force,Gage LaDue,FB,0.101
-2026,Air Force,Mason Hayes,WR,0.027
+2026,Air Force,Gage LaDue,FB,0.102
+2026,Air Force,Mason Hayes,WR,0.034
 2026,Air Force,Astin Hange,WR,0.012
 2026,Air Force,Luke Rauh,FB,0.013
 2026,Air Force,Omari Elias,FB,0.041
-2026,Air Force,Evan Medders,QB,0.26
+2026,Air Force,Evan Medders,QB,0.266
 2026,Air Force,Sylas Maiava-Alaimalo,WR,0.029
+2026,Air Force,Major Quin,WR,0.026
 2026,Air Force,Oswaldo Morales,RB,0.013
 2026,Air Force,Howard Fisher IV,QB,0.068
 2026,Akron,Marquese Williams,RB,0.032
@@ -2509,18 +2525,18 @@ season,team,name,position,usage_overall
 2026,App State,Sam Mbake,WR,0.016
 2026,App State,Ja'Quez Cross,RB,0.069
 2026,App State,Malachi Singleton,QB,0.535
-2026,App State,Treyaun Webb,RB,0.107
-2026,App State,Darrin Fugitt,TE,0.072
-2026,App State,Jackson Grier,WR,0.028
+2026,App State,Treyaun Webb,RB,0.099
+2026,App State,Darrin Fugitt,TE,0.068
+2026,App State,Jackson Grier,WR,0.037
 2026,App State,J'Marion Burnette,RB,0.077
-2026,App State,Chris Lofton,WR,0.088
+2026,App State,Chris Lofton,WR,0.091
 2026,App State,Henry Hasselbeck,QB,0.123
 2026,App State,Dazmin James,WR,0.026
-2026,App State,Jaquari Lewis,RB,0.219
-2026,App State,Alex Sanchez,WR,0.032
+2026,App State,Jaquari Lewis,RB,0.229
+2026,App State,Alex Sanchez,WR,0.031
 2026,App State,Jamel Howse,TE,0.038
-2026,App State,Luke Douglas,TE,0.033
-2026,App State,Nate Branch,WR,0.093
+2026,App State,Luke Douglas,TE,0.038
+2026,App State,Nate Branch,WR,0.091
 2026,App State,Dillon Galloway,TE,0.024
 2026,App State,Gavin Barber,TE,0.014
 2026,App State,Sam Pickett III,WR,0.102
@@ -2640,22 +2656,22 @@ season,team,name,position,usage_overall
 2026,Bucknell,Nick Wonsala,WR,0.02
 2026,Bucknell,Tom Arth,TE,0.039
 2026,Bucknell,Chad Martin,TE,0.047
-2026,Buffalo,Jasaiah Gathings,WR,0.045
-2026,Buffalo,Chance Morrow,WR,0.136
+2026,Buffalo,Jasaiah Gathings,WR,0.041
+2026,Buffalo,Chance Morrow,WR,0.129
 2026,Buffalo,Patrick Clacks III,WR,0.047
 2026,Buffalo,Trevor Wilson,TE,0.029
-2026,Buffalo,Terrance Shelton Jr.,RB,0.021
+2026,Buffalo,Terrance Shelton Jr.,RB,0.027
 2026,Buffalo,Messiah Burch,RB,0.296
 2026,Buffalo,Tyrell Simmons Jr.,WR,0.014
-2026,Buffalo,Nino Hill,RB,0.137
-2026,Buffalo,Jason Wright,QB,0.475
-2026,Buffalo,Phillip Folmar,WR,0.03
+2026,Buffalo,Nino Hill,RB,0.123
+2026,Buffalo,Jason Wright,QB,0.489
+2026,Buffalo,Phillip Folmar,WR,0.04
 2026,Buffalo,Michael Gelatko,TE,0.014
 2026,Buffalo,Dwayne Early Jr.,WR,0.056
 2026,Buffalo,Aaron Clark,WR,0.016
 2026,Buffalo,TJ Sabatucci,TE,0.016
 2026,Buffalo,Elijah Holmes,QB,0.464
-2026,Buffalo,Jaylen Andrews,WR,0.058
+2026,Buffalo,Jaylen Andrews,WR,0.057
 2026,Buffalo,Clint Walker,TE,0.055
 2026,Butler,Nick Munson,WR,0.105
 2026,Butler,Albert Kunickis III,RB,0.094
@@ -2799,22 +2815,23 @@ season,team,name,position,usage_overall
 2026,Chicago State,DeArmond Mathews,WR,0.046
 2026,Chicago State,Kaymen Coleman,WR,0.063
 2026,Chicago State,Calvin Lee,RB,0.14
-2026,Cincinnati,JC French,QB,0.564
+2026,Cincinnati,JC French,QB,0.562
 2026,Cincinnati,Gi'Bran Payne,RB,0.179
-2026,Cincinnati,Zylan Perry,RB,0.113
-2026,Cincinnati,Gavin Grover,TE,0.039
-2026,Cincinnati,Elijah Jones,WR,0.022
+2026,Cincinnati,Zylan Perry,RB,0.111
+2026,Cincinnati,Gavin Grover,TE,0.042
+2026,Cincinnati,Elijah Jones,WR,0.028
 2026,Cincinnati,Samaj Jones,QB,0.019
-2026,Cincinnati,Cole Tabb,RB,0.251
-2026,Cincinnati,Zion Johnson,RB,0.072
+2026,Cincinnati,Cole Tabb,RB,0.26
+2026,Cincinnati,Zion Johnson,RB,0.064
 2026,Cincinnati,Malachi Henry,WR,0.047
-2026,Cincinnati,Larenzo Fenner,WR,0.041
+2026,Cincinnati,Larenzo Fenner,WR,0.048
 2026,Cincinnati,Cade Wolford,WR,0.021
 2026,Cincinnati,Lyviel Waters,TE,0.025
 2026,Cincinnati,Ka'Maurri Smith,TE,0.022
-2026,Cincinnati,Isaiah Johnson,WR,0.061
+2026,Cincinnati,Isaiah Johnson,WR,0.06
 2026,Cincinnati,JaVonnie Gibson,WR,0.089
-2026,Cincinnati,Jalen Williams,WR,0.014
+2026,Cincinnati,Jalen Williams,WR,0.015
+2026,Cincinnati,Joshua Smith,WR,0.067
 2026,Cincinnati,Giyahni Kontosis,WR,0.022
 2026,Colgate,Jake Stearney,QB,0.533
 2026,Colgate,Daniel Shaban,RB,0.363
@@ -3021,23 +3038,23 @@ season,team,name,position,usage_overall
 2026,Elon,Xavier Spadacini,RB,0.043
 2026,Elon,Josiah Payton,WR,0.017
 2026,Florida Atlantic,RJ Garcia II,WR,0.024
-2026,Florida Atlantic,Tucker Holloway,WR,0.024
-2026,Florida Atlantic,Caden Veltkamp,QB,0.601
+2026,Florida Atlantic,Tucker Holloway,WR,0.041
+2026,Florida Atlantic,Caden Veltkamp,QB,0.608
 2026,Florida Atlantic,Antonio Johnson,TE,0.049
 2026,Florida Atlantic,Easton Messer,WR,0.146
 2026,Florida Atlantic,Dom Henry,WR,0.085
 2026,Florida Atlantic,Brooks Johnson,TE,0.019
 2026,Florida Atlantic,Kelby Valsin,WR,0.163
-2026,Florida Atlantic,Brady Tillman,RB,0.098
+2026,Florida Atlantic,Brady Tillman,RB,0.093
 2026,Florida Atlantic,Kaden Shields-Dutton,RB,0.046
-2026,Florida Atlantic,Marcus Vinson,TE,0.019
-2026,Florida Atlantic,Jordan Magwood,QB,0.043
-2026,Florida Atlantic,Branden Hoch,WR,0.041
-2026,Florida Atlantic,Ethan Ervin,RB,0.161
+2026,Florida Atlantic,Marcus Vinson,TE,0.027
+2026,Florida Atlantic,Jordan Magwood,QB,0.037
+2026,Florida Atlantic,Branden Hoch,WR,0.051
+2026,Florida Atlantic,Ethan Ervin,RB,0.158
 2026,Florida Atlantic,Drew Devillier,QB,0.017
 2026,Florida Atlantic,Owen Pollock,TE,0.033
-2026,Florida Atlantic,Antojuan Woody,WR,0.014
-2026,Florida Atlantic,Leonard Farrow,RB,0.142
+2026,Florida Atlantic,Antojuan Woody,WR,0.033
+2026,Florida Atlantic,Leonard Farrow,RB,0.145
 2026,Florida International,Greg Gaines III,WR,0.036
 2026,Florida International,Kevin Schaeffer,TE,0.02
 2026,Florida International,J.J. Kohl,QB,0.533
@@ -3177,22 +3194,22 @@ season,team,name,position,usage_overall
 2026,Illinois State,Albert Gooden III,RB,0.024
 2026,Illinois State,Anthony Hall,RB,0.043
 2026,Iowa,Addison Ostrenga,TE,0.039
-2026,Iowa,Zach Ortwerth,TE,0.021
+2026,Iowa,Zach Ortwerth,TE,0.02
 2026,Iowa,Jarriett Buie,WR,0.025
-2026,Iowa,Hank Brown,QB,0.491
+2026,Iowa,Hank Brown,QB,0.487
 2026,Iowa,Kamari Moulton,RB,0.272
 2026,Iowa,Dayton Howard,WR,0.021
 2026,Iowa,Jeremy Hecklinski,QB,0.245
 2026,Iowa,Reece Vander Zee,WR,0.017
-2026,Iowa,Xavier Williams,RB,0.116
-2026,Iowa,Thomas Meyer,TE,0.025
-2026,Iowa,L.J. Phillips Jr.,RB,0.219
+2026,Iowa,Xavier Williams,RB,0.108
+2026,Iowa,Thomas Meyer,TE,0.026
+2026,Iowa,L.J. Phillips Jr.,RB,0.232
 2026,Iowa,Mason Woods,TE,0.028
-2026,Iowa,DJ Vonnahme,TE,0.095
+2026,Iowa,DJ Vonnahme,TE,0.094
 2026,Iowa,Nathan Mcneil,RB,0.082
-2026,Iowa,Braeden Jackson,RB,0.076
-2026,Iowa,Evan James,WR,0.042
-2026,Iowa,Tony Diaz,WR,0.126
+2026,Iowa,Braeden Jackson,RB,0.073
+2026,Iowa,Evan James,WR,0.041
+2026,Iowa,Tony Diaz,WR,0.124
 2026,Jackson State,Jency Riley,TE,0.044
 2026,Jackson State,Kobe Paul,WR,0.049
 2026,Jackson State,Emari Matthews,RB,0.094
@@ -3301,22 +3318,23 @@ season,team,name,position,usage_overall
 2026,Lehigh,Bryce Werner,WR,0.058
 2026,Lehigh,Aidan Mayfield,RB,0.082
 2026,Liberty,Jaylen Henderson,QB,0.06
-2026,Liberty,Kelsey Johnson,TE,0.034
-2026,Liberty,Ethan Vasko,QB,0.035
-2026,Liberty,Terron Kellman,RB,0.086
+2026,Liberty,Kelsey Johnson,TE,0.035
+2026,Liberty,Ethan Vasko,QB,0.034
+2026,Liberty,Terron Kellman,RB,0.09
 2026,Liberty,Peyton Jones,RB,0.147
 2026,Liberty,Kam Davis,RB,0.212
-2026,Liberty,Jaylin Belford,RB,0.029
-2026,Liberty,Makai Jackson,WR,0.08
-2026,Liberty,Zeke Wimbush,TE,0.026
-2026,Liberty,Jamari Person,WR,0.055
-2026,Liberty,Deshawn Purdie,QB,0.438
-2026,Liberty,Kanye Udoh,RB,0.036
-2026,Liberty,Darius Copeland,WR,0.067
+2026,Liberty,Jaylin Belford,RB,0.026
+2026,Liberty,Makai Jackson,WR,0.092
+2026,Liberty,Zeke Wimbush,TE,0.024
+2026,Liberty,Jamari Person,WR,0.056
+2026,Liberty,Deshawn Purdie,QB,0.456
+2026,Liberty,Kanye Udoh,RB,0.032
+2026,Liberty,Darius Copeland,WR,0.068
 2026,Liberty,Caleb Ryan,TE,0.017
 2026,Liberty,Bryce Randolph,WR,0.032
-2026,Liberty,Jon Montiero,WR,0.016
-2026,Liberty,Rashawn Cunningham,WR,0.031
+2026,Liberty,Jon Montiero,WR,0.015
+2026,Liberty,Rashawn Cunningham,WR,0.034
+2026,Liberty,Jachin Davis,QB,0.075
 2026,Liberty,Jaylon Coleman,RB,0.088
 2026,Long Island University,Luca Stanzani,QB,0.418
 2026,Long Island University,Josiah Brown,WR,0.036
@@ -3422,40 +3440,41 @@ season,team,name,position,usage_overall
 2026,Mercyhurst,Jason Woods,WR,0.043
 2026,Mercyhurst,Sha'lik Hampton,TE,0.103
 2026,Mercyhurst,Ethan Holbrook,WR,0.029
-2026,Miami,Cooper Barkate,WR,0.095
-2026,Miami,Mark Fletcher Jr.,RB,0.241
-2026,Miami,Vandrevious Jacobs,WR,0.068
-2026,Miami,Elija Lofton,TE,0.075
-2026,Miami,Jordan Lyle,RB,0.071
-2026,Miami,Darian Mensah,QB,0.574
+2026,Miami,Cooper Barkate,WR,0.093
+2026,Miami,Mark Fletcher Jr.,RB,0.239
+2026,Miami,Vandrevious Jacobs,WR,0.069
+2026,Miami,Elija Lofton,TE,0.078
+2026,Miami,Jordan Lyle,RB,0.063
+2026,Miami,Darian Mensah,QB,0.592
 2026,Miami,Joshua Moore,WR,0.035
 2026,Miami,CharMar Brown,RB,0.071
-2026,Miami,Malachi Toney,WR,0.194
-2026,Miami,Javian Mallory,RB,0.144
+2026,Miami,Malachi Toney,WR,0.193
+2026,Miami,Javian Mallory,RB,0.143
 2026,Miami,Girard Pringle Jr.,RB,0.04
 2026,Miami,Daylyn Upshaw,WR,0.072
 2026,Miami,Somourian Wingo,WR,0.022
 2026,Miami,Vance Spafford,WR,0.02
 2026,Miami,Milan Parris,WR,0.014
-2026,Miami,Israel Briggs,TE,0.017
+2026,Miami,Israel Briggs,TE,0.015
 2026,Miami,Gavin Mueller,TE,0.023
 2026,Middle Tennessee,Peter Costelli,QB,0.026
 2026,Middle Tennessee,Markus Allen,WR,0.044
-2026,Middle Tennessee,Antonio Martin,RB,0.109
-2026,Middle Tennessee,Santana Fleming,WR,0.015
+2026,Middle Tennessee,Antonio Martin,RB,0.118
+2026,Middle Tennessee,Santana Fleming,WR,0.016
 2026,Middle Tennessee,Tayvion Galloway,TE,0.042
 2026,Middle Tennessee,Hogan Wasson,WR,0.038
-2026,Middle Tennessee,AJ Jones,WR,0.047
+2026,Middle Tennessee,AJ Jones,WR,0.049
 2026,Middle Tennessee,Cam'Ron Lacy,WR,0.151
 2026,Middle Tennessee,Brody Benke,TE,0.024
 2026,Middle Tennessee,Roman Gagliano,QB,0.594
 2026,Middle Tennessee,Brooklen Davis,RB,0.048
-2026,Middle Tennessee,Neo Clifton,WR,0.071
-2026,Middle Tennessee,Evan Poticher,TE,0.012
-2026,Middle Tennessee,Ziyon Butler,WR,0.057
+2026,Middle Tennessee,Neo Clifton,WR,0.073
+2026,Middle Tennessee,Evan Poticher,TE,0.014
+2026,Middle Tennessee,Rocco Williams,QB,0.568
+2026,Middle Tennessee,Ziyon Butler,WR,0.063
 2026,Middle Tennessee,DJ Taylor,RB,0.045
-2026,Middle Tennessee,Terrence Brown Jr.,RB,0.203
-2026,Middle Tennessee,Koraun Perdue,TE,0.038
+2026,Middle Tennessee,Terrence Brown Jr.,RB,0.206
+2026,Middle Tennessee,Koraun Perdue,TE,0.039
 2026,Miles,Ed Osley,RB,0.04
 2026,Miles,Lavarion Logan,RB,0.089
 2026,Mississippi Valley State,Carter James,RB,0.087
@@ -3603,23 +3622,24 @@ season,team,name,position,usage_overall
 2026,UL Monroe,Marcellus Jackson,WR,0.08
 2026,UL Monroe,Darrion Gilliam,WR,0.024
 2026,UNLV,Troy Stellato,WR,0.032
-2026,UNLV,Keyan Burnett,TE,0.048
-2026,UNLV,Alex Orji,QB,0.036
+2026,UNLV,Keyan Burnett,TE,0.05
+2026,UNLV,Alex Orji,QB,0.04
 2026,UNLV,Amorion Walker,WR,0.016
-2026,UNLV,Jaylon Glover,RB,0.104
-2026,UNLV,Jackson Arnold,QB,0.611
-2026,UNLV,Tastean Reddicks,WR,0.064
-2026,UNLV,Matt Byrnes,TE,0.024
-2026,UNLV,Taeshaun Lyons,WR,0.077
-2026,UNLV,Darrien Jones,RB,0.035
-2026,UNLV,Jai'Den Thomas,RB,0.296
+2026,UNLV,Jaylon Glover,RB,0.117
+2026,UNLV,Jackson Arnold,QB,0.613
+2026,UNLV,Tastean Reddicks,WR,0.062
+2026,UNLV,Matt Byrnes,TE,0.022
+2026,UNLV,Taeshaun Lyons,WR,0.078
+2026,UNLV,Darrien Jones,RB,0.038
+2026,UNLV,Jai'Den Thomas,RB,0.278
 2026,UNLV,DeAngelo Irvin Jr.,WR,0.041
 2026,UNLV,Jae Beasley II,TE,0.015
-2026,UNLV,Kayden McGee,WR,0.071
+2026,UNLV,Kayden McGee,WR,0.072
 2026,UNLV,Tavian Mcnair,WR,0.021
 2026,UNLV,Peyton Zachary,WR,0.03
-2026,UNLV,Vincent Carner,WR,0.038
+2026,UNLV,Vincent Carner,WR,0.037
 2026,UNLV,Velltray Jefferson,TE,0.015
+2026,UNLV,Skylar Vann,RB,0.014
 2026,Nevada,AJ Bianco,QB,0.39
 2026,Nevada,Ky Woods,RB,0.025
 2026,Nevada,Luke Duncan,QB,0.225
@@ -3891,14 +3911,14 @@ season,team,name,position,usage_overall
 2026,Portland State,Tyson Hunt,TE,0.019
 2026,Prairie View A&M,Isaiah Gordon,RB,0.029
 2026,Prairie View A&M,Travon Jones,TE,0.041
-2026,Prairie View A&M,Tevin Carter,QB,0.591
+2026,Prairie View A&M,Tevin Carter,QB,0.588
 2026,Prairie View A&M,Ja'Koby Banks,WR,0.036
 2026,Prairie View A&M,Jahbari Kuykendall,RB,0.14
 2026,Prairie View A&M,Tony Terry,TE,0.017
 2026,Prairie View A&M,Kheagian Heckaman,TE,0.015
-2026,Prairie View A&M,Damien McDaniel,WR,0.12
+2026,Prairie View A&M,Damien McDaniel,WR,0.119
 2026,Prairie View A&M,Adam Moore,TE,0.036
-2026,Prairie View A&M,Rodny Ojo,WR,0.079
+2026,Prairie View A&M,Rodny Ojo,WR,0.078
 2026,Prairie View A&M,Chase Bingmon,RB,0.18
 2026,Prairie View A&M,Ethan John,TE,0.029
 2026,Prairie View A&M,Toric Goins Jr.,WR,0.029
@@ -3906,7 +3926,7 @@ season,team,name,position,usage_overall
 2026,Prairie View A&M,Kaeden Smith,QB,0.088
 2026,Prairie View A&M,Kylin Mathis,WR,0.015
 2026,Prairie View A&M,Zayvion Turner-Knox,RB,0.057
-2026,Prairie View A&M,Chaney Fitzgerald,WR,0.049
+2026,Prairie View A&M,Chaney Fitzgerald,WR,0.048
 2026,Prairie View A&M,Ky'Yon Harris,RB,0.068
 2026,Presbyterian,Deverious Abercrombie,WR,0.055
 2026,Presbyterian,Jalen Patrick,WR,0.068
@@ -4079,7 +4099,7 @@ season,team,name,position,usage_overall
 2026,South Carolina State,Martavious Collins,TE,0.029
 2026,South Carolina State,Shamontae Burgess,WR,0.036
 2026,South Carolina State,Keely Watson,QB,0.42
-2026,South Carolina State,Josh Shaw,RB,0.135
+2026,South Carolina State,Josh Shaw,RB,0.136
 2026,South Carolina State,Jahzae Kimbrough,WR,0.045
 2026,South Carolina State,Kacy Fields,RB,0.024
 2026,South Carolina State,Tyler J. Smith,RB,0.094
@@ -4088,30 +4108,30 @@ season,team,name,position,usage_overall
 2026,South Carolina State,Mason Pickett-Hicks,RB,0.228
 2026,South Carolina State,Julian Milligan,RB,0.02
 2026,South Carolina State,Zaivan Offord,WR,0.022
-2026,South Carolina State,Malik Brightwell,WR,0.029
+2026,South Carolina State,Malik Brightwell,WR,0.031
 2026,South Carolina State,Troy Hillman,WR,0.075
 2026,South Carolina State,Ronnie Robinson,QB,0.159
-2026,South Carolina State,Malaqhi Jones,WR,0.065
+2026,South Carolina State,Malaqhi Jones,WR,0.066
 2026,South Carolina State,Eric Paul Jr.,WR,0.03
-2026,South Carolina State,Ricorian Brown,RB,0.168
+2026,South Carolina State,Ricorian Brown,RB,0.173
 2026,South Carolina State,Jabari Rone,TE,0.029
 2026,South Carolina State,Elijah Baesa,WR,0.015
 2026,South Carolina State,Quran Miller,WR,0.014
-2026,South Dakota State,Grahm Goering,WR,0.092
+2026,South Dakota State,Grahm Goering,WR,0.089
 2026,South Dakota State,Coleman Kuntz,TE,0.044
-2026,South Dakota State,Chase Mason,QB,0.495
+2026,South Dakota State,Chase Mason,QB,0.492
 2026,South Dakota State,Greyton Gannon,TE,0.038
 2026,South Dakota State,Josh Holst,QB,0.335
 2026,South Dakota State,Andrew Gustad,TE,0.036
-2026,South Dakota State,Sammy Dresie,WR,0.026
+2026,South Dakota State,Sammy Dresie,WR,0.027
 2026,South Dakota State,Jack Henry,QB,0.024
-2026,South Dakota State,Jack Smith,WR,0.11
-2026,South Dakota State,Brayden Delahoyde,TE,0.052
-2026,South Dakota State,Lofton O'Groske,WR,0.097
+2026,South Dakota State,Jack Smith,WR,0.107
+2026,South Dakota State,Brayden Delahoyde,TE,0.064
+2026,South Dakota State,Lofton O'Groske,WR,0.094
 2026,South Dakota State,Landon Dulaney,WR,0.019
 2026,South Dakota State,Corey Blair Jr.,RB,0.073
-2026,South Dakota State,James Basinger,RB,0.161
-2026,South Dakota State,Josiah Johnson,RB,0.27
+2026,South Dakota State,James Basinger,RB,0.166
+2026,South Dakota State,Josiah Johnson,RB,0.271
 2026,South Dakota State,Ben Brooks,TE,0.017
 2026,South Dakota State,Ramon McKinney Jr.,RB,0.058
 2026,Southern Miss,Ethan Hampton,QB,0.516
@@ -4179,21 +4199,21 @@ season,team,name,position,usage_overall
 2026,Southern,Miles Dixon,WR,0.038
 2026,Southern Connecticut State,Brandon Jorgensen,QB,0.214
 2026,Southern Connecticut State,Anthony Rudiman,RB,0.048
-2026,Stephen F. Austin,Devaughn Mortimer,WR,0.102
-2026,Stephen F. Austin,Derrick Bohler,WR,0.083
-2026,Stephen F. Austin,Preston Alford,RB,0.126
-2026,Stephen F. Austin,Kylon Harris,WR,0.037
+2026,Stephen F. Austin,Devaughn Mortimer,WR,0.112
+2026,Stephen F. Austin,Derrick Bohler,WR,0.08
+2026,Stephen F. Austin,Preston Alford,RB,0.12
+2026,Stephen F. Austin,Kylon Harris,WR,0.035
 2026,Stephen F. Austin,Aiden Meeks,WR,0.027
 2026,Stephen F. Austin,Gerard Edimo,TE,0.044
 2026,Stephen F. Austin,Rickey Stewart Jr.,RB,0.056
-2026,Stephen F. Austin,Gavin Rutherford,QB,0.55
-2026,Stephen F. Austin,Jaylen Jenkins,RB,0.221
-2026,Stephen F. Austin,Clayton Wayland,WR,0.098
-2026,Stephen F. Austin,Stetson Sarratt,WR,0.044
+2026,Stephen F. Austin,Gavin Rutherford,QB,0.562
+2026,Stephen F. Austin,Jaylen Jenkins,RB,0.225
+2026,Stephen F. Austin,Clayton Wayland,WR,0.096
+2026,Stephen F. Austin,Stetson Sarratt,WR,0.041
 2026,Stephen F. Austin,Amareus Walker,TE,0.018
-2026,Stephen F. Austin,Cameron Kelley,WR,0.036
+2026,Stephen F. Austin,Cameron Kelley,WR,0.038
 2026,Stephen F. Austin,Braden Lewis,RB,0.034
-2026,Stephen F. Austin,JT Kitna,QB,0.139
+2026,Stephen F. Austin,JT Kitna,QB,0.12
 2026,Stephen F. Austin,Riley Ellefson,TE,0.018
 2026,Stephen F. Austin,Anthony Colon,WR,0.022
 2026,Stephen F. Austin,Sean Carter,WR,0.024
@@ -4290,22 +4310,22 @@ season,team,name,position,usage_overall
 2026,UT Martin,Makhia Sherrard,WR,0.077
 2026,UT Martin,Jaydon Peete,RB,0.187
 2026,Tennessee,Ethan Davis,TE,0.043
-2026,Tennessee,DeSean Bishop,RB,0.348
+2026,Tennessee,DeSean Bishop,RB,0.318
 2026,Tennessee,Mike Matthews,WR,0.099
-2026,Tennessee,Hunter Barnes,RB,0.036
-2026,Tennessee,Trent Thomas,TE,0.029
-2026,Tennessee,Braylon Staley,WR,0.095
+2026,Tennessee,Hunter Barnes,RB,0.037
+2026,Tennessee,Trent Thomas,TE,0.028
+2026,Tennessee,Braylon Staley,WR,0.1
 2026,Tennessee,Justin Baker,RB,0.107
-2026,Tennessee,Dasaahn Brame,TE,0.064
-2026,Tennessee,George MacIntyre,QB,0.308
+2026,Tennessee,Dasaahn Brame,TE,0.069
+2026,Tennessee,George MacIntyre,QB,0.34
 2026,Tennessee,Daune Morris,RB,0.117
 2026,Tennessee,Faizon Brandon,QB,0.335
 2026,Tennessee,Tyreek King,WR,0.014
 2026,Tennessee,Travis Smith Jr.,WR,0.014
-2026,Tennessee,Radarious Jackson,WR,0.038
-2026,Tennessee,TK Keys,WR,0.028
+2026,Tennessee,Radarious Jackson,WR,0.045
+2026,Tennessee,TK Keys,WR,0.042
 2026,Tennessee,Luca Wolf,TE,0.016
-2026,Tennessee,Javin Gordon,RB,0.151
+2026,Tennessee,Javin Gordon,RB,0.175
 2026,Tennessee State,Travis Pearson,RB,0.084
 2026,Tennessee State,Marcelis Tate,QB,0.04
 2026,Tennessee State,Francisco Pratts III,TE,0.038
@@ -4340,25 +4360,26 @@ season,team,name,position,usage_overall
 2026,Tennessee Tech,Gerard Grewe,TE,0.02
 2026,Tennessee Tech,Amari Mcarthur,WR,0.026
 2026,Tennessee Tech,Dae'Vonn Hall,WR,0.017
-2026,UTSA,Miles Campbell,TE,0.033
+2026,UTSA,Miles Campbell,TE,0.034
 2026,UTSA,DJ Allen,WR,0.065
-2026,UTSA,Owen McCown,QB,0.525
+2026,UTSA,Owen McCown,QB,0.529
 2026,UTSA,TJ West,WR,0.018
 2026,UTSA,David Amador,WR,0.108
 2026,UTSA,A'Marion Peterson,RB,0.116
-2026,UTSA,Jamel Hardy,WR,0.025
-2026,UTSA,Brandon High,RB,0.11
+2026,UTSA,Jamel Hardy,WR,0.028
+2026,UTSA,Brandon High,RB,0.109
 2026,UTSA,James Madison II,WR,0.021
-2026,UTSA,AJ Wilson,WR,0.066
-2026,UTSA,Brandon Young Jr.,TE,0.041
+2026,UTSA,AJ Wilson,WR,0.068
+2026,UTSA,Brandon Young Jr.,TE,0.046
 2026,UTSA,Ty Rupe,TE,0.015
 2026,UTSA,Mekhi Anderson,WR,0.072
 2026,UTSA,Isaiah Butler-Tanner,TE,0.017
-2026,UTSA,Will Henderson III,RB,0.251
+2026,UTSA,Will Henderson III,RB,0.248
 2026,UTSA,Mark Wiepert,QB,0.02
+2026,UTSA,John Solitaire,RB,0.12
 2026,UTSA,Prince Hall,WR,0.014
 2026,UTSA,Trysten Laughlin,TE,0.014
-2026,UTSA,Chris Dupree,WR,0.017
+2026,UTSA,Chris Dupree,WR,0.047
 2026,UTEP,Tavorus Jones,RB,0.151
 2026,UTEP,Jaden Smith,WR,0.097
 2026,UTEP,Kam Thomas,RB,0.084
@@ -4394,16 +4415,16 @@ season,team,name,position,usage_overall
 2026,Texas Southern,Jeremiah Harrell,QB,0.023
 2026,Texas Southern,Markel McNeal,WR,0.036
 2026,Texas Tech,Jett Carpenter,TE,0.024
-2026,Texas Tech,Thomas Castellanos,QB,0.424
-2026,Texas Tech,Terrance Carter,TE,0.077
-2026,Texas Tech,Coy Eakin,WR,0.058
+2026,Texas Tech,Thomas Castellanos,QB,0.457
+2026,Texas Tech,Terrance Carter,TE,0.076
+2026,Texas Tech,Coy Eakin,WR,0.055
 2026,Texas Tech,Quinten Joyner,RB,0.095
-2026,Texas Tech,Kenny Johnson,WR,0.097
-2026,Texas Tech,Micah Hudson,WR,0.054
+2026,Texas Tech,Kenny Johnson,WR,0.103
+2026,Texas Tech,Micah Hudson,WR,0.052
 2026,Texas Tech,Malcolm Simmons,WR,0.057
-2026,Texas Tech,J'Koby Williams,RB,0.256
+2026,Texas Tech,J'Koby Williams,RB,0.244
 2026,Texas Tech,Will Hammond,QB,0.53
-2026,Texas Tech,Cameron Dickey,RB,0.129
+2026,Texas Tech,Cameron Dickey,RB,0.139
 2026,Texas Tech,Bryson Jones,WR,0.018
 2026,Texas Tech,Matt Ludwig,TE,0.03
 2026,Texas Tech,Chase Campbell,WR,0.038
@@ -4431,23 +4452,26 @@ season,team,name,position,usage_overall
 2026,The Citadel,Jordan Jenkins,WR,0.027
 2026,Thomas More,Kayleb Wagner,RB,0.1
 2026,Toledo,Anthony Simpson,WR,0.015
-2026,Toledo,Terrell Crosby Jr.,WR,0.059
+2026,Toledo,Terrell Crosby Jr.,WR,0.054
 2026,Toledo,Jacob Newell,TE,0.03
-2026,Toledo,Connor Walendzak,RB,0.213
+2026,Toledo,Connor Walendzak,RB,0.206
+2026,Toledo,Corey Smith,RB,0.068
 2026,Toledo,John Alan Richter,QB,0.488
 2026,Toledo,Peyton Strickland,TE,0.056
-2026,Toledo,Ethan Malafa,TE,0.018
+2026,Toledo,Ethan Malafa,TE,0.015
 2026,Toledo,CJ Miller,RB,0.24
 2026,Toledo,Cooper Rusk,WR,0.028
-2026,Toledo,Adjatay Dabbs,WR,0.116
-2026,Toledo,Bryson Hammer,WR,0.063
-2026,Toledo,Autavius Ison,RB,0.125
+2026,Toledo,Adjatay Dabbs,WR,0.115
+2026,Toledo,Bryson Hammer,WR,0.067
+2026,Toledo,Autavius Ison,RB,0.127
+2026,Toledo,Walter Moses,QB,0.297
+2026,Toledo,Seth Elchert,WR,0.014
 2026,Toledo,Noah Sanders,RB,0.014
-2026,Toledo,Sam Lee,TE,0.04
+2026,Toledo,Sam Lee,TE,0.037
 2026,Toledo,Rico Bond,WR,0.046
-2026,Toledo,Daryl Barnett Jr.,WR,0.067
+2026,Toledo,Daryl Barnett Jr.,WR,0.065
 2026,Toledo,Tanner Rubinstein,FB,0.023
-2026,Toledo,Khamoni Robinson,QB,0.014
+2026,Toledo,Khamoni Robinson,QB,0.168
 2026,Troy,Will Crowder,QB,0.529
 2026,Troy,Marquez Dortch,WR,0.039
 2026,Troy,Tucker Kilcrease,QB,0.328
@@ -4466,27 +4490,27 @@ season,team,name,position,usage_overall
 2026,Troy,Nick Hampton,TE,0.026
 2026,Troy,Bryce Burgess,RB,0.039
 2026,Tulane,Ty Thompson,TE,0.037
-2026,Tulane,Maurice Turner,RB,0.14
-2026,Tulane,Zeon Chriss,QB,0.255
-2026,Tulane,Anthony Brown,WR,0.086
-2026,Tulane,Jaylin Lucas,RB,0.115
-2026,Tulane,Vance Bolyard,TE,0.018
-2026,Tulane,Zycarl Lewis Jr.,WR,0.045
+2026,Tulane,Maurice Turner,RB,0.136
+2026,Tulane,Zeon Chriss,QB,0.121
+2026,Tulane,Anthony Brown,WR,0.087
+2026,Tulane,Jaylin Lucas,RB,0.112
+2026,Tulane,Vance Bolyard,TE,0.017
+2026,Tulane,Zycarl Lewis Jr.,WR,0.051
 2026,Tulane,Bredell Richardson,WR,0.038
 2026,Tulane,Garrett Mmahat,WR,0.042
 2026,Tulane,Kadin Semonza,QB,0.495
-2026,Tulane,DJ Dugar Jr.,RB,0.068
+2026,Tulane,DJ Dugar Jr.,RB,0.061
 2026,Tulane,Jamauri McClure,RB,0.08
-2026,Tulane,Destyn Hill,WR,0.099
+2026,Tulane,Destyn Hill,WR,0.101
 2026,Tulane,Gabe Daniels,WR,0.03
-2026,Tulane,Cameron Roberts,TE,0.029
-2026,Tulane,Oliver Mitchell Jr.,WR,0.036
-2026,Tulane,Johnnie Daniels,RB,0.172
-2026,Tulane,Dagan Bruno,QB,0.037
+2026,Tulane,Cameron Roberts,TE,0.033
+2026,Tulane,Oliver Mitchell Jr.,WR,0.042
+2026,Tulane,Johnnie Daniels,RB,0.165
+2026,Tulane,Dagan Bruno,QB,0.038
 2026,Tulane,DJ Cicero,TE,0.02
 2026,Tulane,Dawson Johnson,TE,0.038
-2026,Tulane,Gabe Lovorn,TE,0.039
-2026,Tulane,Trace Johnson,QB,0.499
+2026,Tulane,Gabe Lovorn,TE,0.025
+2026,Tulane,Trace Johnson,QB,0.516
 2026,Tulane,Cash Semonza,WR,0.036
 2026,Tulane,Jake Randle,RB,0.02
 2026,Tuskegee,Renoldo Spivey Jr.,RB,0.069
@@ -4607,23 +4631,24 @@ season,team,name,position,usage_overall
 2026,Western Illinois,Jacob Kania,WR,0.055
 2026,Western Illinois,Xavier Coleman,WR,0.064
 2026,Western Illinois,Cornell Conely,WR,0.017
-2026,Western Michigan,AJ Green,RB,0.041
-2026,Western Michigan,Cole Cabana,RB,0.093
+2026,Western Michigan,AJ Green,RB,0.048
+2026,Western Michigan,Cole Cabana,RB,0.1
 2026,Western Michigan,Brennan Wooten,TE,0.016
 2026,Western Michigan,Broc Lowry,QB,0.497
-2026,Western Michigan,Baylin Brooks,WR,0.066
+2026,Western Michigan,Baylin Brooks,WR,0.068
 2026,Western Michigan,Jalen Buckley,RB,0.312
-2026,Western Michigan,Terence Marshall,WR,0.016
+2026,Western Michigan,Terence Marshall,WR,0.026
 2026,Western Michigan,Adam Parks,TE,0.039
 2026,Western Michigan,Trey Petty,QB,0.022
 2026,Western Michigan,Ryan Brotherton,TE,0.025
-2026,Western Michigan,Mason Reynolds,QB,0.192
-2026,Western Michigan,Egypt Nelson,WR,0.063
-2026,Western Michigan,Nathan Levicki,TE,0.035
+2026,Western Michigan,Mason Reynolds,QB,0.355
+2026,Western Michigan,Egypt Nelson,WR,0.068
+2026,Western Michigan,Nathan Levicki,TE,0.039
 2026,Western Michigan,Aveion Chenault,WR,0.087
 2026,Western Michigan,Emazon Littlejohn,WR,0.038
-2026,Western Michigan,Donovan Triplett,RB,0.041
+2026,Western Michigan,Donovan Triplett,RB,0.073
 2026,Western Michigan,Harper Hughes,WR,0.035
+2026,Western Michigan,Chase Dawkins,RB,0.039
 2026,Western Michigan,Ofa Mataele,RB,0.127
 2026,Western Michigan,Keivin Boone-Nelson II,WR,0.021
 2026,Western Michigan,Enese Tonga,TE,0.017
@@ -4691,26 +4716,27 @@ season,team,name,position,usage_overall
 2026,Wofford,Walker Kelley,TE,0.013
 2026,Wofford,Tay Franklin,RB,0.066
 2026,Wofford,Finn Gunter,WR,0.016
-2026,Wyoming,Tyler Siddons,TE,0.016
-2026,Wyoming,Tyler Hughes,QB,0.538
-2026,Wyoming,Isaac Schoenfeld,TE,0.022
-2026,Wyoming,Charlie Coenen,WR,0.044
+2026,Wyoming,Tyler Siddons,TE,0.022
+2026,Wyoming,Tyler Hughes,QB,0.497
+2026,Wyoming,Isaac Schoenfeld,TE,0.024
+2026,Wyoming,Charlie Coenen,WR,0.042
 2026,Wyoming,Jackson Holman,WR,0.029
 2026,Wyoming,Bricen Brantley,WR,0.014
-2026,Wyoming,Deion DeBlanc,WR,0.031
+2026,Wyoming,Deion DeBlanc,WR,0.032
 2026,Wyoming,Gage Brook,TE,0.035
-2026,Wyoming,Jake Wilson,TE,0.071
+2026,Wyoming,Jake Wilson,TE,0.074
 2026,Wyoming,Landon Pace,TE,0.016
 2026,Wyoming,Nico Hamilton,RB,0.058
 2026,Wyoming,Mason Drube,QB,0.016
-2026,Wyoming,Kyle Frendt,TE,0.05
-2026,Wyoming,Jaden Lawrence,RB,0.028
+2026,Wyoming,Kyle Frendt,TE,0.053
+2026,Wyoming,Jaden Lawrence,RB,0.081
 2026,Wyoming,Markell Holman,RB,0.209
 2026,Wyoming,Samuel Harris,RB,0.217
-2026,Wyoming,Ke'Lyn Washom,WR,0.025
+2026,Wyoming,Ke'Lyn Washom,WR,0.03
 2026,Wyoming,Jarell Gary,WR,0.016
-2026,Wyoming,Eric Richardson,WR,0.077
-2026,Wyoming,Landon Sims,QB,0.389
+2026,Wyoming,Eric Richardson,WR,0.083
+2026,Wyoming,Landon Sims,QB,0.422
+2026,Wyoming,Jordan Styles,WR,0.018
 2026,Wyoming,Justin Popovich,WR,0.016
 2026,Wyoming,Jayden Williams (WR),WR,0.018
 2026,Youngstown State,Roger Walters,WR,0.035
